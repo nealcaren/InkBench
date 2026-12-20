@@ -1,0 +1,131 @@
+The user wants a complete transcript of the text in the image.
+
+1.  **Analyze the image:**
+    *   It's a page from an old book, likely a manual or instruction guide given the context of "record book," "letter," "Commander," etc.
+    *   There is a page number at the top: "22".
+    *   There is a main paragraph of text at the top.
+    *   There is a boxed section in the middle containing numbered examples (9 and 10).
+    *   There is more text below the box, numbered points 3, 4, and 5.
+
+2.  **Transcribe top paragraph:**
+    *   "It sometimes happens—as, for instance, during the temporary absence"
+    *   "of the Commander of a department, &c.—that a copy of a letter is"
+    *   "received for record in the book, several days after its date, and after"
+    *   "one or more letters of subsequent date have been recorded. In such"
+    *   "case it will be copied in the book in the usual way, but a note (in red"
+    *   "ink) will be made—between the letter dated immediately prior to the"
+    *   "communication in question and the one written next after it in point"
+    *   "of date—giving the number of the letter and the page on which it is"
+    *   "recorded"
+
+3.  **Transcribe the boxed section:**
+    *   The box has two columns roughly. Left side has numbers 9 and 10. Right side has content.
+    *   Top right corner of the table area has "123." (This looks like a continuation from previous page or a reference number, let's look closely. Actually, looking at the layout, "123." is floating near the top right of the inner column). Wait, let me re-examine.
+    *   Inside the box, left column has "9." and "10.".
+    *   Right column starts with "HD. QRS. OF THE ARMY," and "New York, Mar. 15, 1858." under 9.
+    *   Below that are asterisks `* * * * *`.
+    *   Then "I am, sir, very resp'y y'r ob't serv't."
+    *   Then "Ass't. Adj't. Gen'l."
+    *   Below a horizontal line: "For letter to Col. B—, of March, 18, '58, see No. 12, p. 124."
+    *   Under that is item "10.".
+    *   Next to 10: "HD. QRS. OF THE ARMY," and "New York, Mar. 20, 1858."
+
+4.  **Transcribe bottom text:**
+    *   Point 3: "3..Each letter should be signed in the record book by its writer."
+    *   Point 4: "4..Whenever copies of letters are furnished, the names of the persons to whom they are sent, should be noted in red ink in the margin with the date, when the last differs from the date of the letter itself (See example in first paragraph.) In like manner, when a letter is addressed to an officer, under cover to his commander, &c., this fact should also be noted. (See example below.) D——, | 1st Lieutenant James, | 10th Inf., Camp Floyd, U. T., (thro' Comd'g Officer.)"
+    *   Point 5: "5..The name of every person, to whom a letter is addressed, is indexed alphabetically, in black ink, and the names of all individuals" (Text cuts off at "individuals").
+
+5.  **Review formatting and details:**
+    *   Abbreviations: "&c." -> transcribe as "&c.", "resp'y", "y'r", "ob't", "serv't", "Ass't.", "Adj't.", "Gen'l.", "HD. QRS.", "Mar.", "'58", "&c.", "D——," (the dashes), "Inf.", "U. T.", "thro'", "Comd'g", "Officer."
+    *   Punctuation: Hyphens/dashes. En-dashes seem used in compound words or ranges. Long s usage? Looks like modern printing mostly but "long s" might appear. Let's look closer. "during" - normal 'd'. "department" - normal 't'. "recorded" - normal. Okay, looks like standard typeface of the era.
+    *   Spacing: "3.." has double periods/spacing. "4.." same. "5.." same. I will replicate this spacing.
+    *   The vertical bar lines in the example for point 4: "D——, | 1st Lieutenant James, | 10th Inf., Camp Floyd, U. T., (thro' Comd'g Officer.)" This indicates a multi-part address block.
+
+6.  **Final Polish:** Assemble the pieces. Ensure line breaks are logical.
+
+    *   *Self-correction on the table:* The number "123." is actually visible at the top right of the box frame. It seems to be part of the sequence continuing from page 21 perhaps, or just a reference. It sits above item 9. Wait, looking closer at crop 2, there is a "123." aligned right, and "9." aligned left. It looks like a row. Let's include it.
+
+    *   *Correction on point 4 text:* "persons to whom they are sent" -> "sons to whom..." wait, the word "per-" is on the end of the line "fur-nished, the na-". Ah, reading carefully across the break: "names of the per-sens"? No.
+    *   Line break analysis: "...furnished, the na-mes of the per-sons to whom they are sent..."
+    *   Actually, let's trace the text carefully.
+    *   "4..Whenever copies of letters are furnished, the names of the persons to whom they are sent, should be noted in red ink in the margin with the date, when the last differs from the date of the letter itself"
+    *   (See example in first paragraph.)
+    *   "In like manner, when a letter is addressed to an officer, under cover to his commander, &c., this fact should also be noted. (See example below.)"
+    *   "D——, | 1st Lieutenant James,"
+    *   "| 10th Inf., Camp Floyd, U. T., (thro' Comd'g Officer.)"
+
+7.  **Final check of the text:**
+    *   "It sometimes happens—as, for instance, during the temporary absence of the Commander of a department, &c.—that a copy of a letter is received for record in the book, several days after its date, and after one or more letters of subsequent date have been recorded. In such case it will be copied in the book in the usual way, but a note (in red ink) will be made—between the letter dated immediately prior to the communication in question and the one written next after it in point of date—giving the number of the letter and the page on which it is recorded"
+
+    *   [Table Start]
+    *   123. 9. HD. QRS. OF THE ARMY, New York, Mar. 15, 1858.
+    *   * * * * *
+    *   I am, sir, very resp'y y'r ob't serv't. Ass't. Adj't. Gen'l.
+    *   For letter to Col. B—, of March, 18, '58, see No. 12, p. 124.
+    *   10. HD. QRS. OF THE ARMY, New York, Mar. 20, 1858.
+    *   [Table End]
+
+    *   3..Each letter should be signed in the record book by its writer.
+    *   4..Whenever copies of letters are furnished, the names of the persons to whom they are sent, should be noted in red ink in the margin with the date, when the last differs from the date of the letter itself (See example in first paragraph.) In like manner, when a letter is addressed to an officer, under cover to his commander, &c., this fact should also be noted. (See example below.) D——, | 1st Lieutenant James, | 10th Inf., Camp Floyd, U. T., (thro' Comd'g Officer.)
+    *   5..The name of every person, to whom a letter is addressed, is indexed alphabetically, in black ink, and the names of all individuals
+
+    *   Wait, let's re-read point 4 carefully.
+    *   "names of the persons to whom they are sent" -> On the physical page: "names of the per-suns". Yes, "persons" split.
+    *   "margin with the date" -> "margin \n with the date" - actually looks like one line broken. "red ink in the margin \n with the date". Wait, let's look at the indentation. "with the date" is indented under "margin". Ah, no, looking at the full width, "margin" ends the line. "with the date" starts the next line.
+    *   "In like manner" starts next line.
+    *   "this fact should also be noted." starts next line.
+    *   "(See example below.)" starts next line.
+    *   "D——," starts next line.
+    *   "| 1st Lieutenant James," next line.
+    *   "| 10th Inf., Camp Floyd, U. T., (thro' Comd'g Officer.)" next line.
+
+    *   Let's check the text flow for transcription logic (logical order vs visual line breaks).
+    *   "Do not attempt to preserve formatting... Transcribe text in the order it appears on the page (as you would read it aloud)."
+    *   So I will smooth out the line breaks unless they represent a distinct structural element like the table.
+
+    *   Refined Plan for text body:
+    *   It sometimes happens—as, for instance, during the temporary absence of the Commander of a department, &c.—that a copy of a letter is received for record in the book, several days after its date, and after one or more letters of subsequent date have been recorded. In such case it will be copied in the book in the usual way, but a note (in red ink) will be made—between the letter dated immediately prior to the communication in question and the one written next after it in point of date—giving the number of the letter and the page on which it is recorded
+    *   [Table Block]
+    *   3..Each letter should be signed in the record book by its writer.
+    *   4..Whenever copies of letters are furnished, the names of the persons to whom they are sent, should be noted in red ink in the margin with the date, when the last differs from the date of the letter itself (See example in first paragraph.) In like manner, when a letter is addressed to an officer, under cover to his commander, &c., this fact should also be noted. (See example below.) D——, | 1st Lieutenant James, | 10th Inf., Camp Floyd, U. T., (thro' Comd'g Officer.)
+    *   5..The name of every person, to whom a letter is addressed, is indexed alphabetically, in black ink, and the names of all individuals
+
+    *   Checking abbreviations again: "Comd'g" (Commanding), "Inf." (Infantry), "U. T." (Utah Territory). " thro'" (through).
+    *   Check "123." placement. It is right aligned at the top of the box. "9." is left aligned. I'll put them on the same line or close together to reflect the visual structure.
+    *   Box structure:
+        123.
+        9.  HD. QRS. OF THE ARMY,
+             New York, Mar. 15, 1858.
+             (asterisks)
+             I am, sir, very resp'y y'r ob't serv't.
+             Ass't. Adj't. Gen'l.
+        Line
+        For letter to Col. B—, of March, 18, '58, see No. 12, p. 124.
+        10. HD. QRS. OF THE ARMY,
+            New York, Mar. 20, 1858.
+
+    *   Okay, ready to write.
+</think>
+
+22
+
+It sometimes happens—as, for instance, during the temporary absence of the Commander of a department, &c.—that a copy of a letter is received for record in the book, several days after its date, and after one or more letters of subsequent date have been recorded. In such case it will be copied in the book in the usual way, but a note (in red ink) will be made—between the letter dated immediately prior to the communication in question and the one written next after it in point of date—giving the number of the letter and the page on which it is recorded
+
+                                  123.
+9.      HD. QRS. OF THE ARMY,
+         New York, Mar. 15, 1858.
+
+         * * * * * *
+               
+                I am, sir, very resp'y y'r ob't serv't.
+                                              Ass't. Adj't. Gen'l.
+
+         --------------------------------------
+         For letter to Col. B—, of March, 18, '58, see No. 12, p. 124.
+
+10.     HD. QRS. OF THE ARMY,
+         New York, Mar. 20, 1858.
+
+3..Each letter should be signed in the record book by its writer.
+4..Whenever copies of letters are furnished, the names of the persons to whom they are sent, should be noted in red ink in the margin with the date, when the last differs from the date of the letter itself (See example in first paragraph.) In like manner, when a letter is addressed to an officer, under cover to his commander, &c., this fact should also be noted. (See example below.) D——, | 1st Lieutenant James, | 10th Inf., Camp Floyd, U. T., (thro' Comd'g Officer.)
+5..The name of every person, to whom a letter is addressed, is indexed alphabetically, in black ink, and the names of all individuals

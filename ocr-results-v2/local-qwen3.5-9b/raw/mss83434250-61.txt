@@ -1,0 +1,62 @@
+The user wants a transcription of the provided image.
+The image is a page from a book titled "CONSTITUTION OF THE UNITED STATES".
+It contains several sections with headings and paragraphs.
+
+**Plan:**
+1.  Transcribe the page number and running header.
+2.  Transcribe the first section heading: "BELLIGERENT RIGHT OF CONFISCATION OF PERSONAL ESTATE."
+3.  Transcribe the italicized text following it.
+4.  Transcribe the next section heading: "PRIZE COURTS."
+5.  Transcribe the main body text under "PRIZE COURTS" paragraph by paragraph.
+6.  Transcribe the next section heading: "TITLE BY CAPTURE."
+7.  Transcribe the body text under "TITLE BY CAPTURE".
+8.  Transcribe the footnote at the bottom starting with "* Alexander v. Duke of Wellington...".
+
+**Drafting the content:**
+
+*   **Header:** 48 CONSTITUTION OF THE UNITED STATES.
+*   **Section 1 Heading:** BELLIGERENT RIGHT OF CONFISCATION OF PERSONAL ESTATE.
+*   **Section 1 Text:** Either belligerent may seize and confiscate all the property of the enemy, on land or on the sea, including real as well as personal estate.
+*   **Section 2 Heading:** PRIZE COURTS.
+*   **Section 2 Text:** As the property of all nations has an equal right upon the high seas, (the highway of nations,) in order to protect the commerce of neutrals from unlawful interference, it is necessary that ships and cargoes seized on the ocean should be brought before some prize court, that it may be judicially determined whether the captured vessel and cargo were, in whole or in part, enemy's property or contraband of war. The decision of any prize court, according to the law of nations, is conclusive against all the world. Where personal property of the enemy is captured from the enemy, on land, in the enemy's country, no decision of any court is necessary to give a title thereto. Capture passes the title. This is familiar law as administered in the courts of Europe and America.*
+*   **Section 3 Heading:** TITLE BY CAPTURE.
+*   **Section 3 Text:** Some persons have questioned whether title passes in this country by capture or confiscation, by reason of some of the limiting clauses of the constitution; and others have gone so far as to assert that all the proceedings under martial law, such as capturing enemy's property, imprisonment of spies and traitors, and seizures of articles contraband of war, and suspending the habeas corpus, are in violation of the constitution, which declares that no man shall be deprived of life, liberty, or
+*   **Footnote:** * Alexander v. Duke of Wellington, 2 Russ. & Mylne, 35. Lord Brougham said that military prize rests upon the same principles of law as prize at sea, though in general no statute passes with respect to it. See 1 Kent's Comm. 357.
+
+**Review and Refine:**
+- Check for typos.
+- Ensure punctuation matches (periods, commas).
+- Note the asterisk after "America" connects to the footnote.
+- Check the flow of the text.
+- The phrase "habeas corpus" is split across lines: "habeas / corpus,". I will write it normally as one word if it appears complete, or follow the line break if strict adherence is needed. The instruction says "When words break across lines on the same page, write the complete word on the first line". Wait, looking closer at the image: "suspending the habeas / corpus,". So "habeas" ends the line. On the next line "corpus," starts. So I should write "habeas corpus," continuously.
+- The text "no man shall be deprived of life, liberty, or" ends the main block. It seems to cut off or continue to the next page. The transcription should reflect exactly what is visible.
+
+**Final Polish:**
+Combine into the final output format requested (plain text, no markdown).
+
+Page Number: 48
+Running Head: CONSTITUTION OF THE UNITED STATES.
+
+Text:
+BELLIGERENT RIGHT OF CONFISCATION OF PERSONAL ESTATE.
+Either belligerent may seize and confiscate all the property of the enemy, on land or on the sea, including real as well as personal estate.
+
+PRIZE COURTS.
+As the property of all nations has an equal right upon the high seas, (the highway of nations,) in order to protect the commerce of neutrals from unlawful interference, it is necessary that ships and cargoes seized on the ocean should be brought before some prize court, that it may be judicially determined whether the captured vessel and cargo were, in whole or in part, enemy's property or contraband of war. The decision of any prize court, according to the law of nations, is conclusive against all the world. Where personal property of the enemy is captured from the enemy, on land, in the enemy's country, no decision of any court is necessary to give a title thereto. Capture passes the title. This is familiar law as administered in the courts of Europe and America.*
+
+TITLE BY CAPTURE.
+Some persons have questioned whether title passes in this country by capture or confiscation, by reason of some of the limiting clauses of the constitution; and others have gone so far as to assert that all the proceedings under martial law, such as capturing enemy's property, imprisonment of spies and traitors, and seizures of articles contraband of war, and suspending the habeas corpus, are in violation of the constitution, which declares that no man shall be deprived of life, liberty, or
+
+* Alexander v. Duke of Wellington, 2 Russ. & Mylne, 35. Lord Brougham said that military prize rests upon the same principles of law as prize at sea, though in general no statute passes with respect to it. See 1 Kent's Comm. 357.
+</think>
+
+48
+CONSTITUTION OF THE UNITED STATES.
+BELLIGERENT RIGHT OF CONFISCATION OF PERSONAL ESTATE.
+Either belligerent may seize and confiscate all the property of the enemy, on land or on the sea, including real as well as personal estate.
+PRIZE COURTS.
+As the property of all nations has an equal right upon the high seas, (the highway of nations,) in order to protect the commerce of neutrals from unlawful interference, it is necessary that ships and cargoes seized on the ocean should be brought before some prize court, that it may be judicially determined whether the captured vessel and cargo were, in whole or in part, enemy's property or contraband of war. The decision of any prize court, according to the law of nations, is conclusive against all the world. Where personal property of the enemy is captured from the enemy, on land, in the enemy's country, no decision of any court is necessary to give a title thereto. Capture passes the title. This is familiar law as administered in the courts of Europe and America.*
+TITLE BY CAPTURE.
+Some persons have questioned whether title passes in this country by capture or confiscation, by reason of some of the limiting clauses of the constitution; and others have gone so far as to assert that all the proceedings under martial law, such as capturing enemy's property, imprisonment of spies and traitors, and seizures of articles contraband of war, and suspending the habeas corpus, are in violation of the constitution, which declares that no man shall be deprived of life, liberty, or
+
+* Alexander v. Duke of Wellington, 2 Russ. & Mylne, 35. Lord Brougham said that military prize rests upon the same principles of law as prize at sea, though in general no statute passes with respect to it. See 1 Kent's Comm. 357.

@@ -21,6 +21,7 @@ All 400 pages. Accuracy is 1 − character error rate, averaged over pages; the 
 | Claude Haiku 5.5 | **0.902** (0.887–0.916) | 0.920 | 0.910 | 0.838 | 0.934 | 0.930 | 0.926 | 0.847 | 0.2% | $1.08 |
 | Qwen3.8 Flash | **0.902** (0.884–0.918) | 0.932 | 0.880 | 0.866 | 0.921 | 0.907 | 0.920 | 0.813 | 1.8% | $2.06 |
 | Chandra OCR 2 (local) | **0.894** (0.874–0.913) | 0.911 | 0.900 | 0.834 | 0.925 | 0.915 | 0.922 | 0.815 | 1.5% | local |
+| Qwen3.5-9B (local) | **0.887** (0.869–0.905) | 0.906 | 0.874 | 0.849 | 0.929 | 0.902 | 0.900 | 0.812 | 1.2% | local |
 | Mistral 5 Nano | **0.880** (0.862–0.899) | 0.914 | 0.847 | 0.847 | 0.916 | 0.887 | 0.912 | 0.803 | 1.0% | $1.55 |
 | GPT-6 Luna | **0.867** (0.848–0.885) | 0.914 | 0.797 | 0.842 | 0.941 | 0.866 | 0.913 | 0.770 | 0.0% | $1.73 |
 | Nemotron 3.5 Super VL | **0.831** (0.807–0.853) | 0.857 | 0.767 | 0.821 | 0.936 | 0.824 | 0.867 | 0.724 | 3.8% | $2.87 |
@@ -48,6 +49,7 @@ The 200 book and other typed/printed pages, for comparing with OCR engines that 
 | GPT-6 Luna | **0.919** (0.897–0.940) | 0.914 | 0.941 | 0.937 | 0.954 | 0.873 | 0.0% | $1.73 |
 | Chandra OCR 2 (local) | **0.914** (0.885–0.940) | 0.911 | 0.925 | 0.947 | 0.952 | 0.883 | 1.5% | local |
 | Mistral 5 Nano | **0.914** (0.891–0.936) | 0.914 | 0.916 | 0.939 | 0.952 | 0.875 | 1.0% | $1.55 |
+| Qwen3.5-9B (local) | **0.911** (0.882–0.935) | 0.906 | 0.929 | 0.948 | 0.938 | 0.885 | 2.0% | local |
 | LightOnOCR-3-4B (local) | **0.907** (0.883–0.928) | 0.901 | 0.930 | 0.928 | 0.969 | 0.843 | 0.5% | local |
 | dots.mocr (local) | **0.897** (0.865–0.925) | 0.897 | 0.900 | 0.916 | 0.946 | 0.842 | 2.0% | local |
 | OvisOCR3 (local) | **0.874** (0.837–0.908) | 0.874 | 0.876 | 0.889 | 0.927 | 0.821 | 1.5% | local |
@@ -55,7 +57,7 @@ The 200 book and other typed/printed pages, for comparing with OCR engines that 
 | olmOCR-2 (local) | **0.870** (0.840–0.898) | 0.876 | 0.844 | 0.894 | 0.940 | 0.803 | 2.5% | local |
 | Tesseract 5.5.5 (local) | **0.753** (0.709–0.794) | 0.740 | 0.805 | 0.756 | 0.784 | 0.680 | 1.5% | local |
 
-None of the open OCR-specialized models beats the general vision models on these pages, although several lead benchmarks of modern documents. Their weak spots here are long historical tables and runaway repetition. Chandra OCR 2 is the strongest of them and is the only one run on all 400 pages, since it also handles handwriting. Qwen4-35B-A3B run locally matches the API version.
+None of the open OCR-specialized models beats the general vision models on these pages, although several lead benchmarks of modern documents. Their weak spots here are long historical tables and runaway repetition. Chandra OCR 2 is the strongest of them and is the only one run on all 400 pages, since it also handles handwriting. Qwen4-35B-A3B run locally matches the API version. Qwen3.5-9B, a quarter the size, gives up about two points (0.887 overall), spread across every document type.
 
 ## Columns
 

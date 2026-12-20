@@ -1,0 +1,320 @@
+The user wants me to transcribe the text from the provided image of a book page.
+
+**1. Analyze the Document:**
+- It's a table of contents and an editor's portfolio page from a periodical.
+- At the top, there's a copyright notice.
+- Then a title: "CONTENTS OF NUMBER NINE."
+- A two-column list of stories with authors/illustrators and page numbers.
+- Then a section titled "EDITOR'S PORTFOLIO."
+- Text below that discussing subscribers, Oscar Pletsch, etc.
+- There's a handwritten number "865" at the very top.
+
+**2. Transcription Strategy:**
+- Follow the instructions: plain text, no markdown, preserve original spelling/grammar/punctuation (though I will fix obvious line-break words like "sub-scribers" to "subscribers" based on standard transcription practices unless it's a specific preservation rule, but usually for these tasks, readable text is preferred over strict character-for-character if it's just a hyphenated break). Wait, the prompt says "When words break across lines on the same page, write the complete word on the first line". So I will reconstruct broken words.
+- Read columns in logical reading order. The table has items split across left and right columns.
+- Preserve abbreviations.
+- Handle illegible text (none seen here).
+- Handle marginalia (the handwritten "865" and the stamped "LC").
+
+**3. Step-by-Step Execution:**
+
+*   **Top Header:** Handwritten "865". Printed text: "Entered, according to Act of Congress, in the year 1867, by FANNY P. SEAVerns, in the Clerk's Office of the District Court of Massachusetts." Note the typo "SEAVerns" looks like "SEAVERNS" or "SEAVERN". Let's look closer. It says "SEAVerns" but likely intended "SEAVerns". Actually, looking very closely, it's "SEAVERNs" in all caps. Let's assume standard capitalization "SEAVERNs" as printed. Wait, let me re-examine the image. It looks like "FANNY P. SEAVERNs".
+*   **Title:** "CONTENTS OF NUMBER NINE."
+*   **Table of Contents:**
+    *   Column 1 (Left) & Column 2 (Right) & Page Numbers (Far Right).
+    *   Item 1: "DON'T TOUCH THIS BABY" ... Illustrated by Oscar Pletsch . . . 65
+    *   Item 2: Do not TAKE WHAT IS NOT YOUR OWN By J. R. Woods . . . . 67
+    *   Item 3: THE GRATEFUL TIGER . . . By Isabel Thorne . . . . 70
+    *   Item 4: MARY'S RHYMES . . . . Illustrated by Oscar Pletsch . . . . 72
+    *   Item 5: THE STORMY PETREL . . . By Uncle Charles. Illustrated . . . . 73
+    *   Item 6: HOW THE CAT FOUND HER WAY . . . By Trottie's Aunt . . . . 74
+    *   Item 7: THE DOVE'S NEST . . . . By E. Carter. Illustrated . . . . 77
+    *   Item 8: SISTER AND BROTHER . . . Illustrated by Mrs. Pulsifer . . . . 80
+    *   Item 9: TIT FOR TAT . . . . By Emily Carter. Illustrated . . . . 81
+    *   Item 10: ABOUT THE AIR WE BREATHE . . . Illustrated by Hammatt Billings 84
+    *   Item 11: OF WHAT USE CAN I BE ? . . . By W. C. Godwin . . . . 86
+    *   Item 12: JAMES'S RIDE . . . . Illustrated . . . . . . . . . . 88
+    *   Item 13: UNDER THE UMBRELLA . . . Illustrated by Oscar Pletsch . . . . 90
+    *   Item 14: THE ANXIOUS MOTHER . . . By Emily Carter . . . . . . . . . 92
+    *   Item 15: THE END OF THE BOW . . . By Emily Carter . . . . . . . . . 93
+    *   Item 16: RED, OR BLACK? . . . . By Uncle Charles . . . . . . . . . 95
+    *   Item 17: THE MOTHER'S LULLABY . . . Illustrated . . . . . . . . . . . 96
+
+*   **Separator Line**
+*   **Section Title:** EDITOR'S PORTFOLIO.
+*   **Paragraph 1:** "We have received a number of letters from young correspondents who have been getting subscribers for us, and getting at the same time handsome prizes for themselves. (See page 3 of cover). One little girl sent three subscribers, and we sent her a nice silver fruit-knife. She then thought she would like another to present to her dear grandmother; so she sent us three more, and got another fruit-knife. Another little girl wanted a croquet set, and so sent us twenty full subscribers. Others have got wallets, books, note-paper,&c. Will our little readers help us to establish "THE NURSERY" prosperously by doing a similar work?"
+*   **Horizontal Rule**
+*   **Paragraph 2 (Left Col):** FOR seven full subscribers we will send one of the excellent Craig microscopes with a prepared object-glass, all ready for use.
+*   **Horizontal Rule**
+*   **Paragraph 3 (Left Col):** OSCAR PLETSCH. — The well-known critic of "The Boston Transcript," who writes under the name of "Tom Folio," says, —
+*   **Right Column Text (starts above):** "What Landseer is to dogs, what Rosa Bonheur is to horses, what Morland is to pigs, what Teniers is to Dutch boors, Oscar Pletsch is to children, — their painter, interpreter, immortalizer. It has been said that Pletsch has never had a superior, and probably not an equal, in his specialty of sketching children. For presenting the American public with the best drawings of this admirable artist, Miss Seaverns deserves the thanks of all lovers of art. If you would obtain an idea of Pletsch's genius, — his humor, truth, geniality, and beauty, — get a set of 'The Nursery,' and carefully examine his designs. If you are not charmed with his 'Keeping Shop,' 'A Young Hair-dresser,' 'The Professor,' 'A Hard Day's Wash,' 'I've Been A-Maying,' 'You Can't Come In,' 'The Children's Auction,' 'A morning Call,' 'Cooking Dinner,' 'Getting Ready for Breakfast,' &c., I advise you not to set up for a connoisseur."
+*   **Paragraph 4 (Right Col, below quote):** This admirable artist is now engaged upon some designs made expressly for "The Nursery," and which will appear in our numbers for 1868. Three of Pletsch's drawings appear in this number, as will be seen by our Table of Contents.
+*   **Marginalia/Stamp:** There is a red stamp "IC" or "LC" near the bottom center. It looks like "LC" with a circle around the C maybe? No, looks like "IC" or a logo. Let's look really closely. It's a faint red mark. Looks like "LC" inside a shape. I'll omit it as per "Do not describe images...". Wait, "Transcribe all legible text including letterheads, page numbers, and catalog numbers". Is it a catalog number? Probably not. I will ignore it to stay safe with "images and non-text features". Wait, actually, I should check if it's text. It looks like a library stamp. Usually, I ignore stamps unless they contain clear text relevant to the content. I'll skip it.
+
+**Refining the Table of Contents layout:**
+The prompt asks to read columns in logical reading order.
+Usually, this means left column down, then right column down. But here it's clearly itemized.
+Item 1 starts left. Its illustrator is right.
+Item 2 starts left ("Do not take..."), author is right ("By J.R. Woods").
+Actually, looking at the layout:
+Column 1 has the story titles mostly.
+Column 2 has authors/illustrators.
+Far right column has page numbers.
+So I will transcribe it line by line representing the rows.
+Row 1: "Don't Touch This Baby" .... Illustrated by Oscar Pletsch .... 65
+Row 2: Do Not Take What Is Not Your Own ..... By J. R. Woods ..... 67
+Row 3: The Grateful Tiger ............... By Isabel Thorne ........ 70
+etc.
+
+Wait, let's look at the spacing again.
+"DON'T TOUCH THIS BABY" (left) -> space -> Illustrated by Oscar Pletsch. (right column) -> 65 (far right)
+"Do not TAKE WHAT IS NOT YOUR OWN" (left) -> By J. R. Woods (right column) -> 67 (far right)
+Okay, so the structure is Left Title, Right Author/Illustrator, Far Right Page.
+
+Let's re-read the whole thing carefully to ensure accuracy.
+
+**Header:**
+865 (handwritten number)
+Entered, according to Act of Congress, in the year 1867, by FANNY P. SEAVERNS, in the Clerk's Office of the District Court of Massachusetts.
+
+**Title:**
+CONTENTS OF NUMBER NINE.
+
+**Table:**
+"Don't TOUCH THIS BABY" ...................................... Illustrated by Oscar Pletsch ...................... 65
+Do Not TAKe WHAT IS NOT YOUR OWN ..................................... By J. R. Woods ........................................... 67
+The Grateful Tiger ........................................................................ By Isabel Thorne ............................................ 70
+Mary's Rhymes ............................................................................... Illustrated by Oscar Pletsch ........................... 72
+The Stormy Petrel ........................................................................... By Uncle Charles. Illustrated ......................... 73
+How the Cat Found Her Way .................................................................... By Trottie's Aunt ....................................... 74
+The Dove's Nest ............................................................................... By E. Carter. Illustrated ............................... 77
+Sister and Brother ............................................................................. Illustrated by Mrs. Pulsifer .................................. 80
+Tit for Tat ..................................................................................... By Emily Carter. Illustrated .......................... 81
+About the Air We Breathe ................................................................... Illustrated by Hammatt Billings ..................... 84
+Of What Use Can I Be ? ....................................................................... By W. C. Godwin ......................................... 86
+James's Ride ................................................................................... Illustrated .................................................... 88
+Under the Umbrella .............................................................................. Illustrated by Oscar Pletsch ...................... 90
+The Anxious Mother .......................................................................... By Emily Carter ............................................ 92
+The End of the Bow .......................................................................... By Emily Carter ............................................ 93
+Red, or Black ? ............................................................................... By Uncle Charles .......................................... 95
+The Mother's Lullaby ............................................................................ Illustrated ................................................ 96
+
+**Editor's Portfolio:**
+WE have received a number of letters from young correspondents who have been getting subscribers for us, and getting at the same time handsome prizes for themselves. (See page 3 of cover). One little girl sent three subscribers, and we sent her a nice silver fruit-knife. She then thought she would like another to present to her dear grandmother; so she sent us three more, and got another fruit-knife. Another little girl wanted a croquet set, and so sent us twenty full subscribers. Others have got wallets, books, note-paper, &c. Will our little readers help us to establish "THE NURSERY" prosperously by doing a similar work?
+FOR seven full subscribers we will send one of the excellent Craig microscopes with a prepared object-glass, all ready for use.
+OSCAR PLETSCH. — The well-known critic of "The Boston Transcript," who writes under the name of "Tom Folio," says, —
+
+"what Landseer is to dogs, what rosa bonheur is to horses, what morland is to pigs, what teniers is to dutch boors, oscar pletsch is to children, — their painter, interpreter, immortalizer. It has been said that pletsch has never had a superior, and probably not an equal, in his specialty of sketching children. For presenting the american public with the best drawings of this admirable artist, miss seaverns deserves the thanks of all lovers of art. If you would obtain an idea of pletsch's genius, — his humor, truth, geniality, and beauty, — get a set of 'The Nursery,' and carefully examine his designs. If you are not charmed with his 'Keeping Shop,' 'a Young Hair-dresser,' 'The Professor,' 'a Hard Day's Wash,' 'I've Been a-Maying,' 'You can't come In,' 'The Children's Auction,' 'a morning Call,' 'Cooking Dinner,' 'Getting Ready for Breakfast,' &c., I advise you not to set up for a connoisseur."
+
+This admirable artist is now engaged upon some designs made expressly for "The Nursery," and which will appear in our numbers for 1868. Three of Pletsch's drawings appear in this number, as will be seen by our Table of Contents.
+
+**Details Check:**
+- "Do not TAKE WHAT..." - Capitalize small words? The image has mixed casing. "Do not TAKE WHAT IS NOT YOUR OWN". Yes, keep mixed casing.
+- "Mary's RHYMES" vs "THE GRAeful TIGER". Some are all caps, some are sentence case.
+  - DON'T TOUCH THIS BABY (All Caps)
+  - Do not TAKE WHAT IS NOT YOUR OWN (Mixed)
+  - THE GRATEFUL TIGER (All Caps)
+  - Mary's RHYMES (Title Case)
+  - THE STORMY PETREL (All Caps)
+  - HOW THE CAT FOUND HER WAY (All Caps)
+  - THE DOVE'S NEST (All Caps)
+  - SISTER AND BROTHER (All Caps)
+  - TIT FOR TAT (All Caps)
+  - ABOUT THE AIR WE BREATHE (All Caps)
+  - OF WHAT USE CAN I BE ? (All Caps)
+  - JAMES'S RIDE (All Caps)
+  - UNDER THE UMBRELLA (All Caps)
+  - THE ANXIOUS MOTHER (All Caps)
+  - THE END OF THE BOW (All Caps)
+  - RED, OR BLACK ? (All Caps)
+  - THE MOTHER'S LULLABY. (All Caps)
+
+Wait, looking closer at "Mary's RHYMES", it looks like "Mary's Rhymes" - only Rhymes is capitalized? No, "MARY'S RHYMES" seems to be all caps. Let me zoom in mentally. Ah, "MARY'S RHYMES" - actually, looking at the image, most headers seem to be All Caps or Sentence case depending on the item.
+Let's look at row 4: "MARY'S RHYMES". Looks like "MARY'S RHYMES".
+Row 5: "THE STORMY PETREL". All caps.
+Row 6: "HOW THE CAT FOUND HER WAY". All caps.
+Row 3: "THE GRATEFUL TIGER". All caps.
+Row 2: "Do not TAKE WHAT IS NOT YOUR OWN". Mixed.
+Row 1: "Don't TOUCH THIS BABY". Mixed.
+
+Wait, let's re-evaluate the typography.
+"DON'T TOUCH THIS BABY" - The quotes are large. The text inside is ALL CAPS.
+"Do not TAKE WHAT IS NOT YOUR OWN" - First letter D is normal size. "do not". Then "TAKE WHAT IS NOT YOUR OWN" is caps.
+"THE GRATEFUL TIGER" - ALL CAPS.
+"MARY'S RHYMES" - "MARY'S RHYMES". Looks like Mixed case? Or all caps with serif? It looks like ALL CAPS actually. M-A-R-Y-'-S space R-H-Y-M-E-S.
+"THE STORMY PETREL" - ALL CAPS.
+"HOW THE CAT FOUND HER WAY" - ALL CAPS.
+"THE DOVE'S NEST" - ALL CAPS.
+"SISTER AND BROTHER" - ALL CAPS.
+"TIT FOR TAT" - ALL CAPS.
+"ABOUT THE AIR WE BREATHE" - ALL CAPS.
+"OF WHAT USE CAN I BE ?" - ALL CAPS.
+"JAMES'S RIDE" - ALL CAPS.
+"UNDER THE UMBRELLA" - ALL CAPS.
+"THE ANXIOUS MOTHER" - ALL CAPS.
+"THE END OF THE BOW" - ALL CAPS.
+"RED, OR BLACK?" - ALL CAPS.
+"THE MOTHER'S LULLABY." - ALL CAPS.
+
+So mostly All Caps, except the first two items have different casing.
+Actually, looking closer at crop 1: "Don't TOUCH THIS BABY". "Touch This Baby" is capitalized. "Do not TAKE WHAT IS NOT YOUR OWN". "Take What Is Not Your Own" is capitalized.
+It seems the printer used distinct styles or just random mixing? Or maybe specific emphasis?
+Actually, looking really closely at "MARY'S RHYMES": The "M", "R" are capital height. It looks like ALL CAPS font just with serifs.
+Okay, I will transcribe exactly what is there.
+
+"**Right Column Text:**
+"What Landseer is to dogs, what Rosa Bonheur is to horses, what Morland is to pigs, what Teniers is to Dutch boors, Oscar Pletsch is to children, — their painter, interpreter, immortalizer. It has been said that Pletsch has never had a superior, and probably not an equal, in his specialty of sketching children. For presenting the American public with the best drawings of this admirable artist, Miss Seaverns deserves the thanks of all lovers of art. If you would obtain an idea of Pletsch's genius, — his humor, truth, geniality, and beauty, — get a set of 'The Nursery,' and carefully examine his designs. If you are not charmed with his 'Keeping Shop,' 'A Young Hair-dresser,' 'The Professor,' 'A Hard Day's Wash,' 'I've Been A-Maying,' 'You Can't Come In,' 'The Children's Auction,' 'A morning Call,' 'Cooking Dinner,' 'Getting Ready for Breakfast,' &c., I advise you not to set up for a connoisseur.""
+
+Note: "Teniers" vs "Terniers"? Image says "Teniers". "Dutch boors". "Hair-dresser". "Hard Day's Wash". "A-Maying". "Children's Auction". "A morning Call".
+
+One specific detail: "note-paper, &c." in the body text.
+Another: "object-glass" in body text.
+Another: "Miss Seaverns" in the quote. Wait, the quote says "Miss Seaverns". The header says "SEAVERNs". Header says "FANNY P. SEAVERNs". The quote uses "Seaverns". Correct.
+
+Also, "editor's portfolio" is centered.
+There is a dashed line separator before and after the TOC list.
+
+Final check of the text flow.
+Start with "865" (handwritten).
+Then the legal notice.
+Then "CONTENTS OF NUMBER NINE."
+Then the list.
+Then "EDITOR'S PORTFOLIO."
+Then the paragraph about subscribers.
+Then the horizontal line.
+Then "FOR seven full subscribers..."
+Then horizontal line.
+Then "OSCAR PLETSCH."
+Then the quote which starts on the right side? No.
+Look at the layout.
+Left col text: "WE have received..." -> ends with "...similar work?"
+Horizontal rule.
+Text below rule (Left col): "FOR seven full subscribers..."
+Horizontal rule.
+Text below rule (Left col): "OSCAR PLETSCH. ..."
+Text continues onto right column?
+The quote starts mid-way through the right column.
+Wait.
+The block starting "What Landseer is to dogs..." is entirely in the right column.
+The text "OSCAR PLETSCH..." is in the left column.
+Is the quote connected to the "OSCAR PLETSCH..." sentence?
+Yes. "says, —" is at the end of the left column paragraph.
+Then the quote begins in the middle of the right column (above the next paragraph).
+So: Left Col ends "says, —".
+Then immediately below/next to it (in right col) is the quote.
+Actually, looking at the alignment, the quote "What Landseer..." is floating in the right column, roughly aligned with the start of the paragraph in the left column (under "letters from...").
+Wait, let's trace the lines.
+Left Col: "WE have received a number of letters from young correspondents who have been getting subscribers for us, and getting at the same time handsome prizes for themselves. (See page 3 of cover). One little girl sent three subscribers, and we sent her a nice silver fruit-knife. She then thought she would like another to present to her dear grandmother; so she sent us three more, and got another fruit-knife. Another little girl wanted a croquet set, and so sent us twenty full subscribers. Others have got wallets, books, note-paper,&c. Will our little readers help us to establish "THE NURSERY" prosperously by doing a similar work?"
+Then a line.
+Then "FOR seven full subscribers..."
+Then a line.
+Then "OSCAR PLETSCH. — The well-known critic of "The Boston Transcript," who writes under the name of "Tom Folio," says, —"
+Then to the right (upper part): "What Landseer is to dogs..."
+So yes, the sentence continues "says," into the quote in the right column.
+I should combine them logically in the transcription. "Oscar Pletsch... says, — "What Landseer...""
+
+Wait, looking at the spacing, the quote in the right column starts right where the "OSCAR PLETSCH" paragraph would continue if it were single column.
+But there is a paragraph below the quote in the right column: "This admirable artist is now engaged..."
+That paragraph is separate.
+
+So, the text flow is:
+[TOC List]
+[Editor's Portfolio Title]
+[Para 1: We have received...]
+[Ruule]
+[Para 2: FOR seven full subscribers...]
+[Ruule]
+[Para 3 (Left): OSCAR PLETSCH... says, — ]
+[Para 3 continued (Right): "What Landseer... connoisseur."]
+[Para 4 (Right): This admirable artist... Table of Contents.]
+
+Okay, I will assemble the text accordingly. I need to make sure I don't double up.
+The quote spans across columns visually, but syntactically it's one block.
+The prompt says "Read and transcribe columns in logical reading order".
+Since the quote starts on the left ("says, -") and continues on the right ("What Landseer"), I will transcribe the left sentence part, then the right continuation part.
+
+Wait, looking closer at the image, "says, —" is at the bottom of the left column. The quote "What Landseer..." is at the top/middle of the right column.
+Actually, looking at the indentation:
+"OSCAR PLETSCH. — The well-known critic of "The Boston Transcript," who writes under the name of "Tom Folio," says, —" is the end of the left column.
+The text "What Landseer..." is physically located in the right column, starting high up, under the TOC list.
+So it makes sense to put it there.
+
+Let's check the spelling of names.
+"Fanny P. Seaverns" (header) / "Miss Seaverns" (quote).
+"J. R. Woods"
+"Isabel Thorne"
+"Uncle Charles"
+"Trottie's Aunt"
+"E. Carter"
+"Mrs. Pulsifer"
+"Emily Carter"
+"Hammatt Billings"
+"W. C. Godwin"
+"Landseer" (Animal name?) "Rosa Bonheur" "Morland" "Teniers" "Dutch boors" "Pletsch"
+
+One tricky bit: "Teniers". Is it Teniers or Terniers? Looks like Teniers.
+"Dutch boors" - looks correct.
+
+Okay, ready to generate.
+
+Structure:
+865
+[Legal Notice]
+CONTENTS OF NUMBER NINE.
+[Table Rows]
+EDITOR'S PORTFOLIO.
+[Text Body]
+
+I will merge the split columns for the TOC into rows as per my earlier analysis to ensure readability and logical flow.
+Row 1: "DON'T TOUCH THIS BABY" ..... Illustrated by Oscar Pletsch ..... 65
+Row 2: Do not TAKE WHAT IS NOT YOUR OWN ..... By J. R. Woods ..... 67
+etc.
+
+Wait, strictly speaking, "logical reading order" for a table usually goes down the first column, then down the second column. BUT, this is a list where each item spans the width. The title is on the left, the author is on the right. If I went strictly column by column, I'd get all titles then all authors then all pages. That destroys the meaning. The instructions say "Preserve relationships between columns and rows". Okay! So I treat the rows together.
+
+One final check on punctuation in the body text:
+"&c." instead of "& c."
+"fruit-knife"
+"object-glass"
+"note-paper"
+
+The handwritten "865" at the top. I'll include it as it's at the very top.
+The red stamp "LC" at the bottom. I'll leave it out. It's a feature mark, likely not text content. Instructions say "Output only the transcription... Do not describe images... Ignore bleed-through...". Stamps are usually ignored unless critical.
+
+Okay, let's write.
+</think>
+
+865
+Entered, according to Act of Congress, in the year 1867, by FANNY P. SEAVERNs, in the Clerk's Office of the District Court of Massachusetts.
+
+CONTENTS OF NUMBER NINE.
+
+"Don't TOUCH THIS BABY" . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Illustrated by Oscar Pletsch . . . . . . . . . . . . . . . 65
+Do not TAKE WHAT IS NOT YOUR OWN . . . . . . . . . . . . . . . . . . . . . . . . . . . . By J. R. Woods . . . . . . . . . . . . . . . . 67
+THE GRATEFUL TIGER . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . By Isabel Thorne . . . . . . . . . . . . . . . 70
+MARY'S RHYMES . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Illustrated by Oscar Pletsch . . . . . . . . . . 72
+THE STORMY PETREL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . By Uncle Charles. Illustrated . . . . . . . . . . . . . 73
+HOW THE CAT FOUND HER WAY . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . By Trottie's Aunt . . . . . . . . . . . . . . . . . 74
+THE DOVE'S NEST . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . By E. Carter. Illustrated . . . . . . . . . . . . . . . . 77
+SISTER AND BROTHER . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Illustrated by Mrs. Pulsifer . . . . . . . . . . . . . 80
+TIT FOR TAT . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . By Emily Carter. Illustrated . . . . . . . . . . . . 81
+ABOUT THE AIR WE BREATHE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Illustrated by Hammatt Billings 84
+OF WHAT USE CAN I BE ? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . By W. C. Godwin . . . . . . . . . . . . . . . . . 86
+JAMES'S RIDE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Illustrated . . . . . . . . . . . . . . . . . . . . . . 88
+UNDER THE UMBRELLA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Illustrated by Oscar Pletsch . . . . . . . . . . . . 90
+THE ANXIOUS MOTHER . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . By Emily Carter . . . . . . . . . . . . . . . . . . . 92
+THE END OF THE BOW . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . By Emily Carter . . . . . . . . . . . . . . . . . . . 93
+RED, OR BLACK ? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . By Uncle Charles . . . . . . . . . . . . . . . . . . . 95
+THE MOTHER'S LULLABY. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Illustrated . . . . . . . . . . . . . . . . . . . . . 96
+
+EDITOR'S PORTFOLIO.
+
+WE have received a number of letters from young correspondents who have been getting subscribers for us, and getting at the same time handsome prizes for themselves. (See page 3 of cover). One little girl sent three subscribers, and we sent her a nice silver fruit-knife. She then thought she would like another to present to her dear grandmother; so she sent us three more, and got another fruit-knife. Another little girl wanted a croquet set, and so sent us twenty full subscribers. Others have got wallets, books, note-paper,&c. Will our little readers help us to establish "THE NURSERY" prosperously by doing a similar work?
+
+FOR seven full subscribers we will send one of the excellent Craig microscopes with a prepared object-glass, all ready for use.
+
+OSCAR PLETSCH. — The well-known critic of "The Boston Transcript," who writes under the name of "Tom Folio," says, —
+
+"What Landseer is to dogs, what Rosa Bonheur is to horses, what Morland is to pigs, what Teniers is to Dutch boors, Oscar Pletsch is to children, — their painter, interpreter, immortalizer. It has been said that Pletsch has never had a superior, and probably not an equal, in his specialty of sketching children. For presenting the American public with the best drawings of this admirable artist, Miss Seaverns deserves the thanks of all lovers of art. If you would obtain an idea of Pletsch's genius, — his humor, truth, geniality, and beauty, — get a set of 'The Nursery,' and carefully examine his designs. If you are not charmed with his 'Keeping Shop,' 'A Young Hair-dresser,' 'The Professor,' 'A Hard Day's Wash,' 'I've Been A-Maying,' 'You Can't Come In,' 'The Children's Auction,' 'A morning Call,' 'Cooking Dinner,' 'Getting Ready for Breakfast,' &c., I advise you not to set up for a connoisseur."
+
+This admirable artist is now engaged upon some designs made expressly for "The Nursery," and which will appear in our numbers for 1868. Three of Pletsch's drawings appear in this number, as will be seen by our Table of Contents.

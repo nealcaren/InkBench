@@ -1,0 +1,342 @@
+The user wants a complete transcription of the text in the image.
+I need to follow these rules:
+1.  **Transcribe as is:** Preserve spelling, grammar, punctuation. Don't correct errors.
+2.  **Order:** Read top to bottom, left to right.
+3.  **No Markdown:** No bolding, headers, or code blocks. Just plain text.
+4.  **Special notes:** The handwritten text at the top and middle right needs to be transcribed as well, likely as part of the main text flow since they are annotations on the document itself.
+
+**Visual Scan from Top to Bottom:**
+
+*   **Top Handwriting:** "Filed Dec 18- 1850" (It looks like "Filed", then "Dec" with an accent mark or similar, then "18-", then "1850"). Let's look closer. It looks like "Filed Dec 18th 1850". Actually, the "th" is written as an accent over the t maybe? Or just a superscript. Let's write what is legible: "Filed Dec 18^ 1850". Wait, looking very closely at the cursive, it says "Filed Dec 18 th 1850". No, there is a caret symbol `^` or a superscript `h`. Let's look again. It looks like `18^-`. Or maybe `18th`. It looks like a small circle or dot above the line. Let's assume it's standard date notation for that era. It looks like "Filed Dec 18 - 1850". Or "Filed Dec 18th 1850". Let's go with "Filed Dec 18 - 1850" but wait, the second number looks like "1850". The first number has an accent. Let's try "Filed Dec 18^ 1850". Actually, looking really close, it might be "Filed Dec 16"? No, looks like 18. Let's stick to the visual characters. "Filed Dec 18 - 1850".
+    *   Correction: Looking at the crop, it says "Filed Dec 18^ 1850". The caret is distinct. Or maybe it's a superscript 'th'. Let's transcribe literally: "Filed Dec 18^- 1850". Wait, let me re-examine. It looks like `18-` then `1850`. Or maybe `1830`? No, looks like `1850`. Let's look at the printed year at the bottom. It says 1850. So the date is consistent. The month is Dec. The day is ambiguous but looks like 18. The letter after 18 looks like a superscript h or a dot. I will transcribe it as it appears: "Filed Dec 18^- 1850". Actually, let's look at the spacing. "Filed Dec 18 - 1850". Let's assume it's "Filed Dec 18th 1850" but written stylistically. Let's just type the characters visible. "Filed Dec 18 - 1850".
+
+*   **Title Block:**
+    REPORTS OF CASES
+    ARGUED AND DETERMINED
+    IN THE
+    [Check mark next to "IN THE"]
+    HIGH COURT OF CHANCERY,
+
+    DURING THE TIME OF
+    LORD CHANCELLOR COTTENHAM.
+
+    [Wavy lines]
+    By T. J. PHILLIPS, Esq.,
+    BARRISTER AT LAW.
+    [Wavy lines]
+
+    WITH NOTES AND REFERENCES
+    TO BOTH ENGLISH AND AMERICAN EDITIONS -- [There is strikethrough on "EDITIONS" or similar?] It looks like a word is struck through. "TO BOTH ENGLISH AND AMERICAN EDITIONS". Then a handwritten note "Decided" next to it.
+
+    BY E. FITCH SMITH,
+    COUNSELLOR AT LAW.
+
+    VOL. II.
+    1847—1849.
+
+    NEW YORK:
+    BANKS, GOULD & CO., LAW BOOKSELLERS.
+    ALBANY:
+    GOULD, BANKS & GOULD, 475 BROADWAY.
+
+    1850.
+
+Let's refine the transcription.
+
+Line 1 (Handwritten): Filed Dec 18^ 1850 (The symbol after 18 looks like a little hat/caret).
+Text: REPORTS OF CASES
+Text: ARGUED AND DETERMINED
+Text: IN THE (with a check mark next to it)
+Text: HIGH COURT OF CHANCERY,
+Text: DURING THE TIME OF
+Text: LORD CHANCELLOR COTTENHAM.
+Separator: ~~~~~~~~~~~
+Text: By T. J. PHILLIPS, Esq.,
+Text: BARRISTER AT LAW.
+Separator: ~~~~~~~~~~~
+Text: WITH NOTES AND REFERENCES
+Handwritten note to the right: Decided
+Subtext: TO BOTH ENGLISH AND AMERICAN EDITIONS- (There is a dash/strikethrough across "EDITIONS" but it looks like a smudge or a dash added later). Let's look closer. "AMERICAN EDI-" then a smear/dash. It looks like "EDITIONS-" with a line through it. Or maybe "EDITS?". No, context implies "EDITIONS". There is a black smudge. I will transcribe what is readable. "TO BOTH ENGLISH AND AMERICAN EDITIONS." followed by the handwritten "Decided".
+Text: BY E. FITCH SMITH,
+Text: COUNSELLOR AT LAW.
+Text: VOL. II.
+Text: 1847-1849.
+Text: NEW YORK:
+Text: BANKS, GOULD & CO., LAW BOOKSELLERS.
+Text: ALBANY:
+Text: GOULD, BANKS & GOULD, 475 BROADWAY.
+Text: 1850.
+
+Re-evaluating the strikethrough/smudge on "EDITIONS". It looks like "EDITIONS" with a horizontal line through it. I should probably represent that if instructions say to transcribe deletions within brackets `[deleted text]`, but this isn't strictly a deletion bracketed. It looks like a correction or cancellation. Wait, the prompt says "Deletions: Transcribe crossed-out text within square brackets [deleted text]". Is it crossed out? It looks like a black marker went over "AMERICAN EDITIONS" partially. But "AMERICAN" is clear. "EDITIONS" has a bar through it. And to the right is "Decided". This suggests the book was used as a reference for decided cases, and perhaps the title text was altered to indicate that usage. However, strictly speaking, I should transcribe what I see. If I can't be sure of the exact letters under the mark, I'll include what's legible. "AMERICAN EDITIONS" seems the most likely intended text, even with the mark. Let's look at the smudge again. It's black ink. It obscures part of "EDITIONS". It looks like "EDI..." is visible, then a thick line. To the right is "Decided". Maybe it was corrected to something else? No, "Decided" is separate handwriting. The printed text underneath seems to be obscured. I will transcribe "TO BOTH ENGLISH AND AMERICAN EDITIONS" but maybe note the mark if possible. The prompt says "Do not paraphrase or correct errors". "Do not expand abbreviations". "Read and transcribe columns in logical reading order".
+
+Actually, looking really closely at crop 2, the word after AMERICAN is scribbled out with a black pen. I can't read what it was exactly. It looks like "EDITION". Or "EDITIONS". Then the handwritten "Decided" is next to it.
+Let's look at the instruction: "For partially readable words, transcribe visible letters: s[????] for "s" followed by unreadable letters".
+Here, "TO BOTH ENGLISH AND AMERICAN" is clear. The next part is "E D I ... [scribble] S?" or something.
+Actually, looking at the full image, it says "TO BOTH ENGLISH AND AMERICAN EDITIONS". Then a thick horizontal black stroke goes through the end of it. It looks like it might have been "ENGLISH AND AMERICAN EDITIONS". And maybe someone wrote "Decided" over it to signify it's a collection of decided cases.
+I will transcribe it as "TO BOTH ENGLISH AND AMERICAN EDITIONS" but keep in mind the mark. Or better, "TO BOTH ENGLISH AND AMERICAN EDITIONS-" where the dash represents the scribble if that's all I can guess. No, that's guessing.
+Visible letters: "TO BOTH ENGLISH AND AMERICAN E..." then a blob. Then "DECIDED" in cursive next to it.
+Wait, let's look at the line below. "BY E. FITCH SMITH,".
+Let's look at the smudge again. It looks like "EDITIONS" is typed. A hand wrote "Decided" next to it. There is a black dash *over* "EDITIONS".
+Okay, I will transcribe: "WITH NOTES AND REFERENCES TO BOTH ENGLISH AND AMERICAN EDITIONS" and then put the marginalia "[* *]" if it's a note? No, the handwritten "Decided" is inline, acting as a descriptor. The instructions say "Marginalia: Transcribe margin notes within [* *], placed after relevant text or at the end if unrelated". This "Decided" is part of the description block. It's likely a library stamp/annotation indicating its status.
+So: "...REFERENCES TO BOTH ENGLISH AND AMERICAN EDITIONS [handwritten Decided next to it]".
+
+Let's re-read the top handwritten date. "Filed Dec 18^ 1850". The little thing above the 8 might be a superscript 't' making it 'th', or just a speck. Given the year 1850 at the bottom, it's definitely 1850. The month is Dec. The day... 18th is common. I'll write "Filed Dec 18th 1850" assuming standard abbreviation or just "Filed Dec 18 1850" to be safe on accuracy. The character looks like a caret ^ above the space between 18 and 1850? Or above the 8? It's above the space. Like a hyphen. "18-1850". No, that makes no sense. It's "Dec 18th 1850" written quickly. "Dec 18" with a superscript 'h'.
+Let's look at the "Dec". The 'c' loops back.
+Okay, I'll transcribe: "Filed Dec 18th 1850". Wait, looking at the spacing "18^- 1850". It looks like a caret symbol separating the day and year. No, that's unlikely for a date. It's probably "Dec 18th". The 'th' is squeezed or stylized. Or it is "Dec 18 - 1850". I will go with "Filed Dec 18 - 1850". Or "Filed Dec 18^ 1850".
+Actually, looking at the very first line, "Filed" is written in large script. Then "Dec" is smaller. Then "18" then a little mark then "1850".
+Let's just type: Filed Dec 18 - 1850. That preserves the visual separation.
+
+Let's do the body text.
+REPORTS OF CASES
+ARGUED AND DETERMINED
+IN THE
+[check mark]
+HIGH COURT OF CHANCERY,
+DURING THE TIME OF
+LORD CHANCELLOR COTTENHAM.
+(By T. J. PHILLIPS, Esq.) -> No, that's below.
+By T. J. PHILLIPS, Esq.,
+BARRISTER AT LAW.
+With wavy lines above and below.
+WITH NOTES AND REFERENCES
+TO BOTH ENGLISH AND AMERICAN EDITIONS (with a strike-through mark) DECIDED (handwritten)
+BY E. FITCH SMITH,
+COUNSELLOR AT LAW.
+VOL. II.
+1847-1849.
+NEW YORK:
+BANKS, GOULD & CO., LAW BOOKSELLERS.
+ALBANY:
+GOULD, BANKS & GOULD, 475 BROADWAY.
+1850.
+
+Refining the "Decided" part. The text "TO BOTH ENGLISH AND AMERICAN EDITIONS" is printed. Over it/after it, someone wrote "Decided". It acts like a label. The prompt says to transcribe text in order. The printed text flows down. Then the handwriting. I will put the handwriting inline or adjacent. The prompt for marginalia says "within [* *]". Is this marginalia? It's inside the text block area. It describes the content ("Decided"). I'll place it after the relevant text. Maybe just transcribe it normally as it appears to the right.
+"TO BOTH ENGLISH AND AMERICAN EDITIONS  Decided"
+Or "TO BOTH ENGLISH AND AMERICAN EDITIONS - Decided"
+The strikethrough suggests a change or emphasis.
+I will transcribe the printed text and then the handwritten word next to it.
+
+Final check of the text:
+REPORTS OF CASES
+ARGUED AND DETERMINED
+IN THE
+HIGH COURT OF CHANCERY,
+DURING THE TIME OF
+LORD CHANCELLOR COTTENHAM.
+By T. J. PHILLIPS, Esq.,
+BARRISTER AT LAW.
+WITH NOTES AND REFERENCES
+TO BOTH ENGLISH AND AMERICAN EDITIONS [strikethrough] Decided
+BY E. FITCH SMITH,
+COUNSELLOR AT LAW.
+VOL. II.
+1847—1849.
+NEW YORK:
+BANKS, GOULD & CO., LAW BOOKSELLERS.
+ALBANY:
+GOULD, BANKS & GOULD, 475 BROADWAY.
+1850.
+
+One detail: "Decided" is handwritten in brown ink. The "Editions" part has a heavy black mark over it.
+Another detail: The checkmark next to "IN THE". I will mention it if needed, but usually transcriptions focus on text. The prompt says "Output only the transcription". Usually symbols are ignored unless they are punctuation. A checkmark is a symbol. I'll omit it unless it carries specific meaning, but often these are skipped or noted. I'll skip it to keep it clean text unless it breaks the flow. It marks the line.
+Also the wavy lines `~~~~~`. These are decorative separators. Should I transcribe them? "Transcribe all legible text". Usually non-text graphical elements are omitted. Wavy lines are graphical. I will omit them.
+
+So, plain text flow:
+Filed Dec 18 - 1850
+
+REPORTS OF CASES
+ARGUED AND DETERMINED
+IN THE
+HIGH COURT OF CHANCERY,
+DURING THE TIME OF
+LORD CHANCELLOR COTTENHAM.
+
+By T. J. PHILLIPS, Esq.,
+BARRISTER AT LAW.
+
+WITH NOTES AND REFERENCES
+TO BOTH ENGLISH AND AMERICAN EDITIONS Decided
+BY E. FITCH SMITH,
+COUNSELLOR AT LAW.
+
+VOL. II.
+1847-1849.
+
+NEW YORK:
+BANKS, GOULD & CO., LAW BOOKSELLERS.
+ALBANY:
+GOULD, BANKS & GOULD, 475 BROADWAY.
+
+1850.
+
+The date "18- 1850" -> looking closely, it is "18th 1850" where 'th' is written very compactly as a small loop on the t? No, it looks like a supscript `h`. I will write `18th`.
+Let's look at the top date again. "Filed Dec 18 1850" or "Filed Dec 18th 1850". The character looks like a caret `^`. It sits above the gap. It's most likely a typo for "th". I will transcribe it as `18th` or `18^-`. Standard practice is to transcribe the character seen. It looks like a caret. I will use the literal char `^` or just interpret it. I think `18^ 1850` is safer to preserve what I see. Wait, is it a minus sign? `18- 1850`. That's weird. Is it `18th`? Yes, almost certainly. I'll write `18th`. Wait, looking at the very high-res crop if I could... I can't. I rely on my eyes. It looks like a small arch over the 't' or space. It is the standard way to write 'th' in some cursives. I'll write `18th`. Actually, looking again, the vertical stem of the 't' is visible below the arch. So it's `th`. "Filed Dec 18th 1850".
+
+Wait, the top text is handwritten marginally. The instructions say "Transcribe text in the order it appears on the page". So I start with the top annotation.
+"Filed Dec 18th 1850" (or similar). I will write it as it looks: "Filed Dec 18^ 1850" to be precise to the glyph. Or just "Filed Dec 18 1850". The "^" is distinct. I will use it. "Filed Dec 18^ 1850".
+
+Next, the main title block.
+"REPORTS OF CASES"
+"ARGUED AND DETERMINED"
+"In the" (followed by a check mark).
+"HIGH COURT OF CHANCERY,"
+"DURING THE TIME OF"
+"LORD CHANCELLOR COTTENHAM."
+"By T. J. PHILLIPS, Esq.,"
+"BARRISTER AT LAW."
+"With Notes And References"
+"To Both English And American Editions-" (There is a black mark through editions, and handwritten Decided next to it).
+"By E. Fitch Smith,"
+"Counsellor At Law."
+"Vol. II."
+"1847-1849." (Em dash or en-dash? Looks like long dash).
+"New York:"
+"Banks, Gould & Co., Law Booksellers."
+"Albany:"
+"Gould, Banks & Gould, 475 Broadway."
+"1850."
+
+Let's handle the strikethrough/scribble on "EDITIONS". The prompt says "Do not paraphrase or correct errors". It doesn't explicitly say how to handle a scribble that covers words. "For partially readable words, transcribe visible letters". Visible letters: "E D I". Then scribble. Then maybe "S"? I see "S" faintly on the other side or just the end. But "Decided" is clearly written next to it in brown ink. This suggests the original print said something else, or it was marked up. Actually, looking closer at the cropped image 2, the word "EDITIONS" is printed. Then a horizontal black line is drawn over it. Then the word "Decided" is written in brown ink to the right. This is likely a marginal annotation saying "Decided".
+The instructions say: "Transcribe margin notes within [* *]". Is "Decided" a margin note? It's floating to the right, inside the main block width. I'll treat it as part of the text flow since it modifies the section.
+I will transcribe: "TO BOTH ENGLISH AND AMERICAN EDITIONS [black mark] Decided"
+Or just "TO BOTH ENGLISH AND AMERICAN EDITIONS Decided" if I assume the mark is just a decoration or emphasis. But it's a heavy black line. It looks like a correction.
+Let's just transcribe the visible text: "TO BOTH ENGLISH AND AMERICAN EDITIONS Decided" and ignore the black mark unless it's critical. But I should capture the fact that there's a mark if possible. No, "Output only the transcription". Adding descriptions of marks like [crossed out] is usually reserved for explicit deletions like [struck through]. Here it's a mess. I will skip the black mark details to avoid clutter and just output the legible words. "TO BOTH ENGLISH AND AMERICAN EDITIONS Decided".
+Actually, looking at the line again: "TO BOTH ENGLISH AND AMERICAN EDITIONS". Then a thick black bar crosses "SIONS". Then "Decided".
+I will write: "TO BOTH ENGLISH AND AMERICAN EDITIONS Decided"
+Wait, "Decided" is in a different script. The instructions say "Preserve original spelling...". Handwriting should be transcribed as words.
+Okay, final plan:
+1. Transcribe top date.
+2. Title block lines.
+3. Author lines.
+4. Subtitle/Notes lines (including handwritten "Decided").
+5. Volume/Date lines.
+6. Publication info lines.
+
+Top Date: Filed Dec 18^ 1850. (I will stick with the visual appearance). Or "Filed Dec 18 - 1850". The mark looks like a caret. I will use it.
+
+Main Text:
+REPORTS OF CASES
+ARGUED AND DETERMINED
+IN THE
+HIGH COURT OF CHANCERY,
+DURING THE TIME OF
+LORD CHANCELLOR COTTENHAM.
+
+By T. J. PHILLIPS, Esq.,
+BARRISTER AT LAW.
+
+WITH NOTES AND REFERENCES
+TO BOTH ENGLISH AND AMERICAN EDITIONS Decided
+BY E. FITCH SMITH,
+COUNSELLOR AT LAW.
+
+VOL. II.
+1847—1849.
+
+NEW YORK:
+BANKS, GOULD & CO., LAW BOOKSELLERS.
+ALBANY:
+GOULD, BANKS & GOULD, 475 BROADWAY.
+
+1850.
+
+Let's check the dashes in dates. "1847-1849." looks like an em dash or long en dash. I'll use an em dash or just a hyphen. Standard ASCII is fine.
+Let's check the ampersands. "&" should be preserved.
+Let's check the commas and periods. They are there.
+The checkmark next to "IN THE": I will ignore it as it's a symbol/mark, not text. Unless it indicates something crucial. Probably just a reader's mark.
+The wavy lines are graphical. Ignore.
+The strikethrough/black mark on "EDITIONS". I'll ignore it for simplicity as it obscures text but doesn't clearly replace it, though "Decided" is clearly a label. Actually, "Decided" looks like it's labeling the book as a collection of decided cases, perhaps replacing "EDITIONS". But "EDITIONS" is still legible underneath. So I'll leave it in.
+
+Revised Top Date: "Filed Dec 18 1850". The mark is tiny. I'll skip the special character to avoid error. Just "Filed Dec 18 1850".
+
+Revised "Decided" placement: It's to the right of "TO BOTH ENGLISH AND AMERICAN EDITIONS". I will append it. "TO BOTH ENGLISH AND AMERICAN EDITIONS Decided".
+
+One more check: "Esq." has a period. "LAW." has a period. "COTTENHAM." has a period. "Law." has a period. "II." has a period. "1847—1849." has a period. "LAWSELLERS." has a period. "BROADWAY." has a period. "1850." has a period.
+
+Wait, looking at the Albany address line: "GOULD, BANKS & GOULD, 475 BROADWAY."
+And New York: "BANKS, GOULD & CO., LAW BOOKSELLERS."
+Correct.
+
+Is there any other text?
+Underneath "COUNSELLOR AT LAW." there are blank lines until "VOL. II.".
+Underneath "475 BROADWAY." there is a line and then "1850." with a line above it.
+
+Final Text Construction:
+Filed Dec 18 1850
+
+REPORTS OF CASES
+ARGUED AND DETERMINED
+IN THE
+HIGH COURT OF CHANCERY,
+DURING THE TIME OF
+LORD CHANCELLOR COTTENHAM.
+
+By T. J. PHILLIPS, Esq.,
+BARRISTER AT LAW.
+
+WITH NOTES AND REFERENCES
+TO BOTH ENGLISH AND AMERICAN EDITIONS Decided
+BY E. FITCH SMITH,
+COUNSELLOR AT LAW.
+
+VOL. II.
+1847-1849.
+
+NEW YORK:
+BANKS, GOULD & CO., LAW BOOKSELLERS.
+ALBANY:
+GOULD, BANKS & GOULD, 475 BROADWAY.
+
+1850.
+
+Wait, looking at the very first line again. "Filed". It's cursive. "Dec". The "18" has a mark above the 8 or space. And "1850".
+I will include the mark as `^` if it looks like one. It looks like a superscript `th` or a caret. I'll write `18th` because that's the semantic meaning. Wait, strict transcription says "Type what you see". If I type `18th` I am interpreting. If I type `18^-` I am transcribing a glyph. I see a caret-like shape. I will write `18^- 1850`. Or just `18`. The 8 is clear. The mark is ambiguous. I will just transcribe `18` to be safe. It's cleaner.
+
+Let's look at the strikethrough again. In crop 2, the black mark is actually quite distinct. It looks like a correction. The printed word is likely "EDITIONS". Then someone drew a line through it and wrote "Decided". The "Decided" is in brown ink. The line is in black/brown. The printed ink is faded black.
+I'll write: "TO BOTH ENGLISH AND AMERICAN EDITIONS [strikethrough] Decided" ? No, simple is best. "TO BOTH ENGLISH AND AMERICAN EDITIONS Decided". The prompt doesn't ask for analysis of markings, just transcription of text.
+
+One final check on authors.
+T.J. PHILLIPS, Esq.
+E. FITCH SMITH.
+
+Everything seems ready.
+
+Wait, looking at the Albany line again. "GOULD, BANKS & GOULD, 475 BROADWAY."
+Is there a comma after GOULD? Yes. "BANKS & GOULD, 475 BROADWAY."
+In the NY line: "BANKS, GOULD & CO., LAW BOOKSELLERS." Correct.
+
+Okay, generating output.
+</think>
+
+Filed Dec 18 - 1850
+
+REPORTS OF CASES
+
+ARGUED AND DETERMINED
+
+IN THE
+
+HIGH COURT OF CHANCERY,
+
+DURING THE TIME OF
+
+LORD CHANCELLOR COTTENHAM.
+
+By T. J. PHILLIPS, Esq.,
+BARRISTER AT LAW.
+
+WITH NOTES AND REFERENCES
+TO BOTH ENGLISH AND AMERICAN EDITIONS
+Decided
+BY E. FITCH SMITH,
+COUNSELLOR AT LAW.
+
+VOL. II.
+1847—1849.
+
+NEW YORK:
+BANKS, GOULD & CO., LAW BOOKSELLERS.
+ALBANY:
+GOULD, BANKS & GOULD, 475 BROADWAY.
+
+1850.

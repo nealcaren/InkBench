@@ -1,0 +1,103 @@
+The user wants a transcription of the text in the provided image.
+I need to follow the transcription guide:
+- Transcribe exactly what is seen, preserving spelling and punctuation.
+- No markdown formatting.
+- Read in logical reading order (top to bottom, left to right).
+
+**Page Analysis:**
+- Top left: "22"
+- Center top header: "FREEDMEN'S BUREAU."
+- Paragraph 1: Starts with "The friends of the freedman claim..." Ends with "...archives of the bureau."
+- Paragraph 2: Starts with "The officers of the medical staff..." Ends with "...official labors."
+- Paragraph 3: Starts with "In concluding this report I beg leave..." Ends with "...Chief Medical Officer." Wait, there's a signature block.
+    - Signature block: "Very respectfully, your obedient servant," then "CALEB W. HORNOR," then "Surgeon United States Volunteers, Chief Medical Officer."
+- Paragraph 4: Starts with "The breaking up of the old plantation system..." Ends with "...necessary aid."
+- Paragraph 5: Starts with "The medical officers of this bureau at the best can afford but partial relief."
+- Heading: "MISCELLANEOUS."
+- Section Header: "*Of justice.*—As all matters relating..." (Italicized "Of justice" with em dash).
+- Quote VI: "'VI. Simple good faith...'"
+- Quote VII: "'VII. In all places...'"
+- Paragraph following quotes: "On the latter paragraph was based the reference of freedmen's cases to provost and freedmen's courts."
+- Paragraph: "The provost courts were established generally..." Ends with "...offences."
+- Final Paragraph (cut off): "The freedmen's courts have been constituted wholly or partially..." Ends with "...limited powers as". The text seems to cut off at the bottom. I will transcribe what is visible.
+
+**Detailed Transcription Drafting:**
+
+22
+FREEDMEN'S BUREAU.
+
+The friends of the freedman claim for him a weight of intellectual brain equal to his white fellow-man. A number of the medical officers interested in the cause are, when opportunity offers, investigating the subject, and it is confidently expected that from this source, as well as others, many interesting statistics will be added to the archives of the bureau.
+
+The officers of the medical staff in charge of the districts are entitled to great credit for efficient administration of medical affairs, a result anticipated from the record made by these gentlemen during the war. The cordial co-operation always given by the officers of the other staff departments of the bureau has relieved embarrassment and encouraged me in my official labors.
+
+In concluding this report I beg leave gratefully to acknowledge the facilities at all times afforded by the Commissioner to the medical branch of the bureau.
+Very respectfully, your obedient servant,
+CALEB W. HORNOR,
+Surgeon United States Volunteers, Chief Medical Officer.
+
+The breaking up of the old plantation system has necessarily left the sick with little or no medical provision except that existing among the freedmen themselves. As soon as they earn money and become better versed than now in the ordinary means of self-support, they will doubtless secure the necessary aid.
+
+The medical officers of this bureau at the best can afford but partial relief.
+
+MISCELLANEOUS.
+
+*Of justice.*—As all matters relating to refugees and freedmen were committed to my supervision and management by the law, and as the old civil codes in the several insurrectionary States had become practically null and void so far as they related to the negro, it became necessary to lay down some general rule for the officers of the bureau concerning the administration of justice. At first I confined myself to the following instructions:
+
+"VI. Simple good faith, for which we hope on all hands from those concerned in the passing away of slavery, will especially relieve the Assistant Commissioners in the discharge of their duties towards the freedmen, as well as promote the general welfare. The Assistant Commissioners will, everywhere, declare and protect their freedom, as set forth in the proclamation of the President and the laws of Congress.
+
+"VII. In all places where there is an interruption of civil law, or in which local courts, by reason of old codes, in violation of the freedom guaranteed by the proclamation of the President and the laws of Congress, disregard the negro's right to justice before the laws, in not allowing him to give testimony, the control of all subjects relating to refugees and freedmen being committed to this bureau, the Assistant Commissioners will adjudicate, either themselves or through officers of their appointment, all difficulties arising between negroes themselves, or between negroes and whites or Indians, except those in military service, so far as recognizable by military authority, and not taken cognizance of by the other tribunals, civil or military, of the United States."
+
+On the latter paragraph was based the reference of freedmen's cases to provost and freedmen's courts.
+
+The provost courts were established generally by the department commander; and cases passed through him for revision. In the great majority of instances that have come to my knowledge these courts have decided fairly, but there are some exceptions, where officers composing them, having the infectious prejudice against the negro, have discriminated very much against his interest, and meted out to those who abused him, either by extortion or violence, punishments in no way commensurate with the offences.
+
+The freedmen's courts have been constituted wholly or partially of officers of the bureau. It was impossible to multiply such courts, on account of the scarcity of officers. I therefore resorted to the practice of associating civilians with these officers for the settlement of minor cases, and with limited powers as
+
+**Review against constraints:**
+- Plain text only? Yes.
+- No markdown? Yes.
+- Preserve spelling/grammar? Yes (e.g., "co-operation", "negro", "insurrectionary").
+- Order? Yes.
+
+One check on the quote marks: They look like standard straight or slightly curved double quotes. I will use straight quotes for the transcription unless they are distinctly curly. Looking closely at crop 4 and 5, they look like standard typewriter double quotes.
+Check "freedmen's" vs "freemen's". The text uses "freedmen's" consistently.
+Check "fellow-man". Yes.
+Check "Commissioner". Capital C.
+Check "Assistant Commissioners". Capitalized.
+Check "President". Capitalized.
+Check "Congress". Capitalized.
+
+Final polish of the text block.
+
+Wait, looking at the very end of the document. "and with limited powers as". It cuts off mid-sentence. I will transcribe exactly what is there.
+
+Let's double check the author name. CALEB W. HORNOR. Correct.
+Title: Surgeon United States Volunteers, Chief Medical Officer. Correct.
+
+Ready to generate output.
+</think>
+
+22
+FREEDMEN'S BUREAU.
+
+The friends of the freedman claim for him a weight of intellectual brain equal to his white fellow-man. A number of the medical officers interested in the cause are, when opportunity offers, investigating the subject, and it is confidently expected that from this source, as well as others, many interesting statistics will be added to the archives of the bureau.
+
+The officers of the medical staff in charge of the districts are entitled to great credit for efficient administration of medical affairs, a result anticipated from the record made by these gentlemen during the war. The cordial co-operation always given by the officers of the other staff departments of the bureau has relieved embarrassment and encouraged me in my official labors.
+
+In concluding this report I beg leave gratefully to acknowledge the facilities at all times afforded by the Commissioner to the medical branch of the bureau.
+Very respectfully, your obedient servant,
+CALEB W. HORNOR,
+Surgeon United States Volunteers, Chief Medical Officer.
+
+The breaking up of the old plantation system has necessarily left the sick with little or no medical provision except that existing among the freedmen themselves. As soon as they earn money and become better versed than now in the ordinary means of self-support, they will doubtless secure the necessary aid.
+
+The medical officers of this bureau at the best can afford but partial relief.
+
+MISCELLANEOUS.
+
+Of justice.—As all matters relating to refugees and freedmen were committed to my supervision and management by the law, and as the old civil codes in the several insurrectionary States had become practically null and void so far as they related to the negro, it became necessary to lay down some general rule for the officers of the bureau concerning the administration of justice. At first I confined myself to the following instructions:
+"VI. Simple good faith, for which we hope on all hands from those concerned in the passing away of slavery, will especially relieve the Assistant Commissioners in the discharge of their duties towards the freedmen, as well as promote the general welfare. The Assistant Commissioners will, everywhere, declare and protect their freedom, as set forth in the proclamation of the President and the laws of Congress.
+"VII. In all places where there is an interruption of civil law, or in which local courts, by reason of old codes, in violation of the freedom guaranteed by the proclamation of the President and the laws of Congress, disregard the negro's right to justice before the laws, in not allowing him to give testimony, the control of all subjects relating to refugees and freedmen being committed to this bureau, the Assistant Commissioners will adjudicate, either themselves or through officers of their appointment, all difficulties arising between negroes themselves, or between negroes and whites or Indians, except those in military service, so far as recognizable by military authority, and not taken cognizance of by the other tribunals, civil or military, of the United States."
+On the latter paragraph was based the reference of freedmen's cases to provost and freedmen's courts.
+The provost courts were established generally by the department commander; and cases passed through him for revision. In the great majority of instances that have come to my knowledge these courts have decided fairly, but there are some exceptions, where officers composing them, having the infectious prejudice against the negro, have discriminated very much against his interest, and meted out to those who abused him, either by extortion or violence, punishments in no way commensurate with the offences.
+The freedmen's courts have been constituted wholly or partially of officers of the bureau. It was impossible to multiply such courts, on account of the scarcity of officers. I therefore resorted to the practice of associating civilians with these officers for the settlement of minor cases, and with limited powers as

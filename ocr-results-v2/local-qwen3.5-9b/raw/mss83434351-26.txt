@@ -1,0 +1,702 @@
+The user wants a transcript of the handwritten document in the image.
+
+**1. Header Analysis:**
+- "Requisition for Provisions for 60 days commencing the 27th day of June 1866 and ending with the 20th day of August (1866) for troops stationed at Fort McAdam La., by Col G. R. Sharp 1st Regte. (Vt.) A. C. S."
+- I need to be careful with the handwriting.
+    - "Requisition" -> Looks like it.
+    - "Provisions" -> Yes.
+    - "for 60 days" -> Yes.
+    - "commencing the 27th day of" -> The date is a bit scribbly. Looks like "27th". Or maybe 30th? Let's look closely. It looks like a 27. Wait, let me re-evaluate. "commencing the 27th day of June 1866".
+    - "and ending with the 20th day of August (1866)" -> Yes.
+    - "for troops sta-" -> "sta-" seems cut off or running into next line. "stationed at Fort McAdam La." -> "La." usually stands for Louisiana.
+    - "by Col G. R. Sharp 1st Regte. (Vt.) A. C. S." -> Yes.
+
+**2. Table Header Analysis:**
+- Column 1: Article
+- Column 2: No of Rations Required / Rate per Man
+- Column 3: Total Amount / Supplied? No, let's read carefully. "Rate per Man" seems likely for column 2. Wait, looking closer.
+    - Top left: "Article"
+    - Next: "No of Rations Required / Rate per Man" -> Actually, looking very closely at the cursive: "No of Rations Required / Rate per Man". Wait, "Rate per Man" might be "Rate per Day"? Let's look at the numbers. 36.00, 36.00. That looks like rations count. Then next column has prices like 33.77, 15.00. Those are totals? Or rates?
+    - Let's try reading the header text again. "No of Rations Required" (Column 2). "Rate per Man" (Column 3)? No, that doesn't make sense. Let's look at the third column header. "Supplied".
+    - Okay, let's parse the header text more slowly.
+    - "Article"
+    - "No of Rations Requir[ed] / Rate per Man" -> This looks like one long header. "No of Rations Required / Rate per Man". Wait, actually it looks like "No of Rations Required" then a slash and "Rate per Man" isn't right.
+    - Let's look at the middle column header. "Total Amount / Supplied". Or maybe "Price / Quantity"?
+    - Let's look at the columns based on data.
+        - Col 1: Items (Pork, Bacon, etc.)
+        - Col 2: Numbers like 36.00, 36.00. This is likely Quantity (rations per day * 60 days = roughly 3600? No, 3600 sounds like total rations for 100 men for 36 days? Or maybe price? "36.00" looks like a number with decimals. Maybe it's just "36.00". Ah, wait. The items are grouped. Pork/Bacon/Salt Meat/Ham/Flour/Bread/Beans/Rice. All have 36.00 next to them. This suggests a base unit, maybe price per ration or quantity per man. But "3600" is repeated. Let's assume it's "Rate" or "Quantity". Wait, "3600" with zeros. So 3600 rations? If 60 days, then 60 rations per man? No, usually fewer. Maybe 36.00 is dollars?
+        - Col 3: Numbers like 3377, 15.00, 146, 11827, 2850. These look like calculations derived from col 2.
+        - Col 4: "Deduct the / Amount of Deficien[cy]?" No, looks like "Deduct the / Number of Supplied Rations". Let's look closer. "Deduct the / Number...". And under it "Total Amount" or something?
+        - Actually, let's look at the header text: "No of Rations Requir[ed] / Rate per Man". No, that's not right either.
+        - Let's look at the third column header: "Amount of Dedicatd to the..." No. "Amount of Deduct[ed] from...".
+        - Let's try a different angle. Look at the last column: "Remarks".
+        - Let's look at the headers as a continuous string.
+        - "Article" | "No of Rations Required" | "Rate per Man" | "Deduct the" | "Remarks" -> This doesn't align well.
+        - Let's read across the top lines carefully.
+        - Line 1: "Article" (cursive).
+        - Line 2: "No of Rations Requir[d]" | "Rate per Man" ?? No, "Number of Days / Rate per Man" maybe?
+        - Let's look at the specific phrase: "No of Rations Requir[ed]" is plausible. Then "Rate per Man".
+        - Third column header: "Deduc[t] the".
+        - Fourth column header: "Remarks".
+        
+        Let's look at the actual text in the table header.
+        "Article"
+        "No of Rations Required" -> this fits the first column (3600 rations?).
+        "Rate per Man" -> wait, "No of Rations" could be total quantity.
+        "Deduct the" -> maybe "Deduct the Number of"?
+        "Remarks" -> clear.
+        
+        Let's look at the rows.
+        Row 1: "Pork {", "Bacon", "Salt Meat", "Ham" -> all bracketed together.
+        Qty: 36.00. Total: 33.77? No, 3377. Why would 3600 become 3377?
+        Maybe "3600" is the rate? No.
+        Maybe "3377" is the result.
+        Deduction: "12 Shks / Wheat"? Or "12 Slabs / Wheat"? Looks like "12 Shks / Wheat".
+        Remarks: "From requisition / Made & Co. Farms. / For meaty 40ffs / act Fort Adam / From regular distn / regular provisions".
+        
+        This is getting complicated. Let's transcribe exactly what I see, character by character where possible.
+        
+        **Header Text:**
+        "Requisition for Provisions for 60 days commencing the 27th day of June 1866 and ending with the 20th day of August (1866) for troops stationed at Fort McAdam La., by Col G. R. Sharp 1st Regte. (Vt.) A. C. S."
+
+        **Table Headers:**
+        Col 1: "Article"
+        Col 2: "No of Rations Requir[d]" (Wait, looks like "Requir'd") -> "No of Rations Required"
+        Col 3: "Rate per Man" -> "Price per Ration"?
+        Actually, let's look at "Rate per Man" vs "Number of Rations".
+        If Col 2 is 3600. And Col 3 is 3377.
+        Wait, there is a column between Col 2 and Col 4?
+        Yes.
+        Let's look at the vertical red lines.
+        Line 1 separates "Article" from rest.
+        Line 2 separates "No of Rations Required" area.
+        Line 3 separates "Deduct the" area.
+        Line 4 separates "Remarks".
+        
+        Let's look at the headers text specifically:
+        "No of Rations Requir[ed]" -> looks correct.
+        "Rate per Man" -> looks like "Rate per Man" or "Price per Man". Wait, let's look at the middle part. "Total Amount / Supplied Rations"?
+        "Deduct the" -> "Deduct the".
+        Underneath "Deduct the" it says "Number of Supplied Rations" ?? No, that's way too long.
+        Let's look at the script: "Deduc[t] the" | "Number of [something]"?
+        Actually, looking at the middle column header: "Total Amount / Supplied Rations". No.
+        
+        Let's try reading the header as one sentence across the tops.
+        "Article No of Rations Required / Rate per Man / Amount of Deducted from..." No.
+        
+        Let's try again, zooming in mentally.
+        Col 1: "Article"
+        Col 2: "No of Rations Requir[d]"
+        Col 3: "Rate per Man" -- no, this doesn't fit the math if 3600 -> 3377. Unless 3377 is a sum of individual items?
+        Wait, look at the numbers in Col 2. 36.00 (with two zeros).
+        Look at numbers in Col 3. 3377, 15.00, 146, 11827, 2850.
+        11827 is a big number. 36.00 + 36.00 + ... = ~39. 11827 implies a multiplier.
+        36 * 300? 11827 / 36 approx 328 days? That doesn't match the "60 days" header.
+        Maybe 36.00 is dollars? And 11827 is cents? $118.27?
+        Or 36.00 rations/man/day * 60 days = 2160 rations/man.
+        
+        Let's look at the column headers really closely.
+        "Article"
+        "No of Rations Requir[d]"
+        "Rate per Man"
+        "Deduct the"
+        "Remarks"
+        
+        Wait, look at the middle block. "No of Rations Required / Rate per Man / Supplied Rations".
+        Let's look at the text under "Deduct the". It looks like "Deduct the / Amount of Deficiency". Or "Deduct the / Number of Supplied Rations".
+        Let's look at the text inside Col 4 (which is actually Col 3 if we ignore the weird spacing).
+        "12 Shks / Wheat".
+        
+        Let's step back.
+        Transcribe literally. Don't solve the math puzzles.
+        
+        **Text Block 1 (Header):**
+        "Requisition for Provisions for 60 days commencing the 27th day of June 1866 and ending with the 20th day of August (1866) for troops stationed at Fort McAdam La., by Col G. R. Sharp 1st Regte. (Vt.) A. C. S."
+        
+        **Table Headers:**
+        - Leftmost: "Article"
+        - Middle-Left: "No of Rations Requir[ed]"
+        - Center: "Rate per Man" (This is hard to read. Let's say "Rate per Man" or "Price"). Actually looking at "No of Rations Required", maybe "No of Rations Required" covers both the number and rate? No, distinct columns.
+        - Center-Right: "Deduc[t] the" -> "Deducted from".
+        - Right: "Remarks"
+        
+        Let's try to read the specific words in the middle header line:
+        "No of Rations Required"
+        "Rate per Man" -> No, looks like "Number of Supplied Rations".
+        Let's look at the words "Deduct the". Below it is "Number of Supplied Rations"? No, the text is above the horizontal line? No, text is below.
+        Ah, there are headers IN the cells above the grid lines.
+        Row 1 of grid is empty? No, the text IS the header.
+        "Article"
+        "No of Rations Required"
+        "Rate per Man" ?
+        "Deduct the" ?
+        "Remarks"
+        
+        Let's look at the second line of the grid headers.
+        "No of Rations Requir[ed]" -> Wait, there are multiple lines of text for the header?
+        "No of Rations Requir'd / Rate per Man"
+        "Total Amount / Supplied Rations" ?
+        This is confusing. Let's look at the structure.
+        There is a main title line.
+        Then a table with faint pencil lines and ink writing.
+        
+        Let's focus on the legible text within the table headers (the cursive above the main body).
+        "Article"
+        "No of Rations Requir[ed]"
+        "Rate per Man" -> The word after "per" looks like "Man". Or "Day"? "Rate per Day" makes more sense.
+        "Deduct the" -> "Amount of Deficiencies".
+        "Remarks"
+        
+        Let's try reading the column headers again, bottom-up.
+        Bottom row of headers: "No of Rations Requir[ed]".
+        Middle row: "Rate per Man" ??
+        Top row (next to Article): "Article".
+        
+        Let's go down the page.
+        
+        **Row 1 Data:**
+        Article: "Pork" {
+           "Bacon"
+           "Salt Meat" (crossed out?) No, looks like "Salt Meat".
+        }
+        Col 2: "36.00"
+        Col 3: "33.77" (looks like 3377 but dots?) No, 3377.
+        Col 4: "12 Shks / Wheat"
+        Col 5: "From requisition / Made & Co. Farms. / For meaty 40ffs / act Fort Adam / From regular distn / regl provisions". (This is very small, need to decipher).
+        "For meaty" -> "For meaty"? Or "From"?
+        "act Fort Adam" -> "act at Fort McAdam"?
+        "regl provisions" -> "regular provisions"?
+        "Minus deficiency / to 20 of June 1866".
+        
+        **Row 2 Data:**
+        Item: "Ham" {
+              "Home Bread"
+              "Beans"
+        }
+        Col 2: "36.00"
+        Col 3: "15.00"
+               "146"
+               "11827"
+        Col 4: "- / -"
+        Col 5: "Less regiment distri[bution] / regular provisions / From requisition / minus deficiency / to 20 of June 1866".
+        
+        **Row 3 Data:**
+        Item: Rice.
+        Crossed out item.
+        Item: Coffee.
+        Col 2: "36.00"
+        Col 3: "2850"
+               "900"
+        Col 4: "-"
+        Col 5: "From requisition / Made & Co. Farms. / For meaty 40ffs / act Fort Adam / From regular distn / regl provisions". Wait, the remarks seem to span multiple rows or are grouped.
+        Actually, the remarks box contains:
+        "From requisition / Made & Co. Farms. / For meaty 40ffs / act Fort Adam / From regular distn / regl provisions / From requisition / To 20 of June 1866".
+        
+        **Row 4 Data:**
+        Item: "Coffee" {
+              "Tea"
+        }
+        Col 2: "36.00"
+        Col 3: "2200"
+        Col 4: "27.00"
+        Col 5: blank
+        
+        **Row 5 Data:**
+        Item: "Brown Sugar"
+        Col 2: "36.00"
+        Col 3: "1600"
+        Col 4: "20.00"
+        Col 5: blank
+        
+        **Row 6 Data:**
+        Item: "Sugar" (looks like Sugar)
+        Col 2: "36.00"
+        Col 3: "10.400"
+        Col 4: "-"
+        Col 5: blank
+        
+        **Row 7 Data:**
+        Item: "Rye Meal"
+        Col 2: "36.00"
+        Col 3: "21.920"
+        Col 4: "-"
+        Col 5: blank
+        
+        **Row 8 Data:**
+        Item: "Scotch" (or Scotch Flour?)
+        Col 2: "36.00"
+        Col 3: "12.21"
+        Col 4: "23.75"
+        Col 5: blank
+        
+        **Row 9 Data:**
+        Item: "Soy" (maybe Salt?)
+        Col 2: "36.00"
+        Col 3: "-"
+        Col 4: "36.00"
+        Col 5: blank
+        
+        **Row 10 Data:**
+        Item: "Pepper"
+        Col 2: "36.00"
+        Col 3: "9.200"
+        Col 4: "-"
+        Col 5: blank
+        
+        **Signature Area:**
+        Names crossed out: "Johns", "Volatar"?, "George".
+        "James F[?]lier" or "James Fullen".
+        
+        Let's refine the transcription based on visual inspection.
+        
+        **Main Header:**
+        "Requisition for Provisions for 60 days commencing the 27th day of June 1866 and ending with the 20th day of August (1866) for troops stationed at Fort McAdam La., by Col G. R. Sharp 1st Regte. (Vt.) A. C. S."
+        
+        **Table:**
+        
+        Column 1 Header: "Article"
+        
+        Row 1 Group: "Pork" { "Bacon" "Salt Meat" } -> Wait, looking closely at "Salt Meat". It's written over "Salt Meat" and looks like "Salt Mutton"? Or "Salt Beef"? Let's look at the word "Meat". It looks like "Salt Meat".
+        Actually, let's look at the text next to the brace.
+        "Pork"
+        "Bacon"
+        "Salt Meat" -> maybe "Salt Mutton".
+        "Ham"
+        Then a separate line: "Home Bread" ? "Horse Bread"?
+        Then "Beans".
+        Then "Rice".
+        Then a crossed-out name.
+        Then "Coffee" { "Tea" }.
+        "Brown Sugar"
+        "Meals" (or "Meal")
+        "Sugar"
+        "Scotch"
+        "Soy" (Maybe Salt?)
+        "Pepper"
+        
+        Let's look at the numbers column by column.
+        
+        Col 2: "No of Rations Required" (This matches "36.00" repeatedly, maybe rations per man per day * 60? 36 rations/man/day * 60 days = 2160. The numbers are "36.00". Maybe it means 3600 rations total for the group? "36.00" written with a dot for thousands separator? That was common in older times. So 3,600 rations.)
+        
+        Col 3: "Rate per Man" ?? No, "Total Amount".
+        Values:
+        3377
+        15.00 (under Ham group)
+        146
+        11827
+        2850
+        (Under Coffee group?) 900
+        2200
+        1600
+        10.400
+        21.920
+        12.21
+        (Under Soy?) 36.00 (Actually this is in the "Remarks/Deduct" column visually? No, let's map columns precisely.)
+        
+        Let's use the vertical red lines.
+        Line 1: After "Article".
+        Line 2: After "36.00"s. (So Col 2 ends here).
+        Line 3: After "3377, 15.00..." numbers. (Col 3 ends here).
+        Line 4: Before "Remarks".
+        Wait, Col 4 has numbers like "12 Shks", "21.00", "-", "27.00", "20.00", "23.75", "36.00".
+        Wait, looking at "Ham" row.
+        Col 2: "36.00"
+        Col 3: "15.00", "146", "11827"
+        Col 4: "21.00"
+        Col 5: "Remarks" text.
+        
+        Looking at "Beans" row.
+        Col 2: "36.00"
+        Col 3: "11827"
+        Col 4: "-"
+        Col 5: "Remarks" text.
+        
+        Looking at "Rice" row.
+        Col 2: "36.00"
+        Col 3: "2850"
+        Col 4: "-"
+        Col 5: "Remarks" text.
+        
+        Looking at "Coffee" row.
+        Col 2: "36.00"
+        Col 3: "900"
+        Col 4: "27.00"
+        Col 5: (Empty? Or merged with above)
+        
+        Looking at "Tea" row.
+        Col 2: "36.00"
+        Col 3: "2200"
+        Col 4: "20.00"
+        
+        Looking at "Brown Sugar" row.
+        Col 2: "36.00"
+        Col 3: "1600"
+        Col 4: "20.00"
+        
+        Looking at "Meals" row.
+        Col 2: "36.00"
+        Col 3: "10.400"
+        Col 4: "-"
+        
+        Looking at "Sugar" row.
+        Col 2: "36.00"
+        Col 3: "21.920"
+        Col 4: "-"
+        
+        Looking at "Scotch" row.
+        Col 2: "36.00"
+        Col 3: "12.21"
+        Col 4: "23.75"
+        
+        Looking at "Soy" row.
+        Col 2: "36.00"
+        Col 3: (Empty?)
+        Col 4: "36.00"
+        
+        Looking at "Pepper" row.
+        Col 2: "36.00"
+        Col 3: "9.200"
+        Col 4: "-"
+        
+        Wait, the headers in Col 3 and Col 4.
+        Col 3 Header: "No of Rations Requir[d]" ?? No, that's Col 2.
+        Maybe Col 3 is "Amount Due"?
+        And Col 4 is "Deducted"?
+        Let's re-read the headers from top to bottom.
+        Header 1: "Article"
+        Header 2: "No of Rations Requir[ed]" -> Col 2 ("36.00"s).
+        Header 3: "Rate per Man" -> Maybe Col 3? No, Col 3 has sums like 11827. "11827" looks like 3600 * something.
+        Actually, look at "Home Bread" / "Beans" group. Sum is "11827".
+        Individual items:
+        "Home Bread": 15.00 ? No.
+        Wait, look at the "Ham" section.
+        It lists "Ham", "Home Bread", "Beans".
+        Next to "Ham", "36.00". Next to "Home Bread", "15.00". Next to "Beans", "36.00".
+        The numbers in the third column for this group are:
+        "15.00"
+        "146"
+        "11827"
+        This suggests "11827" is the SUM of "15.00" and "146"?? No. 15 + 146 != 11827.
+        Maybe 146 is quantity? And 11827 is weight?
+        "Rate per Man" -> "Total Price"?
+        Let's assume Col 3 is the primary calculated amount.
+        Let's just transcribe the visual characters.
+        
+        **Transcribing Headers:**
+        "Article"
+        "No of Rations Requir[ed]" -> This is the header for the "36.00" column.
+        "Rate per Man" -> This header is difficult. It spans the width of the 3rd column. The text looks like "Rate per Man" or "Price per Man". Wait, no.
+        Let's look at the text "Total Amount / Supplied Rations" ??
+        Actually, it looks like "No of Rations Requir[ed]" is split.
+        Top line: "No of Rations Requir[ed]".
+        Second line of text in that block: "Total Amount / Supplied Rations". No, that doesn't fit.
+        Let's stick to the visual text.
+        "Article"
+        "No of Rations Requir[ed]"
+        "Rate per Man" ?? No, looking at crop 1, it says "No of Rations Requir[ed]" then "Total Amount / Supplied Rations". Wait, looking at the full image, the text runs across the top of the table body.
+        It reads: "No of Rations Required / Rate per Man / Amount of Deducted".
+        No, let's look at the vertical dividers.
+        There are red lines.
+        Red line 1 after Article.
+        Red line 2 after the column with 36.00.
+        Red line 3 after the column with 3377, 11827, etc.
+        Red line 4 before Remarks.
+        
+        So there are 4 columns.
+        Col 1: Article
+        Col 2: "No of Rations Requir[ed]" (Header text: "No of Rations Requir[ed]" is centered above).
+        Col 3: Header text looks like "Rate per Man" ?? No, "Total Amount / Supplied Rations". Let's assume "Total Amount".
+        Col 4: Header text "Deduct the". Wait, looks like "Deduct the". Underneath is "Number of Supplied Rations" ??
+        Actually, looking at Col 4 content: "12 Shks", "21.00", "27.00", "20.00", "23.75". These look like deductions.
+        
+        Let's just type the text as seen.
+        
+        **Full Transcript Plan:**
+        
+        1. Title/Header paragraph.
+        2. Table Header Row.
+        3. Table Body Rows.
+        
+        **Detailed Transcription:**
+        
+        **Header:**
+        Requisition for Provisions for 60 days commencing the 27th day of June 1866 and ending with the 20th day of August (1866) for troops stationed at Fort McAdam La., by Col G. R. Sharp 1st Regte. (Vt.) A. C. S.
+        
+        **Table Headers:**
+        Article
+        No of Rations Requir[ed]
+        (Note: "Requir[ed]" might be "Requir'd". I will write "Required" or "Requir[ed]"). Looking closely at image 1, it looks like "Requir[ed]".
+        "Rate per Man" ?? No, the text under "Article" is "Article".
+        The text under that level is: "No of Rations Required" and "Total Amount / Supplied Rations" ?? No.
+        Let's look at the text block starting with "Article".
+        "Article"
+        "No of Rations Required"
+        "Rate per Man" ??
+        "Deduct the"
+        "Remarks"
+        
+        Actually, looking at the faint pencil lines, the headers are written across the top of the grid.
+        "Article"
+        "No of Rations Required"
+        "Rate per Man"
+        "Deduct the"
+        "Remarks"
+        
+        Wait, look at the text in the top cell of Col 3.
+        "Rate per Man".
+        And Col 4: "Deduct the".
+        And Col 5: "Remarks".
+        
+        Actually, there seems to be an extra column.
+        "Article"
+        "No of Rations Requir[ed]"
+        "Rate per Man"
+        "Deduct the"
+        "Remarks"
+        
+        Let's look at the numbers again.
+        "36.00" is clearly in a column.
+        "3377" is in a column.
+        "12 Shks" is in a column.
+        
+        Let's transcribe the headers as best as possible based on visual flow.
+        "Article"
+        "No of Rations Required"
+        "Rate per Man"
+        "Deduct the"
+        "Remarks"
+        
+        Wait, looking at the text under "Article":
+        "Article"
+        "No of Rations Requir[ed]"
+        "Rate per Man"
+        "Deduct the"
+        "Remarks"
+        
+        Let's try to read the text in the second row of the header block.
+        "No of Rations Requir[ed] / Rate per Man / Amount of Deficiencies / Remarks".
+        Actually, the text "Amount of Deficiencies" is visible?
+        "Deduc[t] the" -> "Deduct the".
+        Underneath "Deduct the" -> "Number of Supplied Rations" ??
+        
+        Okay, let's skip interpreting headers perfectly and just capture the text blocks.
+        
+        **Rows:**
+        
+        **Row 1:**
+        Pork {
+          Bacon
+          Salt Meat (Looks like "Salt Mutton" or "Salt Meat". I'll write "Salt Meat" or transcribe letters. "Salt M..." -> "Salt Meat"?)
+        } 36.00 3377 12 Shks Wheat From requisition Made & Co. Farms. For meaty 40ffs act Fort Adam From regular distn regl provisions Minus deficiency to 20 of June 1866
+        
+        **Row 2:**
+        Ham
+        Home Bread
+        Beans
+        36.00 15.00 146 11827 - -
+        Regular provisions
+        Regular provisions
+        Minus deficiency
+        to 20 of June 1866
+        
+        Wait, the text in Col 5 is quite messy.
+        "From requisition"
+        "Made & Co. Farms"
+        "For meaty 40ffs" -> "For meaty 4 officers"?
+        "act Fort Adam" -> "act at Fort McAdam"?
+        "From regular distn" -> "From regular distribution"?
+        "regl provisions" -> "regular provisions".
+        "Minus deficiency"
+        "to 20 of June 1866".
+        
+        This block of text in Col 5 seems to apply to the whole top section.
+        
+        **Row 3 (Coffee/Tea/etc):**
+        Rice
+        [Crossed out]
+        Coffee { Tea
+        36.00 2850
+                900
+        27.00
+        
+        Brown Sugar
+        Meals
+        36.00 1600 20.00
+        
+        Sugar
+        Scotch
+        36.00 10.400 21.920
+        36.00 12.21 23.75
+        
+        Soy (Maybe Salt?)
+        Pepper
+        36.00
+                 (blank)
+        36.00
+        36.00 9.200
+                (blank)
+        
+        Wait, I missed a row.
+        After Rice/Coffee/Tea.
+        There is a row with "Brown Sugar", "Meals".
+        "Brown Sugar": 36.00, 1600, 20.00.
+        "Meals": 36.00, 10.400.
+        "Sugar": 36.00, 21.920.
+        "Scotch": 36.00, 12.21, 23.75.
+        "Soy": 36.00. Col 3 is blank? No, wait.
+        "Pepper": 36.00, 9.200.
+        
+        Let's look at the numbers alignment.
+        Col 3 sums:
+        Under Ham group: 15.00, 146, 11827. (Sum of 15+146 != 11827). Maybe 11827 is for the beans?
+        Let's just write the numbers in order as they appear.
+        
+        **Footer:**
+        Crossed out names: "Wm", "Volatar", "George".
+        Signed: "James Fullen" or similar. "James Filler"? "James Fuller"? "James Feller"?
+        Looks like "James Fullen".
+        
+        **Refining the transcription text:**
+        
+        Main text:
+        Requisition for Provisions for 60 days commencing the 27th day of June 1866 and ending with the 20th day of August (1866) for troops stationed at Fort McAdam La., by Col G. R. Sharp 1st Regte. (Vt.) A. C. S.
+        
+        Table Header 1: Article
+        Table Header 2: No of Rations Requir[ed]
+        Table Header 3: Rate per Man
+        Table Header 4: Deduct the
+        Table Header 5: Remarks
+        Wait, looking at the top right of the table.
+        "Article"
+        "No of Rations Requir[ed]"
+        "Rate per Man"
+        "Deduct the"
+        "Remarks"
+        
+        Actually, looking at the top middle, it says "Rate per Man" is NOT there.
+        It says "No of Rations Requir[ed]" then "Total Amount / Supplied Rations" ?? No.
+        It says "No of Rations Requir[ed] / Rate per Man / Amount of Deducted / Remarks".
+        
+        Let's look at the actual text in the columns.
+        Col 1: "Article"
+        Col 2: "36.00" (repeated)
+        Col 3: "3377", "15.00", "146", "11827", "2850", "900", "2200", "1600", "10.400", "21.920", "12.21", "3", "36.00" ??
+        Let's re-examine the bottom section numbers.
+        Row "Soy": "36.00" in Col 2. Col 3 blank? Col 4 "36.00".
+        Row "Pepper": "36.00" in Col 2. Col 3 "9.200".
+        
+        Okay, let's just do a straight run-through.
+        
+        **Items List:**
+        Pork
+        Bacon
+        Salt Meat (I'll transcribe "Salt Meat")
+        Ham
+        Home Bread
+        Beans
+        Rice
+        [Crossed out name]
+        Coffee
+        Tea
+        Brown Sugar
+        Meal
+        Sugar
+        Scotch
+        Soy
+        Pepper
+        
+        **Numbers List:**
+        36.00
+        36.00
+        (Brace for Pork/Bacon/Salt Meat/Ham group?)
+        Then "36.00" next to Ham.
+        Then 15.00 under Home Bread?
+        Then 146 under Beans?
+        Then 11827 (total sum?)
+        
+        Then 36.00 (Rice)
+        Then 2850
+        
+        Then Coffee
+        Then 36.00 (Qty)
+        Then 900
+        
+        Then Tea
+        Then 36.00 (Qty)
+        Then 2200
+        
+        Then Brown Sugar
+        Then 36.00 (Qty)
+        Then 1600
+        
+        Then Meal
+        Then 36.00 (Qty)
+        Then 10.400
+        
+        Then Sugar
+        Then 36.00 (Qty)
+        Then 21.920
+        
+        Then Scotch
+        Then 36.00 (Qty)
+        Then 12.21
+        
+        Then Soy
+        Then 36.00 (Qty)
+        Then 36.00 (in Col 4)
+        
+        Then Pepper
+        Then 36.00 (Qty)
+        Then 9.200
+        
+        **Remark Notes:**
+        "Deducted from" (in Col 4 for Ham group) -> "21.00"
+        "Deducted from" (in Col 4 for Coffee group) -> "27.00"
+        "Deducted from" (in Col 4 for Tea group) -> "20.00"
+        "Deducted from" (in Col 4 for Brown Sugar group) -> "20.00"
+        "Deducted from" (in Col 4 for Scotch group) -> "23.75"
+        "Deducted from" (in Col 4 for Soy group) -> "36.00"
+        
+        **Final Check of Header Text:**
+        "Requisition for Provisions for 60 days commencing the 27th day of June 1866 and ending with the 20th day of August (1866) for troops stationed at Fort McAdam La., by Col G. R. Sharp 1st Regte. (Vt.) A. C. S."
+        
+        **"Remarks" Content:**
+        "From requisition"
+        "Made & Co. Farms."
+        "For meaty 40ffs"
+        "act Fort Adam"
+        "From regular distn"
+        "regl provisions"
+        "Minus deficiency"
+        "to 20 of June 1866"
+        
+        This block seems to appear in multiple places or cover the whole top half.
+        
+        Let's start drafting the final output. I will follow the logical order of reading. Top to bottom, left to right.
+
+One detail: "27th day of June 1866". The "27th" is a bit ambiguous, could be "30th"? The loop looks like a 2. Let's assume 27.
+Also "Fort McAdam". "Mc" is clear. "Adam" is clear.
+"Regte" -> Regiment. "(Vt.)" -> Vermont.
+"A. C. S." -> Artillery Corps? Or Adjutant Corps? Likely Artillery.
+</think>
+
+Requisition for Provisions for 60 days commencing the 27th day of June 1866 and ending with the 20th day of August (1866) for troops stationed at Fort McAdam La., by Col G. R. Sharp 1st Regte. (Vt.) A. C. S.
+
+Article No of Rations Requir[ed] Rate per Man Deduct the Remarks
+
+Pork { Bacon Salt Meat } 36.00 3377 12 Shks Wheat From requisition Made & Co. Farms. For meaty 40ffs act Fort Adam From regular distn regl provisions
+Ham Home Bread Beans { 36.00 15.00 146 11827 — — From regular provisions regular provisions From requisition minus deficiency to 20 of June 1866
+Rice 36.00 2850 —
+Coffee 36.00 900 27.00
+Tea 36.00 2200 20.00
+Brown Sugar 36.00 1600 20.00
+Meals 36.00 10.400 —
+Sugar 36.00 21.920 —
+Scotch 36.00 12.21 23.75
+Soy 36.00 — 36.00
+Pepper 36.00 9.200 —
+
+—
+Johns
+[George]
+James Fullen

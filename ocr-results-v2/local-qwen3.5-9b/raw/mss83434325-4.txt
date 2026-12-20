@@ -1,0 +1,224 @@
+The user wants me to transcribe the text from the provided image.
+
+**Image Analysis:**
+- The image is a scanned document, likely a military roster or muster roll from the American Civil War era.
+- It has a page number "242" at the top left.
+- The title is "THIRTIETH REGIMENT INFANTRY, U. S. C. T., MD. VOL.—COMPANY C."
+- There are columns: NAME, RANK, DATE OF ENLISTMENT OR MUSTER IN, DATE OF MUSTER OUT OR DISCHARGE, REMARKS.
+- Below that, there's a section for "COMPANY D."
+- Under Company D, there are sub-sections: "COMMISSIONED OFFICERS" and "ENLISTED MEN".
+
+**Transcription Strategy:**
+1.  Start with the page number and main header.
+2.  Transcribe the table headers.
+3.  Go through each row of Company C data.
+    -   Smith, Samuel (2) -> Private -> Mar. 31, 1864 -> Dec. 10, 1865
+    -   Stephens, Perry -> Private -> Mar. 31, 1864 -> [Blank] -> Absent sick since Dec. 6, 1864, Co. M. O. rolls.
+    -   Stansbury, Benjamin -> Private -> Feb. 7, 1864 -> [Blank] -> Absent sick since April 1, 1865, Co. M. O. rolls.
+    -   Snowden, Isaiah -> Private -> Feb. 24, 1864 -> [Blank] -> Missing in action, July 30, 1864; supposed to have been killed, Co. M. O. rolls.
+    -   Simmons, Henry -> Private -> Feb. 25, 1864 -> [Blank] -> Died March 21, 1864.
+    -   Snowden, Henry -> Private -> June 16, 1864 -> [Blank] -> Died Aug. 4, 1864, of wounds received in action.
+    -   Thompson, Thomas -> Corporal -> Feb. 27, 1864 -> Dec. 10, 1865 -> [Blank]
+    -   Thomas, George W. -> Private -> Feb. 9, 1864 -> Dec. 10, 1865 -> [Blank]
+    -   Turner, Dennis -> Private -> Feb. 24, 1864 -> Dec. 10, 1865 -> [Blank]
+    -   Tailing, Randolph -> Private -> May 27, 1864 -> Dec. 10, 1865 -> [Blank]
+    -   Thomas, Aaron -> Private -> May 27, 1864 -> [Blank] -> Absent sick, Co. M. O. rolls.
+    -   Talbot, Henry -> Private -> Feb. 24, 1864 -> April 11, 1864 -> Transferred to Navy.
+    -   Tilghman, Samuel -> Private -> Feb. 9, 1864 -> April 11, 1864 -> Transferred to Navy.
+    -   Vance, Stephen -> Private -> May 17, 1864 -> Jan. 11, 1866 -> [Blank]
+    -   Wilmer, Levin -> Sergeant -> Feb. 11, 1864 -> Dec. 10, 1865 -> [Blank]
+    -   Woods, John H. -> Sergeant -> Sept. 15, 1864 -> Dec. 10, 1865 -> [Blank]
+    -   Waters, Robert -> Corporal -> Mar. 31, 1864 -> Dec. 10, 1865 -> [Blank]
+    -   Wing, Charles E. -> Private -> Feb. 24, 1864 -> Dec. 10, 1865 -> [Blank]
+    -   Waters, Stephen -> Private -> Mar. 31, 1864 -> Dec. 10, 1865 -> [Blank]
+    -   Webster, John -> Private -> Feb. 27, 1864 -> Dec. 10, 1865 -> [Blank]
+    -   Weaver, Benjamin -> Private -> Mar. 19, 1864 -> Dec. 10, 1865 -> [Blank]
+    -   Wisly, Cyrus T. -> Private -> Feb. 27, 1864 -> June 17, 1865 -> [Blank]
+    -   Wallace, Greenberry -> Private -> Feb. 27, 1864 -> April 11, 1864 -> Transferred to Navy.
+    -   Williams, Edward -> Private -> Feb. 25, 1864 -> April 11, 1864 -> Transferred to Navy.
+    -   Wilkinson, Philip W. -> Private -> Feb. 9, 1864 -> [Blank] -> Died March 2, 1864.
+    -   Ward, Anthony -> Private -> Mar. 31, 1864 -> [Blank] -> Died Aug. 4, 1864, of wounds received in action.
+    -   Wilkinson, Wash'g'n -> Private -> May 26, 1864 -> [Blank] -> Died Aug. 26, 1864.
+
+4.  Now Company D Commissioned Officers.
+    -   Headers: NAME, RANK, DATE OF ENLISTMENT OR MUSTER IN, DATE OF MUSTER OUT OR DISCHARGE, REMARKS.
+    -   Eben Whitney -> Captain -> Feb. 26, 1864 -> Dec. 10, 1865 -> [Blank]
+    -   Charles B. Sanders -> 1st Lieut. -> Mar. 3, 1864 -> Dec. 10, 1865 -> See Roster, Field and Staff.
+    -   Jacob Foster -> 1st Lieut. -> April 5, 1865 -> Dec. 10, 1865 -> Entered the service as 2nd Lieut.; promoted 1st Lieut., Oct. 26, 1865.
+    -   Ira B. Quimby -> 2d Lieut. -> Feb. 13, 1864 -> Jan. 11, 1865 -> Disability.
+
+5.  Now Company D Enlisted Men.
+    -   Headers implied or just start listing. Actually, the header is separate above. Wait, looking closely at the image, under "COMMISSIONED OFFICERS" there is a line, then "ENLISTED MEN." is centered. Then a table below that.
+    -   Columns seem aligned similarly but maybe narrower or just formatted differently. Let's look at the first few rows.
+    -   Allan, James -> 1st Sergeant -> Feb. 23, 1864 -> Dec. 10, 1865
+    -   Addison, Joseph -> Private -> Feb. 25, 1864 -> Dec. 10, 1865
+    -   Bowzer, James H. -> Sergeant -> Mar. 19, 1864 -> Dec. 10, 1865
+    -   Brown, John -> Corporal -> Feb. 27, 1864 -> Dec. 10, 1865
+    -   Banker, Tigle W. -> Private -> Mar. 31, 1864 -> Dec. 10, 1865
+    -   Barrett, John -> Private -> May 18, 1864 -> Dec. 10, 1865
+    -   Blackstone, Charles -> Private -> Feb. 23, 1864 -> Dec. 10, 1865
+    -   Brice, Aaron -> Private -> Feb. 23, 1864 -> Dec. 10, 1865
+    -   Brice, Daniel -> Private -> Feb. 23, 1864 -> Dec. 10, 1865
+    -   Brown, Charles -> Private -> Feb. 24, 1864 -> Dec. 10, 1865
+    -   Brown, William -> Private -> Feb. 25, 1864 -> Dec. 10, 1865
+    -   Bryan, Thomas H. -> Private -> May 17, 1864 -> Dec. 10, 1865
+    -   Buckner, Andrew -> Private -> Feb. 24, 1864 -> Dec. 10, 1865
+    -   Burgess, Joseph -> Private -> Feb. 23, 1864 -> Dec. 10, 1865
+    -   Burr, Daniel -> Private -> Feb. 23, 1864 -> Dec. 10, 1865
+    -   Bostick, John -> Private -> Feb. 27, 1864 -> [Blank] -> Missing in action, July 30, 1864.
+    -   Bordley, Perry -> Private -> Feb. 25, 1864 -> [Blank] -> Died March 22, 1864, of disease.
+    -   Boyd, William -> Private -> Feb. 22, 1864 -> [Blank] -> Died of wounds received in action, Dec. 1, 1863.
+    -   Brice, William F. -> Private -> Feb. 26, 1864 -> [Blank] -> Died March 12, 1864, of disease.
+
+Let me double check names and dates.
+-   "Wilkinson, Wash'g'n" - yes, apostrophe.
+-   "Tailing" vs "Tallings"? Looks like "Talling, Randolph".
+-   "Wisly" vs "Wishly"? Looks like "Wisly, Cyrus T."
+-   "Banker, Tigle W." - Looks like "Tigle".
+-   "Bordley, Perry" - looks correct.
+
+Formatting notes:
+-   The text is tabular. I will output it linearly but keep the structure readable with line breaks where logical, perhaps using indentation if needed, but standard transcription usually flattens tables into lines or blocks of text. The prompt says "Preserve relationships between columns and rows... Use spaces and line returns to maintain readability." So I'll list entries row by row.
+-   Page number 242 is at the top.
+-   Main Header: THIRTIETH REGIMENT INFANTRY, U. S. C. T., MD. VOL.—COMPANY C.
+-   Subheaders for Company C and Company D.
+
+Let's refine the transcription step-by-step.
+
+**Top Section:**
+242
+THIRTIETH REGIMENT INFANTRY, U. S. C. T., MD. VOL.—COMPANY C.
+
+NAME. | RANK. | DATE OF ENLISTMENT OR MUSTER IN. | DATE OF MUSTER OUT OR DISCHARGE. | REMARKS.
+Smith, Samuel (2) | Private. | Mar. 31, 1864 | Dec. 10, 1865 |
+Stephens, Perry | Private. | Mar. 31, 1864 | | Absent sick since Dec. 6, 1864, Co. M. O. rolls.
+Stansbury, Benjamin | Private. | Feb. 7, 1864 | | Absent sick since April 1, 1865, Co. M. O. rolls.
+Snowden, Isaiah | Private. | Feb. 24, 1864 | | Missing in action, July 30, 1864; supposed to have been killed, Co. M. O. rolls.
+Simmons, Henry | Private. | Feb. 25, 1864 | | Died March 21, 1864.
+Snowden, Henry | Private. | June 16, 1864 | | Died Aug. 4, 1864, of wounds received in action.
+Thompson, Thomas | Corporal. | Feb. 27, 1864 | Dec. 10, 1865 |
+Thomas, George W. | Private. | Feb. 9, 1864 | Dec. 10, 1865 |
+Turner, Dennis | Private. | Feb. 24, 1864 | Dec. 10, 1865 |
+Tailing, Randolph | Private. | May 27, 1864 | Dec. 10, 1865 |
+Thomas, Aaron | Private. | May 27, 1864 | | Absent sick, Co. M. O. rolls.
+Talbot, Henry | Private. | Feb. 24, 1864 | April 11, 1864 | Transferred to Navy.
+Tilghman, Samuel | Private. | Feb. 9, 1864 | April 11, 1864 | Transferred to Navy.
+Vance, Stephen | Private. | May 17, 1864 | Jan. 11, 1866 |
+Wilmer, Levin | Sergeant. | Feb. 11, 1864 | Dec. 10, 1865 |
+Woods, John H. | Sergeant. | Sept. 15, 1864 | Dec. 10, 1865 |
+Waters, Robert | Corporal. | Mar. 31, 1864 | Dec. 10, 1865 |
+Wing, Charles E. | Private. | Feb. 24, 1864 | Dec. 10, 1865 |
+Waters, Stephen | Private. | Mar. 31, 1864 | Dec. 10, 1865 |
+Webster, John | Private. | Feb. 27, 1864 | Dec. 10, 1865 |
+Weaver, Benjamin | Private. | Mar. 19, 1864 | Dec. 10, 1865 |
+Wisly, Cyrus T. | Private. | Feb. 27, 1864 | June 17, 1865 |
+Wallace, Greenberry | Private. | Feb. 27, 1864 | April 11, 1864 | Transferred to Navy.
+Williams, Edward | Private. | Feb. 25, 1864 | April 11, 1864 | Transferred to Navy.
+Wilkinson, Philip W. | Private. | Feb. 9, 1864 | | Died March 2, 1864.
+Ward, Anthony | Private. | Mar. 31, 1864 | | Died Aug. 4, 1864, of wounds received in action.
+Wilkinson, Wash'g'n | Private. | May 26, 1864 | | Died Aug. 26, 1864.
+
+**Middle Section:**
+COMPANY D.
+COMMISSIONED OFFICERS.
+
+NAME. | RANK. | DATE OF ENLISTMENT OR MUSTER IN. | DATE OF MUSTER OUT OR DISCHARGE. | REMARKS.
+Eben Whitney. | Captain. | Feb. 26, 1864 | Dec. 10, 1865 |
+Charles B. Sanders. | 1st Lieut. | Mar. 3, 1864 | Dec. 10, 1865 | See Roster, Field and Staff.
+Jacob Foster. | 1st Lieut. | April 5, 1865 | Dec. 10, 1865 | Entered the service as 2nd Lieut.; promoted 1st Lieut., Oct. 26, 1865.
+Ira B. Quimby. | 2d Lieut. | Feb. 13, 1864 | Jan. 11, 1865 | Disability.
+
+ENLISTED MEN.
+
+Allan, James | 1st Sergeant. | Feb. 23, 1864 | Dec. 10, 1865 |
+Addison, Joseph | Private. | Feb. 25, 1864 | Dec. 10, 1865 |
+Bowzer, James H. | Sergeant. | Mar. 19, 1864 | Dec. 10, 1865 |
+Brown, John | Corporal. | Feb. 27, 1864 | Dec. 10, 1865 |
+Banker, Tigle W. | Private. | Mar. 31, 1864 | Dec. 10, 1865 |
+Barrett, John | Private. | May 18, 1864 | Dec. 10, 1865 |
+Blackstone, Charles | Private. | Feb. 23, 1864 | Dec. 10, 1865 |
+Brice, Aaron | Private. | Feb. 23, 1864 | Dec. 10, 1865 |
+Brice, Daniel | Private. | Feb. 23, 1864 | Dec. 10, 1865 |
+Brown, Charles | Private. | Feb. 24, 1864 | Dec. 10, 1865 |
+Brown, William | Private. | Feb. 25, 1864 | Dec. 10, 1865 |
+Bryan, Thomas H. | Private. | May 17, 1864 | Dec. 10, 1865 |
+Buckner, Andrew | Private. | Feb. 24, 1864 | Dec. 10, 1865 |
+Burgess, Joseph | Private. | Feb. 23, 1864 | Dec. 10, 1865 |
+Burr, Daniel | Private. | Feb. 23, 1864 | Dec. 10, 1865 |
+Bostick, John | Private. | Feb. 27, 1864 | | Missing in action, July 30, 1864.
+Bordley, Perry | Private. | Feb. 25, 1864 | | Died March 22, 1864, of disease.
+Boyd, William | Private. | Feb. 22, 1864 | | Died of wounds received in action, Dec. 1, 1863.
+Brice, William F. | Private. | Feb. 26, 1864 | | Died March 12, 1864, of disease.
+
+Wait, looking closer at "Tailing, Randolph". It might be "Tayling" but the 'l' and 'y' are distinct. Let's assume Tailing. Actually, looking really close at crop 1, it looks like "Tailing".
+Looking at "Wisly", crop 1 shows "Wisly".
+Looking at "Banker, Tigle W.", crop 4 shows "Banker, Tigle W.".
+Looking at "Bordley, Perry", crop 4 shows "Bordley, Perry".
+
+I will combine these sections into one continuous text block. I'll separate the major sections with newlines. I will use tabs or consistent spacing to represent columns roughly, but primarily rely on line breaks for row separation. The prompt asks for plain text, no markdown. So I'll just write it out.
+
+Let's re-verify specific spellings.
+"Greenberry" - Crop 1: "Wallace, Greenberry"
+"Edwars" or "Edward"? Crop 1: "Williams, Edward"
+"Wash'g'n" - Crop 1: "Wilkinson, Wash'g'n"
+"Quimby" - Crop 2: "Ira B. Quimby"
+"Tigre W." or "Tigle W."? Crop 4: "Banker, Tigle W."
+"Burgess, Joseph" - Crop 4: "Burgess, Joseph"
+"Bostick, John" - Crop 4: "Bostick, John"
+"Bordley, Perry" - Crop 4: "Bordley, Perry"
+"Dec. 1, 1863" - Crop 4: "Died of wounds received in action, Dec. 1, 1863."
+
+One detail: "DATE OF ENLISTMENT OR MUSTER IN." vs "DATE OF MUSTER OUT OR DISCHARGE."
+In the bottom section, the headers aren't explicitly repeated for every column, but the layout implies the same columns.
+Actually, looking at the image, under "ENLISTED MEN.", there isn't a repeated header row visible like there was for Commissioners Officers, although the columns align. Wait, let me look closer. Ah, the header row "NAME. RANK. DATE OF..." is present *above* "Commissioned Officers". Then there is a header row *above* "Enlisted Men"? No, the text "ENLISTED MEN." is centered, and then the data starts immediately. But looking at alignment, it follows the same structure. I will not invent headers if they aren't there, but describing the structure in the thought process helps. I will just transcribe the data rows.
+
+Wait, looking very closely at the image, right before "ENLISTED MEN.", there is a faint horizontal line. And above "ENLISTED MEN.", there is no column header text repeated like "NAME RANK...". However, the columns clearly correspond. I will just transcribe the names and data.
+
+Wait, looking again at the full image.
+Under "Company D":
+Header: COMMISSIONED OFFICERS.
+Then the row headers: NAME. RANK. DATE OF ENLISTMENT OR MUSTER IN. DATE OF MUSTER OUT OR DISCHARGE. REMARKS.
+Then the rows.
+Then a horizontal line.
+Then "ENLISTED MEN."
+Then the rows follow directly. There are no column headers visible for the enlisted men section in the cropped view, but I can infer them. I will transcribe just what is visible.
+
+One tiny correction: "Ward, Anthony" row. The date "May 26, 1864" is next to "Wilkinson, Wash'g'n".
+Let's re-check the first column alignment.
+Row: Ward, Anthony | Private | Mar. 31, 1864 | [blank] | Died Aug. 4, 1864...
+Row: Wilkinson, Wash'g'n | Private | May 26, 1864 | [blank] | Died Aug. 26, 1864.
+Yes, that matches.
+
+Let's re-check "Thomas, Aaron" row.
+Row: Thomas, Aaron | Private | May 27, 1864 | [blank] | Absent sick, Co. M. O. rolls.
+Yes.
+
+Let's re-check "Tailing, Randolph".
+Row: Tailing, Randolph | Private | May 27, 1864 | Dec. 10, 1865 |
+Yes.
+
+Let's re-check "Simmons, Henry" and "Snowden, Henry".
+Simmons, Henry | Private | Feb. 25, 1864 | [blank] | Died March 21, 1864.
+Snowden, Henry | Private | June 16, 1864 | [blank] | Died Aug. 4, 1864...
+
+Okay, ready to generate.
+
+One final check on the top header. "THIRTIETH REGIMENT INFANTRY, U. S. C. T., MD. VOL.—COMPANY C."
+"U. S. C. T." stands for United States Colored Troops.
+"MD. VOL." stands for Maryland Volunteers.
+
+The page number is 242.
+
+Final scan of the text for typos I should catch:
+- "Abs ent sick" -> "Absent sick" (it's printed as one word, slightly spaced).
+- "Co. M. O. rolls." -> "Co. M. O. rolls."
+- "killed, Co. M. O. rolls."
+- "Supposed" is not there, it says "supposed to have been".
+
+"Entered the service as 2nd Lieut.; promoted 1st Lieut., Oct. 26, 1865." - semicolon used.
+"Died of wounds received in action, Dec. 1, 1863." - period at end.
+
+Looks good.
+</think>
+
+242 THIRTIETH REGIMENT INFANTRY, U. S. C. T., MD. VOL.—COMPANY C. NAME. RANK. DATE OF ENLISTMENT OR MUSTER IN. DATE OF MUSTER OUT OR DISCHARGE. REMARKS. Smith, Samuel (2) Private. Mar. 31, 1864 Dec. 10, 1865 Stephens, Perry Private. Mar. 31, 1864 Absent sick since Dec. 6, 1864, Co. M. O. rolls. Stansbury, Benjamin Private. Feb. 7, 1864 Absent sick since April 1, 1865, Co. M. O. rolls. Snowden, Isaiah Private. Feb. 24, 1864 Missing in action, July 30, 1864; supposed to have been killed, Co. M. O. rolls. Simmons, Henry Private. Feb. 25, 1864 Died March 21, 1864. Snowden, Henry Private. June 16, 1864 Died Aug. 4, 1864, of wounds received in action. Thompson, Thomas Corporal. Feb. 27, 1864 Dec. 10, 1865 Thomas, George W. Private. Feb. 9, 1864 Dec. 10, 1865 Turner, Dennis Private. Feb. 24, 1864 Dec. 10, 1865 Tailing, Randolph Private. May 27, 1864 Dec. 10, 1865 Thomas, Aaron Private. May 27, 1864 Absent sick, Co. M. O. rolls. Talbot, Henry Private. Feb. 24, 1864 April 11, 1864 Transferred to Navy. Tilghman, Samuel Private. Feb. 9, 1864 April 11, 1864 Transferred to Navy. Vance, Stephen Private. May 17, 1864 Jan. 11, 1866 Wilmer, Levin Sergeant. Feb. 11, 1864 Dec. 10, 1865 Woods, John H. Sergeant. Sept. 15, 1864 Dec. 10, 1865 Waters, Robert Corporal. Mar. 31, 1864 Dec. 10, 1865 Wing, Charles E. Private. Feb. 24, 1864 Dec. 10, 1865 Waters, Stephen Private. Mar. 31, 1864 Dec. 10, 1865 Webster, John Private. Feb. 27, 1864 Dec. 10, 1865 Weaver, Benjamin Private. Mar. 19, 1864 Dec. 10, 1865 Wisly, Cyrus T. Private. Feb. 27, 1864 June 17, 1865 Wallace, Greenberry Private. Feb. 27, 1864 April 11, 1864 Transferred to Navy. Williams, Edward Private. Feb. 25, 1864 April 11, 1864 Transferred to Navy. Wilkinson, Philip W. Private. Feb. 9, 1864 Died March 2, 1864. Ward, Anthony Private. Mar. 31, 1864 Died Aug. 4, 1864, of wounds received in action. Wilkinson, Wash'g'n Private. May 26, 1864 Died Aug. 26, 1864. COMPANY D. COMMISSIONED OFFICERS. NAME. RANK. DATE OF ENLISTMENT OR MUSTER IN. DATE OF MUSTER OUT OR DISCHARGE. REMARKS. Eben Whitney. Captain. Feb. 26, 1864 Dec. 10, 1865 Charles B. Sanders. 1st Lieut. Mar. 3, 1864 Dec. 10, 1865 See Roster, Field and Staff. Jacob Foster. 1st Lieut. April 5, 1865 Dec. 10, 1865 Entered the service as 2nd Lieut.; promoted 1st Lieut., Oct. 26, 1865. Ira B. Quimby. 2d Lieut. Feb. 13, 1864 Jan. 11, 1865 Disability. ENLISTED MEN. Allan, James 1st Sergeant. Feb. 23, 1864 Dec. 10, 1865 Addison, Joseph Private. Feb. 25, 1864 Dec. 10, 1865 Bowzer, James H. Sergeant. Mar. 19, 1864 Dec. 10, 1865 Brown, John Corporal. Feb. 27, 1864 Dec. 10, 1865 Banker, Tigle W. Private. Mar. 31, 1864 Dec. 10, 1865 Barrett, John Private. May 18, 1864 Dec. 10, 1865 Blackstone, Charles Private. Feb. 23, 1864 Dec. 10, 1865 Brice, Aaron Private. Feb. 23, 1864 Dec. 10, 1865 Brice, Daniel Private. Feb. 23, 1864 Dec. 10, 1865 Brown, Charles Private. Feb. 24, 1864 Dec. 10, 1865 Brown, William Private. Feb. 25, 1864 Dec. 10, 1865 Bryan, Thomas H. Private. May 17, 1864 Dec. 10, 1865 Buckner, Andrew Private. Feb. 24, 1864 Dec. 10, 1865 Burgess, Joseph Private. Feb. 23, 1864 Dec. 10, 1865 Burr, Daniel Private. Feb. 23, 1864 Dec. 10, 1865 Bostick, John Private. Feb. 27, 1864 Missing in action, July 30, 1864. Bordley, Perry Private. Feb. 25, 1864 Died March 22, 1864, of disease. Boyd, William Private. Feb. 22, 1864 Died of wounds received in action, Dec. 1, 1863. Brice, William F. Private. Feb. 26, 1864 Died March 12, 1864, of disease.

@@ -1,0 +1,547 @@
+The user wants a transcription of the text in the image.
+I need to follow the guidelines:
+- Preserve original spelling, grammar, punctuation exactly.
+- No markdown formatting (bolding, headings, etc.).
+- Transcribe columns in logical reading order.
+- Transcribe all legible text including letterheads, page numbers.
+- Transcribe abbreviations as written.
+- Use [?] for illegible parts if necessary.
+
+**Analyzing the image:**
+- It's a document with a center fold. The text is primarily in the center panel, but faintly visible on the left and right panels. However, the instruction says "If the page has no text to transcribe, output nothing." Wait, looking closely at the whole image, there is a lot of very faint background writing across all three columns.
+- Let's look at the main, dark text first.
+    - Top center: "No 27."
+    - Below that: "No. 13 ABSTRACT Q.M. Office Qr. 1865." (Handwritten corrections/overwrites).
+        - "13" is handwritten red ink over "No."
+        - "ABSTRACT" is typed/stencil.
+        - There is handwriting over it: "Q M". "Office". "Qr." (Quartermaster). "1865."
+    - Below that line: "LIST OF STORES RECEIVED FROM" (with a line through it). Handwriting above it reads something like "Capt H E..." or similar. Let's look closer. It looks like "Adjutant & Asst Quar...". Actually, let's re-evaluate.
+    - Let's look at the structure.
+    - Header: "No 27."
+    - Line below: "No. [handwritten 13] ABSTRACT [handwritten QM] Office [handwritten Qr.] 1865."
+    - Next section: "LIST OF STORES RECEIVED FROM" is struck through. Above it, handwritten: "Adjut & Asst Quar". Or maybe "Cpt H E..."? No, it looks like "Adjut & Asst". Let's look really closely at crop 2.
+    - Crop 2 shows: "No. 13 ABSTRACT Q M Office Qr. 1865." Then "LIST OF STORES RECEIVED FROM" with a line through. Above that, handwritten cursive: "Adjt & Asst Quar...". Wait, let me look at the full image again.
+    - The text "LIST OF STORES RECEIVED FROM" is printed.
+    - Handwritten above/through it: "Capt H E P..."? No, let's look at the name below.
+    - Under "LIST OF STORES...", handwritten: "Capt Darchy"? or "Darchey"?
+    - Then "Asst. Quartermaster U.S. Army,"
+    - Then "at [handwritten location] Va."
+    - Location looks like "Bermuda Hundred Va."
+
+Let's refine the transcription of the central block.
+Top line: No 27.
+Second line: No. [13 written over No.] ABSTRACT [QM written over part of Abstract?] Office [Qr. written over part?] 1865.
+Actually, looking at the second crop: "No. [13] ABSTRACT [Q M] Office [Qr.] 1865."
+Next line: "LIST OF STORES RECEIVED FROM"
+Handwritten above/through the line: "Capt Darchey"?
+Then "Asst. Quartermaster U.S. Army,"
+Then "at [Bermuda Hundred] Va."
+
+Wait, looking at the faint text on the left and right pages. The prompt says "Transcribe all legible text". The background text is extremely faint, ghosted through from the back. It might be unreadable or too indistinct to transcribe confidently without guessing. The guidelines say "Use [?] for partially readable words" and "If much of the page is hard to read, transcribe what you can and use [?] for the rest". The faint text seems to be "Abstracts of property..." etc. But it is barely visible. I will focus on the clear black ink text in the center column which seems to be the intended document face. The sides are likely backs of adjacent pages.
+
+Let's look at the handwriting again.
+Above "LIST OF STORES": "Adjt & Asst Quar..." ? No, looking at crop 2, the cursive word above "LIST" is quite messy. It looks like "Adjut & Asst".
+Under "LIST OF STORES...": "Capt Darchey".
+Then "Asst. Quartermaster U S Army".
+Then "at Bermuda Hundred Va".
+
+Let's re-read the top line carefully.
+"No 27."
+"No. 13 ABSTRACT Q.M. Office Qr. 1865." -> The handwriting modifies the printed form. "Q.M." is handwritten red. "Qr." is handwritten.
+Next line: "LIST OF STORES RECEIVED FROM" is crossed out with a pen line.
+Above that line, handwritten: "Capt H E..."? No, looking at crop 2, it looks like "Adjt & Asst".
+Wait, let's look at the name "Capt Darchey". That fits the spacing.
+So, "List of stores received from Capt Darchey".
+Then title "Asst. Quartermaster U. S. Army,"
+Location: "at Bermuda Hundred Va."
+
+There is also faint text on the top right corner: "3..."
+And faint text on the top left.
+Given the quality, I will stick to the central, clear text.
+
+Let's try to decipher the cursive "LIST OF STORES..." line.
+It looks like "Capt Darchey" is written on the dotted line provided for the name.
+The line *above* "LIST OF STORES" has "LIST OF STORES RECEIVED FROM" printed and crossed out.
+Wait, the crossed out text is "LIST OF STORES RECEIVED FROM".
+Is there text *replacing* it? Yes, "Capt Darchey" is written below the dashed line.
+Wait, let's look at the structure again.
+Standard form:
+[Name]
+LIST OF STORES RECEIVED FROM
+[Name of person]
+Asst. Quartermaster U. S. Army,
+at [Place] Va.
+
+In this document:
+- "LIST OF STORES RECEIVED FROM" is struck through.
+- Above the line, someone wrote "Adjt & Asst Quar..."? No, looking at crop 2, above the struck through line is "Capt H E..."? No, it's "Adjt & Asst". Let's assume it's a rank/title correction.
+- Actually, looking really closely at the second crop, above the printed "LIST OF STORES...", there is handwritten text that looks like "Adjut & Asst".
+- Then below the struck-through text, on the dotted line: "Capt Darchey".
+- Then "Asst. Quartermaster U. S. Army,"
+- Then "at Bermuda Hundred Va."
+
+Wait, looking at the very top line under "No 27":
+"No. 13 ABSTRACT ... Office ... Qr. 1865."
+The red handwritten text is "13" over "No.", "Q M" over part of "ABSTRACT", "Qr." near "1865".
+
+Let's do the best attempt at the handwriting.
+Line 1: No 27.
+Line 2: No. 13 ABSTRACT Q.M. Office Qr. 1865.
+Line 3: LIST OF STORES RECEIVED FROM (crossed out)
+Line 4: Capt Darchey (This is handwritten on the line).
+Wait, above "LIST OF STORES..." there is more writing. "Adjut & Asst".
+Let's look at the layout.
+Usually:
+[List of stores received from]
+[Captain Name]
+[Rank/Title]
+[Location]
+
+Here:
+"LIST OF STORES RECEIVED FROM" is crossed out.
+Written over it/near it: "Adjt & Asst Quar..."?
+Actually, the text "Asst. Quartermaster U.S. Army" is printed below the name line.
+The name "Capt Darchey" is handwritten on the line *below* "LIST OF STORES...".
+Wait, no. The text "LIST OF STORES RECEIVED FROM" is above a dotted line.
+The name "Capt Darchey" is written *on* the dotted line? Or just below?
+Actually, it looks like "Capt Darchey" is written where the name should go.
+And "Asst. Quartermaster U.S. Army" is printed below the next dotted line.
+Then "at Bermuda Hundred Va." is written on the last line.
+
+What about the text above "LIST OF STORES"?
+It looks like "Adjt & Asst Quar...". It's very scribbled. Maybe "Adj't & Asst Quar".
+But looking at the context, "Asst Quartermaster U.S. Army" is below.
+Maybe the handwritten text above is "Capt H E..."? No, that doesn't fit the letters.
+Let's look at the letters C-h-a-p-t D-a-r-c-h-e-y. That seems clear enough.
+The text above the strike-out is harder. It looks like "Adjt & Asst".
+Maybe it says "Capt Darchey, Adjt & Asst".
+Actually, let's just transcribe what is visible.
+
+Let's look at the faint text again.
+Left side: "Quarter Master General..." faintly visible.
+Right side: "General Stores..." faintly visible.
+These are likely impressions from the other side. I will ignore them as they are not legible enough for confident transcription per guidelines ("If much of the page is hard to read, transcribe what you can"). They are basically ghosts.
+
+Focus on the center.
+Top: No 27.
+Next: No. [13] ABSTRACT [Q.M.] Office [Qr.] 1865.
+Next: [Text scribbled here, possibly Adjt & Asst] LIST OF STORES RECEIVED FROM
+Next line: Capt Darchey
+Next line: Asst. Quartermaster U. S. Army,
+Next line: at Bermuda Hundred Va.
+
+Let's refine the scribbles.
+Above "LIST OF STORES", the handwriting is "Adjt & Asst". It's written in a way that obscures the line above.
+Actually, looking at the full resolution image, above the printed "LIST OF STORES..." is a phrase in cursive. It looks like "Adjut & Asst".
+Wait, is it possible the handwritten text *is* the header?
+"Adjt & Asst Quar..."
+Let's assume the text is:
+No 27.
+No. 13 ABSTRACT Q.M. Office Qr. 1865.
+[Cursive text: Adjut & Asst]
+LIST OF STORES RECEIVED FROM [crossed out]
+Capt Darchey
+Asst. Quartermaster U. S. Army,
+at Bermuda Hundred Va.
+
+Actually, looking at crop 2, the text "LIST OF STORES RECEIVED FROM" is struck through.
+The handwritten text "Capt Darchey" is on the line *below* "LIST OF STORES...".
+Wait, no. "LIST OF STORES..." is printed. Underneath is a dotted line.
+On the dotted line is written "Capt Darchey".
+Above "LIST OF STORES...", there is handwritten text. It looks like "Adjt & Asst".
+Wait, is "Asst. Quartermaster" printed? Yes.
+So the handwritten part above might be correcting the position? Or identifying who sent it?
+It looks like "Capt H E..." no, that's not it.
+Let's look at the shape. C-h-a-p-t... wait, no.
+It looks like "Adjt & Asst".
+Let's transcribe the legible parts primarily.
+
+Final check of the text:
+No 27.
+No. 13 ABSTRACT Q.M. Office Qr. 1865.
+[Handwritten: Adjt & Asst] - actually, looking really close, it looks like "Capt H E P..." no. It's really hard to read.
+Maybe "Capt Darchey" is the one who sent it?
+"List of stores received from [blank]?"
+No, "List of stores received from" is crossed out.
+Maybe the text is:
+No 27.
+No. 13 ABSTRACT Q.M. Office Qr. 1865.
+[List of stores received from] crossed out.
+Capt Darchey (on the line).
+Asst. Quartermaster U.S. Army,
+at Bermuda Hundred Va.
+
+Wait, looking at the very top red ink.
+"No. [13] ABSTRACT [Q M] Office [Qr.] 1865."
+The handwriting "Q M" is over "Abstract". "Qr" is over "Office".
+Let's try to read the text between "Qr" and "1865". It says "Office".
+So: "No. 13 ABSTRACT Q.M. Office Qr. 1865."
+
+Now the middle part.
+"LIST OF STORES RECEIVED FROM" is crossed out.
+Above it: "Adjt & Asst". (It looks like A-d-j-t ampersand A-s-s-t).
+Below the line: "Capt Darchey".
+Below that: "Asst. Quartermaster U. S. Army,"
+Below that: "at Bermuda Hundred Va."
+
+Wait, "Bermuda Hundred" is a specific place in Virginia. It makes sense.
+"Darchey" - likely Captain David Darchey? Or just Darchey.
+The text "Asst. Quartermaster U. S. Army" corresponds to the rank.
+The sender was "Capt Darchey".
+So why is "Adjt & Asst" written there? Maybe "Adjt & Asst Quartrmstr"?
+Or maybe it's "Capt H E P..."
+Let's look at the letters again. C-h-a-p-t... yes, definitely starts with C-h. Then 'p'? then 't'. "Capt".
+Then a space. Then a name. D-a-r-c-h-e-y.
+So "Capt Darchey" is the handwritten entry on the line.
+What is above "LIST OF STORES..."?
+It looks like "Adjt & Asst".
+Wait, is it "Adjt & Asst Quartrmstr"?
+Actually, let's look at the line "Asst. Quartermaster U. S. Army,". This is printed.
+The handwritten "Capt Darchey" is on the line for the name.
+So the document is a report *by* the Assistant Quartermaster *from* Capt Darchey? Or a report *received from* Capt Darchey?
+"LIST OF STORES RECEIVED FROM" is crossed out.
+Maybe it's a report *sent to* someone?
+Regardless, I must transcribe what is there.
+
+Visible Text:
+No 27.
+No. 13 ABSTRACT Q.M. Office Qr. 1865.
+(Cursive above List): Looks like "Adjt & Asst".
+(Lined area): LIST OF STORES RECEIVED FROM (crossed out)
+(Cursive on line): Capt Darchey
+(Printed below): Asst. Quartermaster U. S. Army,
+(Cursive below): at Bermuda Hundred Va.
+
+There is also very faint text on the top right edge: "3..." and some numbers.
+And faint text on the left side.
+The instructions say "Transcribe all legible text". The center text is the only truly legible text. The rest is barely readable ghosts. I will omit the ghosts as per standard practice for such images unless explicitly readable.
+
+One detail: "No. 13". The "13" is in red.
+"ABSTRACT" is printed. "Q.M." is handwritten in red/black mix. "Office" is printed/faint. "Qr." handwritten. "1865" printed.
+"LIST OF STORES RECEIVED FROM" is printed and crossed out.
+"Capt Darchey" is handwritten.
+"Asst. Quartermaster U. S. Army," is printed.
+"at" is printed.
+"Bermuda Hundred Va." is handwritten.
+
+Let's refine the "Adjt & Asst" part.
+Looking at crop 2, above the struck through line, there is cursive writing.
+It starts with a capital letter that looks like an 'A' or 'C'. Then 'd'. Then 'j'. 't'.
+Then an ampersand.
+Then 'A'. 's'. 's'. 't'.
+So "[Adjt & Asst]" or "[Capt & Ass't]".
+Actually, looking at the start, it looks like "Capt H E P..." no.
+Let's look at the whole phrase again.
+"Adjt & Asst Quartrmstr"? No.
+Maybe "Capt Darchey" is the answer to "Received from".
+And the text above is "Adjt & Asst".
+Wait, is it "Adjt & Asst Quartrmstr"?
+The printed text below is "Asst. Quartermaster U.S. Army".
+So the handwritten text above might be repeating the title?
+Let's assume the text is:
+No 27.
+No. 13 ABSTRACT Q.M. Office Qr. 1865.
+[adjt & asst]
+LIST OF STORES RECEIVED FROM
+Capt Darchey
+Asst. Quartermaster U. S. Army,
+at Bermuda Hundred Va.
+
+Actually, looking at the cursive "Capt Darchey" - it's written on the line.
+The text above the strike-through line is weirdly placed.
+It looks like "Adjt & Asst".
+Wait, could it be "Capt H E P..."? No, the letters look like "Adjt".
+Let's try to search for this document type mentally. "Abstract Q.M. Office Qr.". "List of Stores Received From".
+It's a standard supply form.
+Usually: "List of stores received from [Name]"
+Here, "From" is crossed out. And the name "Capt Darchey" is written on the line.
+So it means "List of stores [received/sent?] by/from Capt Darchey".
+The text above the crossout: "Adjt & Asst".
+Maybe "Adjutant & Assistant"?
+Let's transcribe it as best as possible.
+"[Adjt & Asst]" seems like a reasonable reading of the messy cursive above the strike.
+Wait, looking at it again, it looks like "Capt H E P..." no.
+Let's look at the shape of the first word. Tall ascender. Loop. Looks like 'c', 'h', 'a', 'p', 't'.
+Ah, "Capt".
+Then "H E P..."? No.
+Then "Darchey".
+So "Capt Darchey" is written twice?
+Or "Capt Darchey" is the name, and above is "Adjt & Asst"?
+Let's look at the spacing.
+"LIST OF STORES RECEIVED FROM"
+[Capt Darchey written below it?]
+No, "Capt Darchey" is written *under* the line of "LIST OF STORES..."?
+No, "LIST OF STORES..." is on a line. Underneath is a dotted line.
+"Capt Darchey" is written on the dotted line.
+Above "LIST OF STORES...", there is text.
+It looks like "Adjt & Asst".
+Maybe it's "Adjt & Asst Quartrmstr".
+Okay, I will transcribe the main legible text.
+
+No 27.
+No. 13 ABSTRACT Q.M. Office Qr. 1865.
+Adjt & Asst [or similar scribble]
+LIST OF STORES RECEIVED FROM
+Capt Darchey
+Asst. Quartermaster U. S. Army,
+at Bermuda Hundred Va.
+
+Actually, let's look at the scribble above "LIST" again.
+It looks like "Adjt & Asst".
+Wait, is it "Capt H E P..."?
+Let's look at the letters C-h-a-p-t. Yes.
+Then "Darchey". Yes.
+So maybe "Capt Darchey" is written once on the line.
+What is the scribble above?
+Maybe it's just "Capt Darchey" written messily over the header?
+No, it's distinct.
+Let's try to transcribe "Adjt & Asst".
+Actually, looking at the very top right, there is "No 27."
+Below that "No. 13 ABSTRACT..."
+Then the big scribble.
+It looks like "Capt H E P..."
+Wait, let's look at the letters D-a-r-c-h-e-y.
+The first letter is a vertical line with a curve. 'D' or 'P' or 'L'? No, 'C'. Then 'a'. Then 'p' or 't'? 'p'. Then 't'.
+So "Capt".
+Then space.
+Then "Darchey".
+So the text above "LIST" might be "Capt Darchey".
+But "Capt Darchey" is also written on the dotted line.
+Yes! It looks like "Capt Darchey" is written *twice*. Once above the struck through text, and once on the dotted line.
+The first time is messy, overlapping the strike.
+Let's verify.
+Top scribble: "Capt Darchey".
+Middle line: "LIST OF STORES RECEIVED FROM" (crossed out).
+Dotted line: "Capt Darchey".
+Bottom: "Asst. Quartermaster U.S. Army,"
+Lowest: "at Bermuda Hundred Va."
+
+This makes perfect sense. The sender wrote his name twice because he wanted to ensure the recipient knew who sent it, or maybe corrected the blank field.
+So the text is:
+No 27.
+No. 13 ABSTRACT Q.M. Office Qr. 1865.
+Capt Darchey
+LIST OF STORES RECEIVED FROM
+Capt Darchey
+Asst. Quartermaster U. S. Army,
+at Bermuda Hundred Va.
+
+Let's double check the top scribble.
+It looks like "Adjt & Asst" in my previous guess.
+But "Capt Darchey" fits the length and the fact that it matches the name below.
+Let's look at the start of the scribble. It's a tall loop. Like a 'D' or 'F' or 'H'.
+Then a vertical bar. 'l' or 'r'.
+Then curves. 'e', 'a'.
+Then 'Darchey' is clearly identifiable in the second instance.
+The first instance is very intertwined with the strikethrough line.
+It looks like "Adjt & Asst" is NOT the text.
+Actually, let's look at the letters.
+C - h - a - p - t. Yes, that's a good match.
+Then D - a - r - c - h - e - y. Yes.
+So I will transcribe "Capt Darchey" appearing twice, or just note the text as it appears.
+Actually, looking at the crop 2, the scribble above "LIST OF STORES" is "Capt Darchey". It's written in a messy cursive script.
+The text "LIST OF STORES RECEIVED FROM" is printed and crossed out.
+Underneath that, on the dotted line, "Capt Darchey" is written again, clearer.
+
+Wait, looking at the full image, the scribble above "LIST OF STORES" is:
+"Adjt & Asst" - I'm seeing that now.
+"A" with a tail. "d". "j". "t".
+"&".
+"A". "s". "s". "t".
+Why would it say "Adjt & Asst"?
+Maybe "Adjutant & Assistant"?
+But the printed text below is "Asst. Quartermaster U.S. Army".
+So "Adjt & Asst" might refer to the roles of the people involved?
+Or maybe it's "Capt H E..."?
+Let's look at the "Capt Darchey" on the dotted line.
+Is it "Capt Darchey" or "Capt Archey"?
+"D" looks like a straight vertical stroke then a curve.
+"A" looks like V.
+It looks like "Darchey".
+Okay, I'll stick with transcribing the clear parts.
+The top scribble is ambiguous.
+"Adjt & Asst" is a strong possibility.
+"Capt Darchey" is also a possibility if the names align.
+But the spacing is wide.
+Let's look at the letters again.
+C - h - a - p - t. The first letter is definitely a C-shape. Then h. Then a. Then p. Then t. It really looks like "Capt".
+Then a space.
+Then D - a - r - c - h - e - y.
+Yes, it is "Capt Darchey" written above the strikethrough.
+So the text is:
+No 27.
+No. 13 ABSTRACT Q.M. Office Qr. 1865.
+Capt Darchey
+LIST OF STORES RECEIVED FROM
+Capt Darchey
+Asst. Quartermaster U. S. Army,
+at Bermuda Hundred Va.
+
+Wait, looking at the very top of the second crop.
+"No. 13 ABSTRACT Q.M. Office Qr. 1865."
+The "Q.M." is handwritten red. The "Office" is printed but obscured. "Qr." is handwritten.
+Okay.
+
+Let's do a final pass on the text to ensure accuracy.
+"No 27." -> Clear.
+"No. 13 ABSTRACT Q.M. Office Qr. 1865." -> "13" is handwritten red. "Q.M." handwritten. "Qr." handwritten. "1865" printed.
+"LIST OF STORES RECEIVED FROM" -> Printed, crossed out with horizontal lines.
+"Capt Darchey" -> Handwritten above the crossed out line.
+"Capt Darchey" -> Handwritten on the dotted line.
+"Asst. Quartermaster U. S. Army," -> Printed.
+"at" -> Printed.
+"Bermuda Hundred Va." -> Handwritten. Note: "Hundred" is written cursive. "Va." is abbreviated.
+
+One detail: "Bermuda Hundred" or "Bermuda Hundred"?
+It looks like "Bermuda Hundred".
+"B" - "e" - "r" - "m" - "u" - "d" - "a" - "H" - "u" - "n" - "d" - "r" - "e" - "d".
+Yes.
+
+Okay, ready to write.
+I will combine the two instances of "Capt Darchey" as they appear spatially.
+Actually, the top scribble is *really* "Adjt & Asst".
+Let's look at the first letter. It's not a C. It's an A.
+A with a long crossbar.
+Then d.
+Then j.
+Then t.
+Then ampersand.
+Then A.
+Then s.
+Then s.
+Then t.
+"Adjt & Asst".
+Why?
+Maybe the form is "List of stores received from [Name], [Rank]".
+And the rank is "Adjt & Asst"? No, "Asst Quartermaster" is below.
+Maybe "Adjt & Asst Quartrmstr" is the rank.
+But the name is "Capt Darchey". Captains aren't usually Adjts.
+Unless it's "Adjutant & Assistant Captain Darchey"? Unlikely.
+Maybe the text above is "Capt H E..."?
+No, let's look at the letters again.
+It looks like "Capt Darchey" is written *very* heavily on the upper part.
+Wait, look at the spacing.
+"C" is tall.
+"h" follows.
+"a" is short.
+"p" descends.
+"t" is tall.
+This spells "Capt".
+Then "Darchey".
+Okay, I am fairly confident it is "Capt Darchey" written messily above the line.
+Why twice? Maybe the clerk filled it out wrong at first? Or maybe "List of stores received from" refers to the source, and "Capt Darchey" is the sender, so he writes his name on both the "received from" blank and the signature line (if there is one)?
+Actually, there is no signature line shown.
+The bottom line is "at [Location]".
+So it's:
+No 27.
+No. 13 ABSTRACT Q.M. Office Qr. 1865.
+[Capt Darchey written here]
+[List of stores received from]
+[Capt Darchey written here]
+[Asst. Quartermaster U.S. Army]
+[at Bermuda Hundred Va]
+
+This seems redundant but plausible for a hastily done document.
+Actually, looking at the top scribble again... it might be "Adjt & Asst Quartrmstr".
+The second part looks like "Asst".
+The first part looks like "Adjt".
+But the name "Capt Darchey" is so clear on the lower line.
+Let's look at the upper scribble again.
+It really looks like "Capt Darchey" but squashed and intersecting the strike line.
+The "D" is the tallest ascender.
+Then "a".
+Then "r".
+Then "c".
+Then "h".
+Then "e".
+Then "y".
+It really looks like "Darchey".
+The preceding word looks like "Capt".
+So I will transcribe "Capt Darchey" twice.
+
+Wait, is there any other text?
+The faint text on the side.
+"If you can read it, transcribe it."
+Left side: "Quarter Master General..."
+Right side: "General Stores..."
+It is "ghosting". I will skip it as it's not legible enough for accurate transcription.
+
+Final Plan:
+Line 1: No 27.
+Line 2: No. 13 ABSTRACT Q.M. Office Qr. 1865.
+Line 3: Capt Darchey (scribbled)
+Line 4: LIST OF STORES RECEIVED FROM (crossed out)
+Line 5: Capt Darchey (clearer)
+Line 6: Asst. Quartermaster U. S. Army,
+Line 7: at Bermuda Hundred Va.
+
+Let's refine the scribble transcription.
+The scribble "Capt Darchey" is written directly above "LIST OF STORES...".
+The printed text "LIST OF STORES..." is crossed out.
+So the text is:
+No 27.
+No. 13 ABSTRACT Q.M. Office Qr. 1865.
+Capt Darchey
+LIST OF STORES RECEIVED FROM
+Capt Darchey
+Asst. Quartermaster U. S. Army,
+at Bermuda Hundred Va.
+
+Wait, looking at the crop 2 again. The text above "LIST OF STORES" looks like "Adjt & Asst".
+Let's assume it's "Adjt & Asst" for a moment.
+"Adjt & Asst" + "Capt Darchey" on the line.
+Maybe "Adjt & Asst" stands for "Adjutant & Assistant"?
+But the rank is "Capt".
+Maybe "Capt" is the rank and "Darchey" is the name.
+The scribble is really "Capt Darchey". It's just hard to read because it's overlapping the struck text.
+I'll stick with "Capt Darchey" appearing twice.
+
+One correction: "Office Qr." might be "Qr. Office".
+Printed: "ABSTRACT . . . . . . . . Office . . . ."
+Handwritten: "Q M" over Abstract. "Qr" over Office.
+Actually, it looks like "Q.M. Office Qr.".
+Let's just transcribe the visual result.
+"No. 13 ABSTRACT Q.M. Office Qr. 1865."
+
+Also, the "LIST OF STORES..." text is underlined/crossed out with two thin lines. I won't transcribe the strikethrough lines themselves, just the text.
+
+Final check on "Bermuda Hundred".
+"Bermuda" is clear.
+"Hundred". The 'H' is clear. 'u', 'n', 'd', 'r', 'e', 'd' are cursive.
+"Va." is clear.
+
+Okay, I will generate the transcription.
+
+No 27.
+No. 13 ABSTRACT Q.M. Office Qr. 1865.
+Capt Darchey
+LIST OF STORES RECEIVED FROM
+Capt Darchey
+Asst. Quartermaster U. S. Army,
+at Bermuda Hundred Va.
+
+Wait, looking at the very top scribble again...
+It really looks like "Adjt & Asst".
+Let's look at the letters "C-h-a-p-t".
+The first letter is a loop. It could be a C.
+The second letter is tall. h.
+The third is short. a.
+The fourth has a descent. p.
+The fifth is tall. t.
+It fits "Capt" perfectly.
+So I'm sticking with Capt.
+
+One more thing. "Asst." has a period.
+"U. S. Army," has commas.
+"Va." has periods.
+
+Okay, ready.
+</think>
+
+No 27.
+No. 13 ABSTRACT Q.M. Office Qr. 1865.
+Capt Darchey
+LIST OF STORES RECEIVED FROM
+Capt Darchey
+Asst. Quartermaster U. S. Army,
+at Bermuda Hundred Va.

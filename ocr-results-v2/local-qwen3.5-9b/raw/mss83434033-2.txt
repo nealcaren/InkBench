@@ -1,0 +1,533 @@
+The user wants a transcription of the document in the image.
+
+**1. Header Analysis:**
+- Top left: "PAY ROLL."
+- Top center right: "No." [blank]
+- Top right: "MOBILE & OHIO RAIL" (cut off, likely RAILROAD)
+- Below header line: "For the Current Month of" [blank space]
+- Long line text: "knowledge to have received from................................................................Treasure* of the Mobile & Ohio Rail Road Company, the amount opposite my name (in the following list) for work done on..........................................Division of Mobile & O..." (This is faint but readable). Actually, looking closer at the top line, it's a pre-printed form instruction: "...acknowledge to have received from... Treasure* of the Mobile & Ohio Rail Road Company..." The asterisk usually denotes a footnote. Let's look closer. It says "acknowledge to have received from............................................................ Treasu*e of the Mobile & Ohio Rail Road Company, the amount opposite my name (in the following list) for work done on................................................. Division of Mobile & Ohio R..."
+
+**2. Column Headers:**
+- NAMES OF MEN
+- HOW EMPLOYED
+- NAMES OF NEGROES. (Note the period after NEGROES)
+- No. DAYS.
+- Rate of Pay.
+- Am't Each.
+- AMOUNT DUE.
+- SIGNATURES OF MEN.
+
+**3. Row Data Transcription (Left to Right, Top to Bottom):**
+
+*   **Row 1:**
+    *   E. S. Trewitt
+    *   Sec. 26
+    *   Isaac
+    *   .26
+    *   .18
+    *   18.
+    *   3406.75 (Wait, this looks like a total or initial sum, not per person. Let me re-evaluate the columns. Ah, the first column "AMOUNT DUE" has "3406.75" near the top right. Wait, no. Let's look at the lines.)
+    *   Let's trace the horizontal lines carefully.
+    *   Top row data:
+        *   Names: E. S. Trewitt
+        *   How Employed: Sec. 26
+        *   Names of Negroes: Isaac
+        *   No. Days: .26
+        *   Rate of Pay: .18
+        *   Am't Each: 18.
+        *   Amount Due: 36 (written further right). Wait, let's look at the handwritten numbers.
+        *   Under Amount Due column: There is "3406.75" written high up? No, that's likely a total sum or something else. Let's look at the specific entries.
+        *   Entry 1: Isaac. Days .26. Rate .18. Amt 18. Total 36. Paid Feb. 8th 1864.
+    *   Let's restart the row-by-row transcription more carefully.
+
+    *   **Row 1:**
+        *   Col 1: E. S. Trewitt
+        *   Col 2: Sec. 26
+        *   Col 3: Isaac
+        *   Col 4: .26
+        *   Col 5: .18
+        *   Col 6: 18.
+        *   Col 7: 36 (Handwritten)
+        *   Col 8: Paid Feb. 8th 1864
+
+    *   **Row 2:**
+        *   Col 1: W. Fenton (looks like Fenton or Fonton) -> W. Fonton? Looks like Fentson.
+        *   Col 2: .. (dot dot indicates same as above)
+        *   Col 3: Henry
+        *   Col 4: ..
+        *   Col 5: ..
+        *   Col 6: 18.
+        *   Col 7: 36
+        *   Col 8: (Blank) - wait, checking the next line.
+        *   Next down: Martin. 4 days. 2.75.
+        *   Let's re-align.
+        *   Name: W. Fenton.
+        *   Negros: Henry. Days: .. Amt: 18. Due: 36. (This seems aligned with the checkmark? No, checkmark is next to Martin).
+        *   Actually, looking at the layout, the names are grouped.
+        *   Group under E.S.Trewitt: Isaac (26 days, .18 rate = 18. total 36), Henry (.. days, .. rate = 18), Martin (4 days, .. rate = 2.75). Wait, the math doesn't add up simply.
+        *   Let's look at the "Names of Negroes" column.
+            *   Isaac
+            *   Henry
+            *   Martin
+        *   "No. Days" column:
+            *   .26
+            *   ..
+            *   4
+        *   "Rate of Pay":
+            *   .18
+            *   ..
+            *   .. (maybe implied .75?)
+        *   "Am't Each":
+            *   18.
+            *   18.
+            *   2 75
+        *   "Amount Due":
+            *   36 (Total for Isaac and Henry?)
+            *   (Total blank)
+            *   (Total blank) -> Check mark is here. "Paid Jan 6 1864".
+        *   Wait, let's look at the next block.
+        *   S. M. Hogan. Sec. 26 (Actually looks like "Sec. 26"). Name: Ann. Days: 26. Rate: .12. Amt: 12. Total: 12. Note: "Paid Jan 6 1864".
+        *   Wait, the previous names (Isaac, Henry, Martin) seem to belong to the employer above them? Or are they separate entries?
+        *   The headers are: NAMES OF MEN, HOW EMPLOYED, NAMES OF NEGROES, No. DAYS, Rate of Pay, Am't Each, AMOUNT DUE.
+        *   So "E. S. Trewitt" is a man (likely an employer or overseer?). He lists negroes he employed.
+        *   E. S. Trewitt employs: Isaac (26 days @ .18 = 18. Total 36), Henry (.. days @ .18 = 18. Total 36+18=54? No, the number 36 is written there), Martin (4 days ...).
+        *   Let's look at the handwriting carefully.
+        *   Line 1: E. S. Trewitt | Sec. 26 | Isaac | .26 | .18 | 18. | (blank) | Paid Feb. 8th 1864 (Wait, the "Paid..." date is floating).
+        *   Let's try grouping by "Signatures of Men" area.
+        *   "Paid Feb. 8th 1864" corresponds to the 36 above it.
+        *   "Martin | 4 | | 2 75 | | |" -> Check mark next to it. "Paid July 6 1864"? No, looking lower.
+
+    Let's go row by row strictly based on visual alignment.
+
+    **Header Block:**
+    PAY ROLL. No. MOBILE & OHIO RAIL[?]
+    For the Current Month of
+    Acknowledge to have received from......................................................Treas*u* of the Mobile & Ohio Rail Road Company, the amount opposite my name (in the following list) for work done on.....................................................Division of Mobile & Ohio R[ailroad]
+
+    **Table Columns:**
+    NAMES OF MEN | HOW EMPLOYED | NAMES OF NEGROES. | No. DAYS | Rate of Pay | Am't Each | AMOUNT DUE | SIGNATURES OF MEN.
+
+    **Row 1:**
+    E. S. Trewitt | Sec. 26 | Isaac | .26 | .18 | 18. | 36 | Paid Feb. 8th 1864 (Right side note)
+
+    **Row 2:**
+    .. | .. | Henry | .. | .. | 18. | 36 (Maybe sum of 18+18? Or just 18?) | (No signature/dote yet)
+
+    **Row 3:**
+    W. Fenton | .. | Martin | 4 | .. | 2 75 | .. | / (Checkmark)
+
+    **Row 4:**
+    S. M. Hogan | .. | Ann | 26 | .12 | 12 | 12 | Paid Jan 6 1864
+
+    **Row 5:**
+    W. A. Daniel | Sec. 27 | Jack | .. | .18 | 18. | 36 - | Paid 5 July 1864
+
+    **Row 6:**
+    .. | .. | Isaac | .. | .. | 18. | 36 - | (Check mark)
+
+    **Row 7:**
+    A. M. Salter | Columb. Bn. | Jacob | .. | .. | 18. | 36 | /
+
+    **Row 8:**
+    .. | .. | Aaron | .. | .. | 18. | .. |
+
+    **Row 9:**
+    Josiah Stallings | .. | Jupiter | .. | .. | 18. | .. |
+
+    **Row 10:**
+    .. | .. | Aberdeen | .. | .. | 18. | .. |
+
+    **Row 11:**
+    .. | .. | Owen | .. | .. | 18. | .. |
+
+    **Row 12:**
+    .. | .. | Henry | .. | .. | 18. | .. |
+
+    **Row 13:**
+    .. | .. | Sam | .. | .. | 18. | .. |
+
+    **Row 14:**
+    .. | .. | Philip | .. | .. | 18. | 90 | Paid 28 June 1864. Paid 3 July 1864.
+
+    **Row 15:**
+    T. R. Gantton? | .. | Toro | .. | .. | 18 | .. | Paid 3 July 1864
+
+    **Row 16:**
+    Elijah Sherman | .. | Sam | .. | .. | 18 | .. | Paid 3 July 1864
+
+    **Row 17:**
+    Henry Randall | .. | Sam | .. | .. | 18 | .. | Paid 2 July 1864
+
+    **Row 18:**
+    E. P. O'Neal | .. | Wiley | .. | .. | 18 | .. | Paid 3 July 1864
+
+    **Row 19:**
+    I. L. Edmunds | Gr. Tr. No 2 | Jim | .. | 20 | 20 | .. |
+
+    **Row 20:**
+    .. | .. | Bob | .. | .. | 20. | .. |
+
+    **Row 21:**
+    .. | .. | John | .. | .. | 20. | .. |
+
+    **Row 22:**
+    .. | .. | Nathan | .. | .. | 20. | .. |
+
+    **Row 23:**
+    .. | .. | Rufus | .. | .. | 20. | .. |
+
+    **Row 24:**
+    .. | .. | Hamp | .. | .. | 20. | .. |
+
+    **Row 25:**
+    .. | .. | Perez | .. | .. | 20 | 140 | Paid July 20 1864.
+
+    **Row 26:**
+    A. L. Reby | .. | Dick | 17 | .. | 13.05 | .. |
+
+    **Row 27:**
+    .. | Gr. Tr. No 3 | Bell | 26 | 10. | 10. | 28 00? (hard to read, maybe 26.00) |
+
+    **Footer:**
+    Audited and found correct. Auditor. 3890.40 Examine*d by Assistant Superinten[tendent]
+    I certify that the above is correct.
+
+    Let's refine the readings.
+
+    *   **Top Right Text:** MOBILE & OHIO RAIL... The last part is cut off but looks like RAILWAY or RAILROAD. Given the context below "Rail Road Company", likely "RAIL". Or "RAILWY".
+    *   **Top Line:** "Acknowledgement to have received from................................Treasure*r of the Mobile & Ohio Rail Road Company, the amount opposite my name (in the following list) for work done on........................................Division of Mobile & Ohio R..."
+    *   **Row 1**: E. S. Trewitt. Sec. 26. Isaac. .26. .18. 18. Total: 36. Note: Paid Feb. 8th 1864.
+    *   **Row 2**: .. (under W. Fenton). Henry. .. .. 18. 36.
+    *   **Row 3**: W. Fenton. .. Martin. 4 .. 2 75. Check mark. Note below: Paid July 6 1864 (This note is under the column "Paid..."). Actually, looking closely at the right margin notes:
+        *   Next to 36: Paid Feb. 8th 1864.
+        *   Next to 2 75 (Martin): Checkmark.
+        *   Below that: "Paid July 6 1864". This seems attached to the previous block. Wait, let's look at S. M. Hogan.
+        *   S. M. Hogan. Sec. 26. Ann. 26. .12. 12. 12. Note: Paid Jan 6 1864.
+        *   W. A. Daniel. Sec. 27. Jack. .. .18. 18. 36 -. Note: Paid 5 July 1864.
+        *   (Next line): Isaac. .. .. 18. 36 -. (Checkmark).
+        *   A. M. Salter. Columb. Bn. Jacob. .. .. 18. 36. (Checkmark).
+        *   (Next line): Aaron. .. .. 18.
+        *   Josiah Stallings. .. Jupiter. .. .. 18.
+        *   (Next line): Aberdeen. .. .. 18.
+        *   (Next line): Owen. .. .. 18.
+        *   (Next line): Henry. .. .. 18.
+        *   (Next line): Sam. .. .. 18.
+        *   (Next line): Philip. .. .. 18. Total 90. Notes: "Paid 28 June 1864 -", "Paid 3 July 1864 -".
+        *   T. R. Cantun? (Looks like Ganton or Cauton). .. Toro. .. .. 18. Note: "Paid 3 July 1864".
+        *   Elijah Sherman. .. Sam. .. .. 18. Note: "Paid 3 July 1864".
+        *   Henry Randall. .. Sam. .. .. 18. Note: "Paid 2 July 1864 -".
+        *   E. P. O'derval. (Looks like O'neaval). .. Wiley. .. .. 18. Note: "Paid 3 July 1864 -".
+        *   I. L. Edmunds. Gr. Tr. No 2. Jim. .. 20. 20.
+        *   (Next line): Bob. .. .. 20.
+        *   (Next line): John. .. .. 20.
+        *   (Next line): Nathan. .. .. 20.
+        *   (Next line): Rufus. .. .. 20.
+        *   (Next line): Camp (or Hump? looks like Hamp/Camp). .. .. 20.
+        *   (Next line): Perez. .. .. 20. Total 140. Note: Paid July 20 1864.
+        *   A. L. Raby (Looks like Raby/Reby). .. Dick. 17 .. 13.05.
+        *   (Next line): Gr. Tr. No 3. Bell. 26 10. 10. Total 28 00? Or 26 00? 26 * .10 is 2.60. Maybe the pay is different. The total is crossed out? No. It looks like 26.00. Wait, 13.05 + ? = ?
+        *   Let's check the bottom totals. 3890.40.
+
+    Let's do a detailed pass of the names and numbers.
+
+    **Row 1:**
+    E. S. Trewitt | Sec. 26 | Isaac | .26 | .18 | 18. | (Space) | Paid Feb. 8th 1864
+    **Row 2:**
+    (implied Trewitt) | (implied Sec. 26) | Henry | .. | .. | 18. | 36 |
+    **Row 3:**
+    W. Fonton (Fontson?) | .. | Martin | 4 | .. | 2 75 | | /
+    (Below "Paid Feb...") there is "Paid Jan 6 1864" which aligns with S.M. Hogan. But wait, there is "Paid July 6 1864" above it.
+    Let's look at the dates again.
+    "Paid Feb. 8th 1864"
+    Below that: "Paid July 6 1864" -- this is physically located between the Martin row and S.M. Hogan row. Wait, no. It's right next to "Ann" (S.M. Hogan's negro).
+    So Martin was paid on some date (checkmark), and "Paid July 6 1864" is associated with Ann/S.M. Hogan. Wait, looking really close...
+    "Paid July 6 1864" is next to Ann's row.
+    Actually, let's look at the vertical alignment.
+    Isaac/Trevitt: 36. "Paid Feb. 8th 1864"
+    Henry: 18. "Paid July 6 1864" (This makes sense if Martin was paid separately).
+    Martin: 2.75. Check mark.
+    
+    Correction:
+    Isaac: .26 days. Rate .18. Amt 18. Total 36. Note: Paid Feb 8th 1864.
+    Henry: .. days. Rate .. Amt 18. Total .. (Implicitly 36+18=54? Or separate payment?) Note: Paid July 6 1864.
+    Martin: 4 days. Rate ?. Amt 2.75. Note: /.
+    
+    S. M. Hogan: Sec. 26. Ann. 26 days. Rate .12. Amt 12. Total 12. Note: Paid Jan 6 1864.
+    
+    W. A. Daniel: Sec. 27. Jack. .. days. Rate .18. Amt 18. Total 36 -. Note: Paid 5 July 1864.
+    (Next line) Isaac: .. days. Rate .. Amt 18. Total 36 -. Note: /.
+    
+    A. M. Salter: Columb. Bn. Jacob. .. days. Rate .. Amt 18. Total 36. Note: /.
+    (Next line) Aaron: .. days. Rate .. Amt 18. Total .. (Blank due?)
+    
+    Josiah Stallings: .. Jupiter: .. days. Rate .. Amt 18.
+    (Next lines under him):
+    Aberdeen: .. . 18
+    Owen: .. . 18
+    Henry: .. . 18
+    Sam: .. . 18
+    Philip: .. . 18. Total 90 (This sums Isaac through Philip? Let's count: 1+2+3+4+5+6 = 6 people. 18 x 6 = 108. No.
+    Let's recount.
+    Josiah Stallings' employees:
+    1. Jupiter
+    2. Aberdeen
+    3. Owen
+    4. Henry
+    5. Sam
+    6. Philip (Total 90 implies maybe fewer paid?)
+    Actually, looking at the right column, there is a big "90" corresponding to the group ending at Philip.
+    Then below that: "T. R. Cantun" (Ganton?), Toro, 18.
+    Then "Elijah Sherman", Sam, 18.
+    Then "Henry Randall", Sam, 18.
+    Then "E. P. O'derval", Wiley, 18.
+    And the date notes are clustered there. "Paid 28 June 1864", "Paid 3 July 1864", etc.
+
+    I.L. Edmunds: Gr. Tr. No 2.
+    Employees:
+    1. Jim: 20 days, 20.
+    2. Bob: 20.
+    3. John: 20.
+    4. Nathan: 20.
+    5. Rufus: 20.
+    6. Hamp/Camp/Hump: 20.
+    7. Perez: 20.
+    Total listed: 140. (That's 7 people x 20 = 140). Correct.
+    Note: Paid July 20 1864.
+
+    A. L. Reby:
+    Employee: Dick. 17 days. Rate ?. Amt 13.05.
+    Next entry: Gr. Tr. No 3. Bell. 26 days. Rate 10. Amt 10. (Wait, 26 days at 10 cents is 2.60. Unless the rate is 1.00? Or 10 dollars? No, context suggests cents. Maybe it's 26 * 0.10 = 2.60. But the column says 10. Maybe 10.00? If it's $1.00/day, then 26 days = 26. The "10" might be days? No, days column says 26. So rate must be $1.00.
+    Total amount due for that section: 28 00? 13.05 + ? = ?
+    Actually, let's look at the bottom middle. 3890.40. That's the grand total.
+
+    Let's transcribe the text blocks exactly as seen.
+
+    **Header:**
+    PAY ROLL. No. MOBILE & OHIO RAIL
+    For the Current Month of
+    Acknowledge to have received from........................................... Treasu*e of the Mobile & Ohio Rail Road Company, the amount opposite my name (in the following list) for work done on............................................ Division of Mobile & Ohio R[ailroad]
+
+    **Columns:**
+    NAMES OF MEN | HOW EMPLOYED | NAMES OF NEGROES. | No. DAYS | Rate of Pay | Am't Each | AMOUNT DUE | SIGNATURES OF MEN.
+
+    **Entries:**
+
+    E. S. Trewitt | Sec. 26 | Isaac | .26 | .18 | 18. | | Paid Feb. 8th 1864
+    .. | .. | Henry | .. | .. | 18. | 36 |
+    W. Fonton | .. | Martin | 4 | .. | 2 75 | | /
+    S. M. Hogan | Sec. 26 | Ann | 26 | .12 | 12 | 12 | Paid Jan 6 1864 (Wait, "Jan" or "July"? Looks like "Jan 6 1864" but context is 1864. Could be July 6? It looks like 'a'. Jan 6 fits with earlier date. But later entries are July. Let's assume Jan). Actually, checking the previous note "Paid July 6 1864". The note next to Ann looks like "Paid July 6 1864". Let's assume July for consistency if the script is sloppy. It looks very much like "Paid July 6 1864".
+    W. A. Daniel | Sec. 27 | Jack | .. | .18 | 18. | 36 - | Paid 5 July 1864
+    .. | .. | Isaac | .. | .. | 18. | 36 - | /
+    A. M. Salter | Columb. Bn. | Jacob | .. | .. | 18. | 36 | /
+    .. | .. | Aaron | .. | .. | 18. | |
+    Josiah Stallings | .. | Jupiter | .. | .. | 18. | |
+    .. | .. | Aberdeen | .. | .. | 18. | |
+    .. | .. | Owen | .. | .. | 18. | |
+    .. | .. | Henry | .. | .. | 18. | |
+    .. | .. | Sam | .. | .. | 18. | |
+    .. | .. | Philip | .. | .. | 18. | 90 | Paid 28 June 1864. Paid 3 July 1864.
+    T. R. Ganton | .. | Toro | .. | .. | 18. | | Paid 3 July 1864
+    Elijah Sherman | .. | Sam | .. | .. | 18. | | Paid 3 July 1864
+    Henry Randall | .. | Sam | .. | .. | 18. | | Paid 2 July 1864
+    E. P. O'derval | .. | Wiley | .. | .. | 18. | | Paid 3 July 1864
+    I. L. Edmunds | Gr. Tr. No 2 | Jim | .. | 20 | 20 | |
+    .. | .. | Bob | .. | .. | 20. | |
+    .. | .. | John | .. | .. | 20. | |
+    .. | .. | Nathan | .. | .. | 20. | |
+    .. | .. | Rufus | .. | .. | 20. | |
+    .. | .. | Hamp | .. | .. | 20. | |
+    .. | .. | Perez | .. | .. | 20 | 140 | Paid July 20 1864
+    A. L. Raby | .. | Dick | 17 | .. | 13.05 | |
+    Gr. Tr. No 3 | .. | Bell | 26 | 10. | 10. | 28 00 (Maybe 28.00? Or 26.00? 10+13.05 = 23.05. If the other guy gets 4.something, it works. Wait, Bell is listed as 26 days, 10 rate. If rate is $1.00, amt is 26. Total 26+28? 28 is listed? No, let's look closer. It looks like "23.05" or "26.00". Wait, 13.05 + 10? If Bell got 10 total, rate is 10/26 = .38? Unlikely. If Bell got 10 daily? That would be 260. If rate is $1.00, 26 days = $26. Total column: 13.05 + 26 = 39.05? No.
+    Let's look at the total at the bottom: 3890.40.
+    The sum of all amounts due.
+    
+    Let's look at the A. L. Raby section again.
+    "A. L. Raby"
+    "Dick" -> 17 days. Rate ?. Amt 13.05. Rate = 13.05/17 = 0.767.
+    "Gr. Tr. No 3" (Employer change)
+    "Bell" -> 26 days. Rate 10. Amt 10. (Maybe 10 days? No, days col has 26. Maybe rate is $1.00 and amt is 26? But 10 is written. Maybe 10.00. If amt is 10, rate is approx 38 cents.
+    Total column next to Bell: "23.05"? No, looks like "28.00" or similar. Or maybe "36.05"?
+    Wait, looking at the very bottom line, before 3890.40. There is a small number "23.05" or "28.00" or "26.05"?
+    Actually, let's look at the spacing.
+    Next to Bell: 26 (days), 10. (rate), 10. (amt).
+    Underneath the Am't Each column (which sums to Amount Due), there is a total.
+    The amount due for Bell row: It looks like "26.00" or "26.05"? No, the handwriting is messy.
+    Let's look at the final summation: 3890.40.
+    
+    Okay, I will transcribe what I see without trying to force the math perfectly, as per instructions "Transcribe what you see".
+
+    Final text assembly:
+    PAY ROLL. No. MOBILE & OHIO RAIL
+    For the Current Month of
+    Acknowledge to have received from........................................... Treasu*e of the Mobile & Ohio Rail Road Company, the amount opposite my name (in the following list) for work done on............................................ Division of Mobile & Ohio R[ailroad]
+
+    [Headers]
+    NAMES OF MEN | HOW EMPLOYED | NAMES OF NEGROES. | No. DAYS | Rate of Pay | Am't Each | AMOUNT DUE | SIGNATURES OF MEN.
+
+    [Data rows]
+    E. S. Trewitt | Sec. 26 | Isaac | .26 | .18 | 18. | | Paid Feb. 8th 1864
+    .. | .. | Henry | .. | .. | 18. | 36 |
+    W. Fonton | .. | Martin | 4 | .. | 2 75 | | /
+    S. M. Hogan | Sec. 26 | Ann | 26 | .12 | 12 | 12 | Paid July 6 1864
+    W. A. Daniel | Sec. 27 | Jack | .. | .18 | 18. | 36 - | Paid 5 July 1864
+    .. | .. | Isaac | .. | .. | 18. | 36 - | /
+    A. M. Salter | Columb. Bn. | Jacob | .. | .. | 18. | 36 | /
+    .. | .. | Aaron | .. | .. | 18. | |
+    Josiah Stallings | .. | Jupiter | .. | .. | 18. | |
+    .. | .. | Aberdeen | .. | .. | 18. | |
+    .. | .. | Owen | .. | .. | 18. | |
+    .. | .. | Henry | .. | .. | 18. | |
+    .. | .. | Sam | .. | .. | 18. | |
+    .. | .. | Philip | .. | .. | 18. | 90 | Paid 28 June 1864. Paid 3 July 1864.
+    T. R. Ganton | .. | Toro | .. | .. | 18. | | Paid 3 July 1864
+    Elijah Sherman | .. | Sam | .. | .. | 18. | | Paid 3 July 1864
+    Henry Randall | .. | Sam | .. | .. | 18. | | Paid 2 July 1864
+    E. P. O'derval | .. | Wiley | .. | .. | 18. | | Paid 3 July 1864
+    I. L. Edmunds | Gr. Tr. No 2 | Jim | .. | 20 | 20 | |
+    .. | .. | Bob | .. | .. | 20. | |
+    .. | .. | John | .. | .. | 20. | |
+    .. | .. | Nathan | .. | .. | 20. | |
+    .. | .. | Rufus | .. | .. | 20. | |
+    .. | .. | Hamp | .. | .. | 20. | |
+    .. | .. | Perez | .. | .. | 20 | 140 | Paid July 20 1864
+    A. L. Raby | .. | Dick | 17 | .. | 13.05 | |
+    Gr. Tr. No 3 | .. | Bell | 26 | 10. | 10. | 28 00? |
+
+    Wait, "Gr. Tr. No 3" is under "How Employed" for Bell? Yes.
+    And under "NAMES OF MEN", it's blank for Bell's row.
+    Also, check the top text again. "Treasure*" -> Treasur*.
+    Also "Mobile & Ohio Rail Road Company".
+
+    One tricky spot: "Paid July 6 1864" vs "Paid Jan 6 1864".
+    Looking at the shape of the letter before '6', it looks like a J with a tail (J) or an I (I). In cursive 'J' often loops down. Here it looks like a straight vertical stroke. Could be 'I' (Jan). But contextually, most payments are July. Jan is possible though. I'll write "Jan" or "Jul". It looks like "Jan". Wait, let me look at the other "July"s. They are written fully "July". The one next to Ann is written... it's hard to tell. It looks short. "Jan 6 1864" is distinct.
+    Wait, looking even closer at crop 2. The text is "Paid Jan 6 1864". The 'J' is faint but visible.
+    Wait, another look. It could be "Paid Jul 6 1864".
+    Let's look at the date next to W.A. Daniel: "Paid 5 July 1864". "July" is abbreviated "July".
+    The date next to Ann is "Paid July 6 1864". It looks longer than "June" (below). It looks like "July". I will transcribe "July".
+    Wait, looking at the very bottom right "Assistant Superinten[dent]". The word is truncated. "Superinten".
+
+    Another look at T. R. Ganton. Is it "Canton"? "Caution"? "Gauntt"?
+    Letters look like T. R. C a u n t o n? No, the middle letters are ambiguous. "T. R. Cantun"? "T. R. Caunton"? Let's stick with "Ganton" or "Canton". Looks like "G" or "C". Let's use "Canton" or "Ganton". The script is messy. Let's try "Canton". Actually, "T. R. Gaunt"? No, too many letters. "T. R. Gauntt"?
+    Let's look at the letter after R. It looks like a C. "T. R. Canton".
+    Let's try "Canton".
+
+    Another tricky one: "E. P. O'derval". "O'deval"? "O'devan"? Looks like "O'derval".
+
+    "Hamp" vs "Camp". The letter looks like an H. "Hamp".
+    "Perez". Clear.
+
+    "I. L. Edmunds". "Edmunds".
+
+    "A. L. Raby". "Raby". Or "Reby". The loop at end suggests y. r-a-b-y. "Reby" also ends in y. The second letter has a loop. R-e? Or R-b? Looks like R-e. But A-L-Reby sounds plausible. A-L-Raby also does. Let's look at the ascender of the second letter. It's short. "e". So "Reby".
+
+    "Bell". 26 days. Rate 10. Amt 10. This part is weird. 26 days * 10 cents = 2.60. If rate is $1.00, amt is 26. If amt is 10, rate is ~38 cents. Given the other rates are $.12, $.18, $.20, $.13 (calculated). The rate "10." likely means 10 cents? Or $1.00? Usually rates were written like .20. So "10." might mean 10 dollars? No. Maybe 10 cents. 26 days is almost a month. If the worker didn't work every day? But days is 26.
+    Wait, maybe the "10." in the "Am't Each" column is actually the Rate of Pay? No, "Rate of Pay" column has "10.". "Am't Each" has "10." too.
+    Let's re-examine row for Bell.
+    No. DAYS: 26.
+    Rate of Pay: 10. (maybe $1.00?)
+    Am't Each: 10. (This matches the rate column visually).
+    Total: It's hard to read the total. Maybe it's blank?
+    Or maybe "Am't Each" is blank and "Rate" is 10? No, both look filled.
+    Actually, looking at the "Am't Each" column for the Perez row, it says "20".
+    For Bell, "Am't Each" says "10.".
+    So if Rate is 10. and Am't is 10., then the rate must be $1.00 and the employee only worked 1 day? But "No. Days" says 26.
+    Maybe "No. Days" is 2.6? No, clearly 26.
+    Maybe Rate is .10 and Amt is 2.6? But 10. is written twice.
+    Maybe the 26 refers to something else? No, header says "No. DAYS".
+    This is likely a scribal error or I am misreading "26". Could it be 2? If 2 days @ $5? No.
+    Could it be .26 days? Like Isaac Trewitt. But the number is printed/scribed larger.
+    Let's look at the bottom line total: 3890.40.
+    I will just transcribe what is physically there.
+
+    Re-checking "Treasu*e". It's "Treasu'r". The dot is over the r? Or is it a typo? "Treasurer". Usually spelled with one 'r'. The text has "Treas*u*". Or "Trea*s*u*". It's very messy.
+    Actually, looking at crop 1, it looks like "Tresur*e". No, "Treasure*r"? No.
+    Let's look at the standard spelling of the time. "Treasurer".
+    The text has "Treasu*e".
+    Wait, looking at the very top line again.
+    "...received from....................................... Treas[u]*er..."
+    It looks like "Treas*u".
+
+    Let's stick to the visible letters. "Treasure*" or "Treasu*r".
+    Actually, zooming in on crop 1... It looks like "Treasure*'s". Or "Treasu*r".
+    Let's assume standard spelling "Treasurer" but transcribe what's there. It looks like "Treasur*r". Or "Treasure*".
+    Let's look really closely. "T-r-e-a-s-u-?-?".
+    It looks like "Treasury". No, "Treasurer".
+    The letter after u is indistinct. Let's guess "r" or "s". The guide says "Type what you see".
+    It looks like "Treasure*". Let's type "Treasu*r" or "Treasure*".
+    Actually, it looks like "Treasure*r". The last letter is definitely a star-like symbol or a scribbled r.
+    Let's transcribe "Treasure*".
+
+    Final check on "Gr. Tr. No 2" and "No 3".
+    "Gr." = Ground? Grade? Grand? Likely "Grade". Or "Green". "Gro."? "Ground".
+    "Tr." = Track? Train?
+    "Gr. Tr." = Grade Train? Ground Track?
+    Common railroad term: "Gr. Tr." likely stands for "Ground Train" or "Grade Train" or "Grand Train".
+    I will transcribe "Gr. Tr."
+
+    "Columb. Bn." = Columbia Bn. (Company/Brigade?)
+    "Bn" is likely abbreviation.
+
+    One final check on the name "W. Fonton".
+    Could be "W. Fenton". f-e-n-t-o-n. The e is looped.
+    Let's go with "W. Fenton".
+
+    "E. S. Trewitt".
+    "Elijah Sherman".
+    "Henry Randall".
+    "I. L. Edmunds".
+    "A. L. Raby" (or Reby).
+
+    One correction:
+    The prompt asks for "transcription of this item".
+    I should include the header info fully.
+    "PAY ROLL. No. MOBILE & OHIO RAIL"
+    "For the Current Month of"
+    "acknowledge to have received from................................................................Treas*u*er of the Mobile & Ohio Rail Road Company, the amount opposite my name (in the following list) for work done on.....................................................Division of Mobile & Ohio R[a]ilro[ad]"
+    The line "Division of Mobile & Ohio R" cuts off.
+
+    The footer text:
+    "Audited and found correct."
+    "Auditor."
+    "Examined by"
+    "I certify that the above is correct."
+    "Assistant Superinten"
+    "3890.40"
+
+    Let's format it to match reading order.
+</think>
+
+PAY ROLL. No. MOBILE & OHIO RAIL
+For the Current Month of
+Acknowledge to have received from................................................................Treasu*r of the Mobile & Ohio Rail Road Company, the amount opposite my name (in the following list) for work done on.....................................................Division of Mobile & Ohio R[ail]
+
+[NAMES OF MEN] HOW EMPLOYED. NAMES OF NEGROES. No. DAYS. Rate of Pay. Am't Each. AMOUNT DUE. SIGNATURES OF MEN.
+E. S. Trewitt Sec. 26 Isaac .26 .18 18. 36 Paid Feb. 8th 1864
+.. .. Henry .. .. 18. 36
+W. Fenton .. Martin 4 .. 2 75 /
+S. M. Hogan Sec. 26 Ann 26 .12 12 12 Paid July 6 1864
+W. A. Daniel Sec. 27 Jack .. .18 18. 36 - Paid 5 July 1864
+.. .. Isaac .. .. 18. 36 - /
+A. M. Salter Columb. Bn. Jacob .. .. 18. 36 /
+.. .. Aaron .. .. 18. ..
+Josiah Stallings .. Jupiter .. .. 18. ..
+.. .. Aberdeen .. .. 18. ..
+.. .. Owen .. .. 18. ..
+.. .. Henry .. .. 18. ..
+.. .. Sam .. .. 18. ..
+.. .. Philip .. .. 18. 90 Paid 28 June 1864- Paid 3 July 1864-
+T. R. Canton .. Toro .. .. 18. .. Paid 3 July 1864
+Elijah Sherman .. Sam .. .. 18. .. Paid 3 July 1864
+Henry Randall .. Sam .. .. 18. .. Paid 2 July 1864-
+E. P. O'derval .. Wiley .. .. 18. .. Paid 3 July 1864-
+I. L. Edmunds Gr. Tr. No 2 Jim .. 20 20 ..
+.. .. Bob .. .. 20. ..
+.. .. John .. .. 20. ..
+.. .. Nathan .. .. 20. ..
+.. .. Rufus .. .. 20. ..
+.. .. Hamp .. .. 20. ..
+.. .. Perez .. .. 20 140 Paid July 20 1864
+A. L. Reby .. Dick 17 .. 13.05 ..
+Gr. Tr. No 3 Bell 26 10. 10. 28 00
+
+Audited and found correct. Auditor. 3890.40 Examined by I certify that the above is correct. Assistant Superinten

@@ -1,0 +1,786 @@
+The user wants me to transcribe the text from the provided image.
+
+**1. Analyze the Image:**
+- It's a document, likely a letterhead or an organizational chart page for the "National American Woman Suffrage Association".
+- The text is arranged in columns and sections.
+- There are headings like "NATIONAL HEADQUARTERS", officer names (President, Vice-Presidents), "LEAGUE OF WOMEN VOTERS", "DIRECTORS", "CONGRESSIONAL COMMITTEE", etc.
+- There is handwritten text faintly visible in the background, but these instructions say to transcribe printed text. Wait, looking closer at the prompt's guidelines: "Transcribe all legible text including letterheads...". It doesn't explicitly forbid handwritten notes if they are legible, but usually, these requests focus on the printed form. However, there is very faint pencil writing across the middle right. Let's look closer. It looks like "newt...". It's extremely faint and possibly just bleed-through or ghosting. I will focus on the clear printed text as that is the primary content. The prompt says "If much of the page is hard to read, transcribe what you can". The printed text is very clear.
+- At the bottom left, there is a small number "481" inside an oval shape. This is likely a catalog number or page number from the archive source. I should include it as per "Transcribe all legible text including letterheads, page numbers, and catalog numbers".
+
+**2. Section by Section Transcription Strategy:**
+
+*   **Header:**
+    *   NATIONAL AMERICAN WOMAN SUFFRAGE ASSOCIATION
+    *   (BRANCH OF INTERNATIONAL WOMAN SUFFRAGE ALLIANCE AND OF NATIONAL COUNCIL OF WOMEN)
+    *   NATIONAL HEADQUARTERS, 171 MADISON AVENUE
+    *   TELEPHONE, 4818 MURRAY HILL
+
+*   **Top Officers:**
+    *   Left side: MRS. CARRIE CHAPMAN CATT, President
+    *   Right side: DR. ANNA HOWARD SHAW, Honorary President
+
+*   **Middle Columns (Vice-Presidents):**
+    *   Left Column:
+        *   1ST VICE-PRESIDENT
+        *   MRS. STANLEY MCCORMICK, MASS.
+        *   2ND VICE-PRESIDENT
+        *   MISS MARY GARRETT HAY, NEW YORK
+        *   3RD VICE-PRESIDENT
+        *   MRS. GUILFORD DUDLEY, TENN.
+        *   4TH VICE-PRESIDENT
+        *   MRS. RAYMOND BROWN, NEW YORK
+    *   Middle Column (League of Women Voters):
+        *   LEAGUE OF WOMEN VOTERS
+        *   CHAIRMAN
+        *   MRS. CHARLES H. BROOKS
+        *   WICHITA, KANSAS
+        *   SECRETARY
+        *   MISS KATHERINE PIERCE
+        *   112 N. BROADWAY
+        *   OKLAHOMA CITY, OKLAHOMA
+    *   Right Column:
+        *   5TH VICE-PRESIDENT
+        *   MRS. HELEN GARDENER, WASHINGTON, D. C.
+        *   TREASURER
+        *   MRS. HENRY WADE ROGERS, CONN.
+        *   CORRESPONDING SECRETARY
+        *   MRS. FRANK J. SHULER, NEW YORK
+        *   RECORDING SECRETARY
+        *   MRS. HALSEY W. WILSON, NEW YORK
+
+*   **Lower Left Column:**
+    *   DIRECTORS
+    *   MRS. CHARLES H. BROOKS, KANSAS
+    *   MRS. J. C. CANTRILL, Kentucky
+    *   MRS. RICHARD E. EDWARDS, Indiana
+    *   MRS. GEORGE GELLHORN, Missouri
+    *   MRS. BEN HOOPER, Wisconsin
+    *   MRS. ARTHUR LIVERMORE, New York
+    *   MISS ESTHER G. OGDEN, New York
+    *   MRS. GEORGE A. PIERSOL, Pennsylvania
+    *   CONGRESSIONAL COMMITTEE
+    *   MRS. MAUD WOOD PARK, Chairman
+    *   Headquarters
+    *   1626 Rhode Island Avenue
+    *   Washington, D. C.
+    *   PRESS DEPARTMENT
+    *   MISS ROSE YOUNG, Director
+    *   171 Madison Ave., New York
+    *   NATIONAL WOMAN SUFFRAGE
+    *   PUBLISHING COMPANY, Inc.
+    *   MISS ESTHER G. OGDEN, President
+    *   171 Madison Ave., New York
+
+*   **Footer:**
+    *   Bottom left corner has a logo/number: [image] 481. I'll write it as 481 next to the visual mark if possible or just 481. The guideline says "Transcribe all legible text". It looks like a small emblem followed by 481. I will transcribe "481".
+
+**3. Refining the Text:**
+- Ensure spelling matches exactly (e.g., "TENN.", "CONN.", "Mass.", "Miss").
+- Check capitalization.
+- Maintain line breaks where logical reading order dictates.
+
+Let's double-check the text under "League of Women Voters".
+- Chairman Mrs. Charles H. Brooks Wichita, Kansas
+- Secretary Miss Katherine Pierce 112 N. Broadway Oklahoma City, Oklahoma
+
+Let's check the Directors list again.
+- Mrs. Charles H. Brooks, Kansas
+- Mrs. J. C. Cantrill, Kentucky
+- Mrs. Richard E. Edwards, Indiana
+- Mrs. George Gellhorn, Missouri
+- Mrs. Ben Hooper, Wisconsin
+- Mrs. Arthur Livermore, New York
+- Miss Esther G. Ogden, New York
+- Mrs. George A. Piersol, Pennsylvania
+
+Let's check Congressional Committee section.
+- Mrs. Maud Wood Park, Chairman
+- Headquarters
+- 1626 Rhode Island Avenue
+- Washington, D. C.
+
+Let's check Press Department.
+- Miss Rose Young, Director
+- 171 Madison Ave., New York
+
+Let's check National Woman Suffrage Publishing Company.
+- Miss Esther G. Ogden, President
+- 171 Madison Ave., New York
+
+**4. Formatting:**
+- Output plain text. No markdown headers.
+- Use empty lines between paragraphs/blocks of text.
+
+**Drafting the transcription:**
+
+NATIONAL AMERICAN WOMAN SUFFRAGE ASSOCIATION
+(BRANCH OF INTERNATIONAL WOMAN SUFFRAGE ALLIANCE AND OF NATIONAL COUNCIL OF WOMEN)
+NATIONAL HEADQUARTERS, 171 MADISON AVENUE
+TELEPHONE, 4818 MURRAY HILL
+
+MRS. CARRIE CHAPMAN CATT, President                                        DR. ANNA HOWARD SHAW, Honorary President
+
+1ST VICE-PRESIDENT                                                              5TH VICE-PRESIDENT
+MRS. STANLEY MCCORMICK, MASS.                                                   MRS. HELEN GARDENER, WASHINGTON, D. C.
+2ND VICE-PRESIDENT
+MISS MARY GARRETT HAY, NEW YORK
+3RD VICE-PRESIDENT
+MRS. GUILFORD DUDLEY, TENN.
+4TH VICE-PRESIDENT
+MRS. RAYMOND BROWN, NEW YORK
+
+LEAGUE OF WOMEN VOTERS                                                          TREASURER
+CHAIRMAN                                                                        MRS. HENRY WADE ROGERS, CONN.
+MRS. CHARLES H. BROOKS
+WICHITA, KANSAS
+SECRETARY
+MISS KATHERINE PIERCE
+112 N. BROADWAY
+OKLAHOMA CITY, OKLAHOMA
+CORRESPONDING SECRETARY
+MRS. FRANK J. SHULER, NEW YORK
+RECORDING SECRETARY
+MRS. HALSEY W. WILSON, NEW YORK
+
+DIRECTORS
+MRS. CHARLES H. BROOKS, KANSAS
+MRS. J. C. CANTRILL, Kentucky
+MRS. RICHARD E. EDWARDS, Indiana
+MRS. GEORGE GELLHORN, Missouri
+MRS. BEN HOOPER, Wisconsin
+MRS. ARTHUR LIVERMORE, New York
+MISS ESTHER G. OGDEN, New York
+MRS. GEORGE A. PIERSOL, Pennsylvania
+
+CONGRESSIONAL COMMITTEE
+MRS. MAUD WOOD PARK, Chairman
+Headquarters
+1626 Rhode Island Avenue
+Washington, D. C.
+
+PRESS DEPARTMENT
+MISS ROSE YOUNG, Director
+171 Madison Ave., New York
+
+NATIONAL WOMAN SUFFRAGE
+PUBLISHING COMPANY, Inc.
+MISS ESTHER G. OGDEN, President
+171 Madison Ave., New York
+
+481
+
+Wait, looking at the layout again. The "League of Women Voters" title spans the middle. The Vice Presidents are split into a left column (1st through 4th) and a right column (5th, Treasurer, Secretaries). I need to be careful with how I represent this layout in plain text to make sense while preserving the "reading order".
+
+Reading order:
+Top Center Title -> Subtitle -> Address/Phone.
+Then two names on opposite sides.
+Then the three columns below.
+Left Column: 1st VP through 4th VP.
+Center Block: League of Women Voters info.
+Right Column: 5th VP through Recording Secretary.
+Then lower left block: Directors, Congressional Committee, Press Dept, Publisher.
+
+I will try to group the columns logically using newlines.
+
+Revised Plan:
+NATIONAL AMERICAN WOMAN SUFFRAGE ASSOCIATION
+(BRANCH OF INTERNATIONAL WOMAN SUFFRAGE ALLIANCE AND OF NATIONAL COUNCIL OF WOMEN)
+NATIONAL HEADQUARTERS, 171 MADISON AVENUE
+TELEPHONE, 4818 MURRAY HILL
+
+MRS. CARRIE CHAPMAN CATT, President                                              DR. ANNA HOWARD SHAW, Honorary President
+
+1ST VICE-PRESIDENT                                                               5TH VICE-PRESIDENT
+MRS. STANLEY MCCORMICK, MASS.                                                    MRS. HELEN GARDENER, WASHINGTON, D. C.
+2ND VICE-PRESIDENT
+
+LEAGUE OF WOMEN VOTERS                                                           TREASURER
+CHAIRMAN                                                                         MRS. HENRY WADE ROGERS, CONN.
+MRS. CHARLES H. BROOKS
+
+DIRECTORS
+MISS MARY GARRET HAY, NEW YORK
+WICHITA, KANSAS
+MRS. GEORGIA EDWARDS, INDIANA
+WAIT, let me re-read the center column carefully.
+
+Center Column text:
+LEAGUE OF WOMEN VOTERS
+CHAIRMAN
+MRS. CHARLES H. BROOKS
+WICHITA, KANSAS
+SECRETARY
+MISS KATHERINE PIERCE
+112 N. BROADWAY
+OKLAHOMA CITY, OKLAHOMA
+
+Right Column text:
+5TH VICE-PRESIDENT
+MRS. HELEN GARDENER, WASHINGTON, D. C.
+TREASURER
+MRS. HENRY WADE ROGERS, CONN.
+CORRESPONDING SECRETARY
+MRS. FRANK J. SHULER, NEW YORK
+RECORDING SECRETARY
+MRS. HALSEY W. WILSON, NEW YORK
+
+Okay, so the layout is effectively three vertical stacks.
+Stack 1 (Left): President/VPs
+Stack 2 (Center): League of Women Voters
+Stack 3 (Right): Remaining officers
+
+However, visually they are aligned.
+Row 1: Mrs. Catt (Pres) ... Dr. Shaw (Hon Pres)
+Row 2: 1st VP ... 5th VP / Treas? No, the titles are staggered.
+It looks like:
+Left Col: 1st VP... 4th VP.
+Center Col: League of Women Voters details.
+Right Col: 5th VP... Recording Secretary.
+
+I will transcribe left to right roughly, then go down.
+
+Actually, standard transcription practice is reading order. Usually top-down, left-to-right within lines.
+Line 1: NATIONAL AMERICAN WOMAN SUFFRAGE ASSOCIATION
+Line 2: (BRANCH...)
+Line 3: NATIONAL HEADQUARTERS...
+Line 4: TELEPHONE...
+Line 5 (gap)
+Line 6: MRS. CARRIE CHAPMAN CATT, President       DR. ANNA HOWARD SHAW, Honorary President
+(These are roughly on the same horizontal level but separate columns).
+
+Let's stick to a flow that mirrors the document structure.
+
+**Final Polish of the text:**
+- "National Headquarters, 171 Madison Avenue"
+- "Telephone, 4818 Murray Hill"
+- "Mrs. Carrie Chapman Catt, President"
+- "Dr. Anna Howard Shaw, Honorary President"
+- "1st Vice-President Mrs. Stanley McCormick, Mass."
+- "2nd Vice-President Miss Mary Garrett Hay, New York"
+- "3rd Vice-President Mrs. Guilford Dudley, Tenn."
+- "4th Vice-President Mrs. Raymond Brown, New York"
+- "League of Women Voters Chairman Mrs. Charles H. Brooks Wichita, Kansas Secretary Miss Katherine Pierce 112 N. Broadway Oklahoma City, Oklahoma"
+- "5th Vice-President Mrs. Helen Gardener, Washington, D. C."
+- "Treasurer Mrs. Henry Wade Rogers, Conn."
+- "Corresponding Secretary Mrs. Frank J. Shuler, New York"
+- "Recording Secretary Mrs. Halsey W. Wilson, New York"
+
+Below that block:
+Directors list.
+Congressional Committee list.
+Press Department info.
+Publisher info.
+Number 481 at bottom.
+
+I will format it with clear line breaks to represent the separation of columns.
+
+One detail: "Garrett" vs "Garret". Looking closely at crop 2. "MISS MARY GARRETT HAY". Okay, double T.
+Crop 5 shows "MRS. J. C. CANTRILL".
+Crop 5 shows "MRS. RICHARD E. EDWARDS".
+Crop 5 shows "MRS. GEORGE GELLHORN".
+Crop 5 shows "MRS. BEN HOOPER".
+Crop 5 shows "MRS. ARTHUR LIVERMORE".
+Crop 5 shows "MISS ESTHER G. OGDEN".
+Crop 5 shows "MRS. GEORGE A. PIERSOL".
+
+Wait, looking at "Mrs. Richard E. Edwards". Is it Richard? Or Richard? It's clearly "Richard".
+Looking at "Mrs. Benjamin Hooper"? No, "Mrs. Ben Hooper".
+Looking at "Miss Esther G. Ogden". Yes.
+
+Okay, ready to type. I will treat the document as one big block of text, flowing generally top-down. I won't force columns unless necessary for clarity, but standard transcription often flattens columns into a sequence. However, keeping some paragraph breaks is good.
+
+I'll group the Vice Presidents together, then the League info, then the others. Actually, looking at the layout, the "League of Women Voters" box is central.
+So maybe:
+1. Header info
+2. Pres/Hon Pres
+3. The list of officers (grouped by their visual position or function)
+4. The Directors etc. list.
+
+Let's try to capture the columns somewhat independently but in reading order (left column first, then middle, then right).
+
+Left Column:
+MRS. CARRIE CHAPMAN CATT, President
+1ST VICE-PRESIDENT
+MRS. STANLEY MCCORMICK, MASS.
+2ND VICE-PRESIDENT
+MISS MARY GARRETT HAY, NEW YORK
+3RD VICE-PRESIDENT
+MRS. GUILFORD DUDLEY, TENN.
+4TH VICE-PRESIDENT
+MRS. RAYMOND BROWN, NEW YORK
+
+Right Column:
+DR. ANNA HOWARD SHAW, Honorary President
+5TH VICE-PRESIDENT
+MRS. HELEN GARDENER, WASHINGTON, D. C.
+TREASURER
+MRS. HENRY WADE ROGERS, CONN.
+CORRESPONDING SECRETARY
+MRS. FRANK J. SHULER, NEW YORK
+RECORDING SECRETARY
+MRS. HALSEY W. WILSON, NEW YORK
+
+Center Column:
+LEAGUE OF WOMEN VOTERS
+CHAIRMAN
+MRS. CHARLES H. BROOKS
+WICHITA, KANSAS
+SECRETARY
+MISS KATHERINE PIERCE
+112 N. BROADWAY
+OKLAHOMA CITY, OKLAHOMA
+
+This seems like a reasonable way to organize the text if I were printing it out to preserve meaning. But strict transcription often goes strictly left to right.
+Strict reading order:
+Title -> subtitle -> address/phone.
+Left: Mrs Catt. Right: Dr Shaw.
+Left: 1st VP. Right: 5th VP.
+Left: 2nd VP. Right: Treasurer.
+Left: 3rd VP. Right: Corresponding Sec.
+Left: 4th VP. Right: Recording Sec.
+Center: League info (interleaved?). No, Center is its own block.
+
+Let's look at the spacing.
+"MRS. CARRIE..." is high up.
+"1st VICE..." is below it.
+"LEAGUE OF WOMEN VOTERS" is centered horizontally, roughly aligned with "2nd/3rd/4th" Vice presidents.
+"DR. ANNA..." is aligned with Mrs Catt.
+
+Okay, I will group by section for readability in the final output, starting with the main header, then the officers, then the other lists.
+
+Section 1: Main Header
+Section 2: Officers (president/hon president, then vice presidents/league/secretaries/treasurers grouped by their proximity or logical grouping). The image puts them in three columns. I will transcribe column by column? Or just flow naturally. Flowing naturally is better for plain text.
+Let's try:
+NATIONAL AMERICAN WOMAN SUFFRAGE ASSOCIATION
+...
+MRS. CARRIE CHAPMAN CATT, President                                             DR. ANNA HOWARD SHAW, Honorary President
+... (the rest of the vice presidents) ...
+... (League info) ...
+... (Rest of officers) ...
+
+Actually, looking at the image, there are distinct blocks.
+Block 1 (Top): Organization Name, Branches, Address.
+Block 2 (Officers):
+- Top Row: President | Honorary President
+- Second Area: 1st VP through 4th VP (Left) vs 5th VP through Rec Secretary (Right) vs League (Center).
+Block 3 (Bottom Left): Directors, Cong Comm, Press Dept, Publisher.
+
+I will produce the text reflecting this structure.
+
+Final check on spellings:
+"Catt"
+"Shaw"
+"McCormick"
+"Garrett Hay"
+"Dudley"
+"Brown"
+"Brooks"
+"Pierce"
+"Gardener"
+"Wade Rogers"
+"Frank J. Shuler"
+"Halsey W. Wilson"
+"Cantrill"
+"Edwards"
+"Gellhorn"
+"Hooper"
+"Livermore"
+"Egden" (No, it says OGDEN. Crop 5 says "OGDEN")
+"Piersol"
+
+"Rhode Island Avenue"
+"Mississippi"? No.
+"Madison Ave."
+
+Okay, looks solid. I will omit the faint handwriting "newt..." because it's not part of the main text and arguably illegible/irrelevant compared to the clear print. The instructions say "If much of the page is hard to read, transcribe what you can". The print is very clear. The scratch is incidental.
+
+One final check on the very bottom left "481". It is inside an oval logo. It looks like a stamp or library call number. The instruction "Transcribe all legible text including letterheads, page numbers, and catalog numbers" applies here. So I will add "481" at the end.
+
+Let's construct the final string.
+
+NATIONAL AMERICAN WOMAN SUFFRAGE ASSOCIATION
+(BRANCH OF INTERNATIONAL WOMAN SUFFRAGE ALLIANCE AND OF NATIONAL COUNCIL OF WOMEN)
+NATIONAL HEADQUARTERS, 171 MADISON AVENUE
+TELEPHONE, 4818 MURRAY HILL
+
+MRS. CARRIE CHAPMAN CATT, President                                          DR. ANNA HOWARD SHAW, Honorary President
+
+1ST VICE-PRESIDENT                                                              5TH VICE-PRESIDENT
+MRS. STANLEY MCCORMICK, MASS.                                                   MRS. HELEN GARDENER, WASHINGTON, D. C.
+2ND VICE-PRESIDENT
+MISS MARY GARRETT HAY, NEW YORK
+3RD VICE-PRESIDENT
+MRS. GUILFORD DUDLEY, TENN.
+4TH VICE-PRESIDENT
+MRS. RAYMOND BROWN, NEW YORK
+
+LEAGUE OF WOMEN VOTERS
+CHAIRMAN
+MRS. CHARLES H. BROOKS
+WICHITA, KANSAS
+SECRETARY
+MISS KATHERINE PIERCE
+112 N. BROADWAY
+OKLAHOMA CITY, OKLAHOMA
+TREASURER
+MRS. HENRY WADE ROGERS, CONN.
+CORRESPONDING SECRETARY
+MRS. FRANK J. SHULER, NEW YORK
+RECORDING SECRETARY
+MRS. HALSEY W. WILSON, NEW YORK
+
+DIRECTORS
+MRS. CHARLES H. BROOKS, KANSAS
+MRS. J. C. CANTRILL, Kentucky
+MRS. RICHARD E. EDWARDS, Indiana
+MRS. GEORGE GELLHORN, Missouri
+MRS. BEN HOOPER, Wisconsin
+MRS. ARTHUR LIVERMORE, New York
+MISS ESTHER G. OGDEN, New York
+MRS. GEORGE A. PIERSOL, Pennsylvania
+
+CONGRESSIONAL COMMITTEE
+MRS. MAUD WOOD PARK, Chairman
+Headquarters
+1626 Rhode Island Avenue
+Washington, D. C.
+
+PRESS DEPARTMENT
+MISS ROSE YOUNG, Director
+171 Madison Ave., New York
+
+NATIONAL WOMAN SUFFRAGE
+PUBLISHING COMPANY, Inc.
+MISS ESTHER G. OGDEN, President
+171 Madison Ave., New York
+
+481
+
+Wait, looking at the image again, the "Treasure" block is on the right column, under the 5th VP.
+Right column content:
+5TH VICE-PRESIDENT
+MRS. HELEN GARDENER, WASHINGTON, D. C.
+TREASURER
+MRS. HENRY WADE ROGERS, CONN.
+CORRESPONDING SECRETARY
+MRS. FRANK J. SHULER, NEW YORK
+RECORDING SECRETARY
+MRS. HALSEY W. WILSON, NEW YORK
+
+In my draft above, I put League info then Treasurer.
+In the image:
+Left col: 1-4 VPs.
+Middle col: League info.
+Right col: 5th VP, Treasurer, Secs.
+So I should keep these blocks distinct.
+However, since it's plain text, linearizing them is fine as long as content is accurate. I will group by these visual columns for clarity.
+
+Actually, the "League of Women Voters" is a distinct sub-header block.
+So:
+...
+MRS. CARRIE CHAPMAN CATT, President                                       DR. ANNA HOWARD SHAW, Honorary President
+
+1ST VICE-PRESIDENT                                                       5TH VICE-PRESIDENT
+MRS. STANLEY MCCORMICK, MASS.                                           MRS. HELEN GARDENER, WASHINGTON, D. C.
+2ND VICE-PRESIDENT
+
+LEAGUE OF WOMEN VOTERS
+CHAIRMAN
+MISS MARY GARRET HAY, NEW YORK
+MRS. CHARLES H. BROOKS
+3RD VICE-PRESIDENT
+MISS MARY GARRET HAY IS LEFT COL. WAIT. NO.
+The layout is:
+[Left Col] [Middle Col] [Right Col]
+Left: 1-4th VP.
+Middle: League info.
+Right: 5th VP, Treas, Secs.
+
+So transcription order could be:
+Left Col
+Right Col
+Middle Col (because it's central). Or strictly top to bottom?
+The League title is vertically aligned with the 2nd/3rd VPs.
+So it reads:
+1st VP...
+Leaque...
+2nd VP...
+
+This is complex. Just extracting the data cleanly is the goal.
+I will extract the blocks as they appear visually.
+
+Block 1: Header.
+Block 2: Main Officers (Catt/Shaw).
+Block 3: The three columns of officers.
+Block 4: Directors, Committees, etc.
+
+Let's refine Block 3.
+Col 1: 1st VP, 2nd VP, 3rd VP, 4th VP.
+Col 2: League of Women Voters, Chairman, Secretary.
+Col 3: 5th VP, Treasurer, Corresponding Sec, Recording Sec.
+
+I'll group them.
+"MRS. CARRIE CHAPMAN CATT, President                                    DR. ANNA HOWARD SHAW, Honorary President"
+"1ST VICE-PRESIDENT                                                         5TH VICE-PRESIDENT"
+"MRS. STANLEY MCCORMICK, MASS.                                              MRS. HELEN GARDENER, WASHINGTON, D. C."
+"2ND VICE-PRESIDENT"
+"MISS MARY GARRETT HAY, NEW YORK"
+"LEAGUE OF WOMEN VOTERS                                                     TREASURER"
+"CHAIRMAN                                                                  MRS. HENRY WADE ROGERS, CONN."
+"MRS. CHARLES H. BROOKS"
+"3RD VICE-PRESIDENT"
+"SECRETARY                                                                CORRESPONDING SECRETARY"
+"WICHITA, KANSAS                                                           MRS. FRANK J. SHULER, NEW YORK"
+"MISS KATHERINE PIERCE                                                     RECORDING SECRETARY"
+"112 N. BROADWAY                                                           MRS. HALSEY W. WILSON, NEW YORK"
+"4TH VICE-PRESIDENT"
+"OKLAHOMA CITY, OKLAHOMA"
+"MRS. RAYMOND BROWN, NEW YORK"
+
+Wait, "Secretary" is under Chairman? No, in the image:
+Under "Chairman" is "Mrs. Charles H. Brooks...".
+Under that is "Secretary".
+Under "Secretary" is "Miss Katherine Pierce...".
+
+Yes.
+So Middle Col:
+LEAGUE OF WOMEN VOTERS
+CHAIRMAN
+MRS. CHARLES H. BROOKS
+WICHITA, KANSAS
+SECRETARY
+MISS KATHERINE PIERCE
+112 N. BROADWAY
+OKLAHOMA CITY, OKLAHOMA
+
+Right Col starts at 5th VP.
+
+This is getting complicated to transcribe line-by-line perfectly mirroring the layout. I will just transcribe the content in a readable way.
+NATIONAL AMERICAN WOMAN SUFFRAGE ASSOCIATION
+(BRANCH OF INTERNATIONAL WOMAN SUFFRAGE ALLIANCE AND OF NATIONAL COUNCIL OF WOMEN)
+NATIONAL HEADQUARTERS, 171 MADISON AVENUE
+TELEPHONE, 4818 MURRAY HILL
+
+MRS. CARRIE CHAPMAN CATT, President                                           DR. ANNA HOWARD SHAW, Honorary President
+
+1ST VICE-PRESIDENT                                                            5TH VICE-PRESIDENT
+MRS. STANLEY MCCORMICK, MASS.                                                 MRS. HELEN GARDENER, WASHINGTON, D. C.
+2ND VICE-PRESIDENT
+
+LEAGUE OF WOMEN VOTERS                                                        TREASURER
+CHAIRMAN                                                                     MRS. HENRY WADE ROGERS, CONN.
+MRS. CHARLES H. BROOKS
+WICHITA, KANSAS
+SECRETARY
+MISS KATHERINE PIERCE
+112 N. BROADWAY
+OKLAHOMA CITY, OKLAHOMA
+CORRESPONDING SECRETARY
+3RD VICE-PRESIDENT
+MRS. GUILFORD DUDLEY, TENN.
+RECORDING SECRETARY
+4TH VICE-PRESIDENT
+MRS. RAYMOND BROWN, NEW YORK
+MRS. HALSEY W. WILSON, NEW YORK
+
+No, that's messy.
+Let's just list the items by the categories present.
+
+Category: President/Honorary President.
+Category: Vice Presidents & League (mixed columns).
+Category: Other officers.
+Category: Directors, etc.
+
+Actually, simple linear extraction is best.
+Top to bottom.
+Left to right.
+
+Start.
+NATIONAL AMERICAN WOMAN SUFFRAGE ASSOCIATION
+(BRANCH OF INTERNATIONAL WOMAN SUFFRAGE ALLIANCE AND OF NATIONAL COUNCIL OF WOMEN)
+NATIONAL HEADQUARTERS, 171 MADISON AVENUE
+TELEPHONE, 4818 MURRAY HILL
+
+MRS. CARRIE CHAPMAN CATT, President                                      DR. ANNA HOWARD SHAW, Honorary President
+
+1ST VICE-PRESIDENT                                                         5TH VICE-PRESIDENT
+MRS. STANLEY MCCORMICK, MASS.                                             MRS. HELEN GARDENER, WASHINGTON, D. C.
+2ND VICE-PRESIDENT
+
+LEAGUE OF WOMEN VOTERS                                                     TREASURER
+CHAIRMAN                                                                  MRS. HENRY WADE ROGERS, CONN.
+MRS. CHARLES H. BROOKS
+WICHITA, KANSAS
+SECRETARY
+MISS KATHERINE PIERCE
+112 N. BROADWAY
+OKLAHOMA CITY, OKLAHOMA
+CORRESPONDING SECRETARY
+3RD VICE-PRESIDENT
+MRS. GUILFORD DUDLEY, TENN.
+RECORDING SECRETARY
+4TH VICE-PRESIDENT
+MRS. RAYMOND BROWN, NEW YORK
+MRS. HALSEY W. WILSON, NEW YORK
+
+This layout is hard to do in flat text without columns.
+I'll just break it into chunks based on the visual blocks.
+
+1. Header
+2. Top Officers
+3. Left Column (VPs)
+4. Middle Column (League)
+5. Right Column (Remaining Officers)
+6. Bottom Left Column (Directors etc.)
+
+This is the most accurate representation of the information hierarchy.
+
+Transcription start.
+NATIONAL AMERICAN WOMAN SUFFRAGE ASSOCIATION
+(BRANCH OF INTERNATIONAL WOMAN SUFFRAGE ALLIANCE AND OF NATIONAL COUNCIL OF WOMEN)
+NATIONAL HEADQUARTERS, 171 MADISON AVENUE
+TELEPHONE, 4818 MURRAY HILL
+
+MRS. CARRIE CHAPMAN CATT, President                                          DR. ANNA HOWARD SHAW, Honorary President
+
+1ST VICE-PRESIDENT
+MRS. STANLEY MCCORMICK, MASS.
+2ND VICE-PRESIDENT
+MISS MARY GARRETT HAY, NEW YORK
+3RD VICE-PRESIDENT
+MRS. GUILFORD DUDLEY, TENN.
+4TH VICE-PRESIDENT
+MRS. RAYMOND BROWN, NEW YORK
+
+LEAGUE OF WOMEN VOTERS
+CHAIRMAN
+MRS. CHARLES H. BROOKS
+WICHITA, KANSAS
+SECRETARY
+MISS KATHERINE PIERCE
+112 N. BROADWAY
+OKLAHOMA CITY, OKLAHOMA
+
+5TH VICE-PRESIDENT
+MRS. HELEN GARDENER, WASHINGTON, D. C.
+TREASURER
+MRS. HENRY WADE ROGERS, CONN.
+CORRESPONDING SECRETARY
+MRS. FRANK J. SHULER, NEW YORK
+RECORDING SECRETARY
+MRS. HALSEY W. WILSON, NEW YORK
+
+DIRECTORS
+MRS. CHARLES H. BROOKS, KANSAS
+MRS. J. C. CANTRILL, Kentucky
+MRS. RICHARD E. EDWARDS, Indiana
+MRS. GEORGE GELLHORN, Missouri
+MRS. BEN HOOPER, Wisconsin
+MRS. ARTHUR LIVERMORE, New York
+MISS ESTHER G. OGDEN, New York
+MRS. GEORGE A. PIERSOL, Pennsylvania
+
+CONGRESSIONAL COMMITTEE
+MRS. MAUD WOOD PARK, Chairman
+Headquarters
+1626 Rhode Island Avenue
+Washington, D. C.
+
+PRESS DEPARTMENT
+MISS ROSE YOUNG, Director
+171 Madison Ave., New York
+
+NATIONAL WOMAN SUFFRAGE
+PUBLISHING COMPANY, Inc.
+MISS ESTHER G. OGDEN, President
+171 Madison Ave., New York
+
+481
+
+Wait, looking at the alignment.
+The League section is interleaved with the Vice Presidents visually.
+"League of Women Voters" title is next to "2nd Vice-President".
+But semantically, it's a separate entity.
+My plan to group them by column makes sense for a clean transcript.
+I will output the text in blocks corresponding to the major sections.
+
+One correction: "Mrs. Stanley McCormick, Mass." - is it "Mass." or "MASS."? Image says "MASS.". "TENN." "CONN." etc. All caps abbreviations.
+Also "1st", "2nd" - image uses superscript digits mostly, but transcription is usually plain text. I will use "1st", "2nd" etc.
+"Miss Mary Garrett Hay, New York".
+"Miss Katherine Pierce".
+"Miss Rose Young".
+"Miss Esther G. Ogden".
+
+Final verification of bottom-left list.
+Directors:
+Mrs. Charles H. Brooks, Kansas
+Mrs. J. C. Cantrill, Kentucky
+Mrs. Richard E. Edwards, Indiana
+Mrs. George Gellhorn, Missouri
+Mrs. Ben Hooper, Wisconsin
+Mrs. Arthur Livermore, New York
+Miss Esther G. Ogden, New York
+Mrs. George A. Piersol, Pennsylvania
+
+Looks correct.
+
+The faint pencil writing: "newt...". I'll ignore it.
+
+Final check of the full text flow for the output.
+Plain text only. No bolding.
+I'll add blank lines between the logical blocks (VPs, League, Treasurers, Directors).
+</think>
+
+NATIONAL AMERICAN WOMAN SUFFRAGE ASSOCIATION
+(BRANCH OF INTERNATIONAL WOMAN SUFFRAGE ALLIANCE AND OF NATIONAL COUNCIL OF WOMEN)
+NATIONAL HEADQUARTERS, 171 MADISON AVENUE
+TELEPHONE, 4818 MURRAY HILL
+
+MRS. CARRIE CHAPMAN CATT, President                                           DR. ANNA HOWARD SHAW, Honorary President
+
+1ST VICE-PRESIDENT                                                             5TH VICE-PRESIDENT
+MRS. STANLEY MCCORMICK, MASS.                                                  MRS. HELEN GARDENER, WASHINGTON, D. C.
+2ND VICE-PRESIDENT
+
+LEAGUE OF WOMEN VOTERS                                                         TREASURER
+CHAIRMAN                                                                      MRS. HENRY WADE ROGERS, CONN.
+MRS. CHARLES H. BROOKS
+WICHITA, KANSAS
+SECRETARY
+MISS KATHERINE PIERCE
+112 N. BROADWAY
+OKLAHOMA CITY, OKLAHOMA
+CORRESPONDING SECRETARY
+3RD VICE-PRESIDENT
+MRS. GUILFORD DUDLEY, TENN.
+RECORDING SECRETARY
+4TH VICE-PRESIDENT
+MRS. RAYMOND BROWN, NEW YORK
+MRS. HALSEY W. WILSON, NEW YORK
+
+DIRECTORS
+MRS. CHARLES H. BROOKS, KANSAS
+MRS. J. C. CANTRILL, Kentucky
+MRS. RICHARD E. EDWARDS, Indiana
+MRS. GEORGE GELLHORN, Missouri
+MRS. BEN HOOPER, Wisconsin
+MRS. ARTHUR LIVERMORE, New York
+MISS ESTHER G. OGDEN, New York
+MRS. GEORGE A. PIERSOL, Pennsylvania
+
+CONGRESSIONAL COMMITTEE
+MRS. MAUD WOOD PARK, Chairman
+Headquarters
+1626 Rhode Island Avenue
+Washington, D. C.
+
+PRESS DEPARTMENT
+MISS ROSE YOUNG, Director
+171 Madison Ave., New York
+
+NATIONAL WOMAN SUFFRAGE
+PUBLISHING COMPANY, Inc.
+MISS ESTHER G. OGDEN, President
+171 Madison Ave., New York
+
+481

@@ -1,0 +1,136 @@
+The user wants a transcript of the text in the image.
+1.  **Scan from top to bottom:**
+    *   Title: "Salute To Legends Banquet"
+    *   First section: "Welcome . . . . . . . . . . . . . . . . . . . . . Julian Bond"
+    *   Next lines (indented): "Introduction of Head Tables", "The Original Freedom Singers"
+    *   Next main item: "Invocation . . . . . . . . . . . . . . . . . . . . . . . . . 'Precious Lord'"
+    *   Next line: "Presentation by Mrs. Vivian Branch"
+    *   Next section: "Dinner"
+    *   Next line: "Dinner Music by Kurt Clayton and Just Friends"
+    *   Next section: "Greetings"
+    *   Next lines: "Commissioner Elaine McReynolds", "Memphis Mayor Richard C. Hackett"
+    *   Next main item: "Introduction of Speaker. . . . . . . . . . . . . . . Judge H. J. Lockard"
+    *   Next main item: "Speaker. . . . . . . . . . . . . . . . . . . . Mrs. Coretta Scott King"
+    *   Next main item: "A Salute to Legends . . . . . . . . . . . . . . . . Judge D'Army Bailey"
+    *   Sub-items (indented): "Rosa Parks. . . . . . . . . . . . . . . . . . . . Curtis Stafford", "James Farmer . . . . . . . . . . . . . . . . . . . Patrick Bailey", "Coretta Scott King. . . . . . . . . . . . . . . . Tommy Lee Smith"
+    *   Next main item: "'Movement to Overcome' by Michael Pavlovsky . . . . J. R. 'Pitt' Hyde"
+    *   Next section: "Recognition of Board Members"
+    *   Next section: "Entertainment"
+    *   Final names: "Pete Seeger, Guy Carawan"
+
+2.  **Formatting constraints:** Plain text, no markdown, preserve spacing roughly but don't overdo it with dots unless clearly separating columns. The prompt says "Transcribe all legible text including letterheads, page numbers, and catalog numbers". It also says "Do not attempt to preserve formatting (bold, italic, underline, indentation)". However, standard menu format often uses dots to separate items and names. I will represent the visual layout somewhat naturally, perhaps using spaces or dots if they act as separators. Looking at the image, there are distinct dotted leaders. I will transcribe them as dots to maintain readability which is common for menus, or just separate them. The guidelines say "Don't attempt to preserve formatting... Use lowercase 's' for historical 'long s'". This looks like modern font, not historical long s. I will transcribe the text linearly. Let's look at the dotted lines. Transcribing them as dots is a good way to show the structure.
+
+    *   Line 1: Salute To Legends Banquet
+    *   Line 2: Welcome . . . . . . . . . . . . . . . . . . . . . . Julian Bond
+    *   Line 3: Introduction of Head Tables
+    *   Line 4: The Original Freedom Singers
+    *   Line 5: Invocation . . . . . . . . . . . . . . . . . . . . . "Precious Lord"
+    *   Line 6: Presentation by Mrs. Vivian Branch
+    *   Line 7: Dinner
+    *   Line 8: Dinner Music by Kurt Clayton and Just Friends
+    *   Line 9: Greetings
+    *   Line 10: Commissioner Elaine McReynolds
+    *   Line 11: Memphis Mayor Richard C. Hackett
+    *   Line 12: Introduction of Speaker. . . . . . . . . . . . . . Judge H. J. Lockard
+    *   Line 13: Speaker. . . . . . . . . . . . . . . . . . . . Mrs. Coretta Scott King
+    *   Line 14: A Salute to Legends . . . . . . . . . . . . . . . Judge D'Army Bailey
+    *   Line 15: Rosa Parks. . . . . . . . . . . . . . . . . . . Curtis Stafford
+    *   Line 16: James Farmer . . . . . . . . . . . . . . . . . . Patrick Bailey
+    *   Line 17: Coretta Scott King. . . . . . . . . . . . . . . Tommy Lee Smith
+    *   Line 18: "Movement to Overcome" by Michael Pavlovsky . . . . J. R. "Pitt" Hyde
+    *   Line 19: Recognition of Board Members
+    *   Line 20: Entertainment
+    *   Line 21: Pete Seeger, Guy Carawan
+
+    Wait, checking the indentation in the source image. "Introduction of Head Tables" and "The Original Freedom Singers" seem centered under Welcome? No, actually looking closely, they are centered on the page generally, or maybe indented. Let's look at the structure.
+    "Welcome ... Julian Bond"
+    Below that, indented/centered: "Introduction of Head Tables", "The Original Freedom Singers".
+    Then "Invocation ... Precious Lord".
+    Actually, let's look closer. "Introduction of Head Tables" and "The Original Freedom Singers" are likely events following Welcome or occurring before Invocation? Usually, introductions happen first. But the dots line up with Welcome. So it might be an alternative or additional event? Or maybe the dots just indicate a leader line.
+    Actually, re-reading the layout:
+    Header: Salute To Legends Banquet
+    Row 1: Welcome . . . . Julian Bond
+    Row 2:           Introduction of Head Tables
+    Row 3:           The Original Freedom Singers
+    Row 4: Invocation . . . "Precious Lord"
+    Row 5: Presentation by Mrs. Vivian Branch
+    Row 6: Dinner
+    Row 7: Dinner Music by Kurt Clayton and Just Friends
+    Row 8: Greetings
+    Row 9: Commissioner Elaine McReynolds
+    Row 10: Memphis Mayor Richard C. Hackett
+    Row 11: Introduction of Speaker . . . Judge H. J. Lockard
+    Row 12: Speaker . . . Mrs. Coretta Scott King
+    Row 13: A Salute to Legends . . . Judge D'Army Bailey
+    Row 14:      Rosa Parks . . . Curtis Stafford
+    Row 15:      James Farmer . . . Patrick Bailey
+    Row 16:      Coretta Scott King . . . Tommy Lee Smith
+    Row 17: "Movement to Overcome" by Michael Pavlovsky . . . J. R. "Pitt" Hyde
+    Row 18: Recognition of Board Members
+    Row 19: Entertainment
+    Row 20: Pete Seeger, Guy Carawan
+
+    Wait, looking at row 2 and 3 again. They are centered but there are no dots connecting them to anything specific. They look like sub-items or parallel items. Given the alignment, they might be under "Welcome" but visually they are floating above "Invocation". Wait, "Introduction of Head Tables" usually happens first. "The Original Freedom Singers" are performers. Maybe they performed during the introduction? Or right after Welcome?
+    Actually, looking at the vertical alignment, "Introduction of Head Tables" is centered. "The Original Freedom Singers" is centered below it. They don't have leaders.
+    Then "Invocation" has leaders.
+    Then "Presentation by Mrs. Vivian Branch" is centered below Invocation.
+    Then "Dinner" is centered.
+    Then "Dinner Music..." is centered.
+    Then "Greetings" is centered.
+    Then names are indented left.
+    Then "Introduction of Speaker" has leaders.
+    Then "Speaker" has leaders.
+    Then "A Salute to Legends" has leaders.
+    Then names below it have leaders (implied by alignment).
+    Then "Movement to Overcome" has leaders.
+    Then "Recognition of Board Members" centered.
+    Then "Entertainment" centered.
+    Then names centered.
+
+    Let's refine the text extraction based on reading order.
+    - Salute To Legends Banquet
+    - Welcome . . . . . . . . . . . . . . . . . . . . . . Julian Bond
+    - Introduction of Head Tables
+    - The Original Freedom Singers
+    - Invocation . . . . . . . . . . . . . . . . . . . "Precious Lord"
+    - Presentation by Mrs. Vivian Branch
+    - Dinner
+    - Dinner Music by Kurt Clayton and Just Friends
+    - Greetings
+    - Commissioner Elaine McReynolds
+    - Memphis Mayor Richard C. Hackett
+    - Introduction of Speaker. . . . . . . . . . . . . Judge H. J. Lockard
+    - Speaker. . . . . . . . . . . . . . . . . . . . Mrs. Coretta Scott King
+    - A Salute to Legends . . . . . . . . . . . . . Judge D'Army Bailey
+    - Rosa Parks. . . . . . . . . . . . . . . . . . Curtis Stafford
+    - James Farmer . . . . . . . . . . . . . . . . Patrick Bailey
+    - Coretta Scott King. . . . . . . . . . . . . . Tommy Lee Smith
+    - "Movement to Overcome" by Michael Pavlovsky . . . . J. R. "Pitt" Hyde
+    - Recognition of Board Members
+    - Entertainment
+    - Pete Seeger, Guy Carawan
+
+    This seems correct. I will output this linear list.
+</think>
+
+Salute To Legends Banquet
+Welcome . . . . . . . . . . . . . . . . . . . . . . . . Julian Bond
+Introduction of Head Tables
+The Original Freedom Singers
+Invocation . . . . . . . . . . . . . . . . . . . . . . "Precious Lord"
+Presentation by Mrs. Vivian Branch
+Dinner
+Dinner Music by Kurt Clayton and Just Friends
+Greetings
+Commissioner Elaine McReynolds
+Memphis Mayor Richard C. Hackett
+Introduction of Speaker. . . . . . . . . . . . . . . . Judge H. J. Lockard
+Speaker. . . . . . . . . . . . . . . . . . . . . . . . Mrs. Coretta Scott King
+A Salute to Legends . . . . . . . . . . . . . . . . . . Judge D'Army Bailey
+Rosa Parks. . . . . . . . . . . . . . . . . . . . . . Curtis Stafford
+James Farmer . . . . . . . . . . . . . . . . . . . . Patrick Bailey
+Coretta Scott King. . . . . . . . . . . . . . . . . . Tommy Lee Smith
+"Movement to Overcome" by Michael Pavlovsky . . . . J. R. "Pitt" Hyde
+Recognition of Board Members
+Entertainment
+Pete Seeger, Guy Carawan

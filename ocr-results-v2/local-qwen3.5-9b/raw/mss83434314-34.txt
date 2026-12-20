@@ -1,0 +1,74 @@
+The user wants a complete transcript of the text in the image.
+
+1.  **Analyze the image:** It's a page from a book, numbered 31 at the top center. The text is printed and organized into paragraphs with numbered points (4, 5, 6).
+2.  **Identify the header:** "Fort Bridger, by Special Order, No. 90, (Department of Utah,) of September 22, 1858, for the trial of privates * * * Brevet Major R. C. G——, Captain 7th Infantry, president." Note the redaction/dashes after the name.
+3.  **Transcribe Point 4:** "4. Requisitions for ordnance and ordnance stores, &c., not being entered in the book of "Letters Received," the memorandum preceding the endorsement will give the name of the officer making the requisition, the name of the company or post for which the stores are required, and the date of receipt of such requisition. Where the endorsement on the requisition is a simple reference or a mere approval, it is not necessary to record it in full in this book; a memorandum showing the action taken being all that is required. Fig. 1 shows the mode of noting requisitions and subsequent action thereon."
+4.  **Transcribe Point 5:** "5. Endorsements on letters, reports, &c., merely referring or forwarding such communications, need not be recorded in this book; a note (in red ink) in the book of "Letters Received," showing the disposition made of such communications, being all that is necessary. On recording a subsequent endorsement, however, (should any be made,) reference must be made to the first one, although not recorded.—See Fig. 2. In *all* other cases the endorsement will be recorded in full. It sometimes happens that the endorsement made on a communication, at department or general headquarters, simply approves of the views contained in the endorsement of the post or regimental commander, &c., without stating what those views are; in which case, both endorsements must be recorded in the book, in order to give a perfect understanding of the import of the last endorsement.—See Fig. 3."
+    *   *Self-correction:* Looking closely at point 5, the indentation suggests the second paragraph about "It sometimes happens..." belongs to section 5 conceptually or just follows. Wait, looking at the numbering, there is no number 7. Let's look closer. Ah, the text flows. The paragraph starting "It sometimes happens..." seems to be a continuation of section 5's discussion on endorsements. Let me re-read the structure.
+    *   Actually, let's look at the spacing. "5. Endorsements on letters...". Then a paragraph break. Then "It sometimes happens...". This second paragraph doesn't have a number. Is it part of 5? Or is there a missing number? Let's look further down. "6. Endorsements on certificates...". So the paragraph starting "It sometimes happens..." is likely part of section 5 or a transitional paragraph. However, looking very closely at the margin or spacing, it's possible it's a distinct unnumbered paragraph or a continuation. Let's transcribe it as it appears physically. It is physically indented like a new paragraph but lacks a number. Wait, let me re-examine the image.
+    *   Ah, I see "5. Endorsements on letters...". Then the text continues. Then "In all other cases the endorsement will be recorded in full." Then a new paragraph: "It sometimes happens...". Then "—See Fig. 3." Then paragraph "6. Endorsements on certificates...".
+    *   Okay, so the text between "full." and "6." is one block. I will transcribe it as a continuous flow following point 5.
+5.  **Transcribe Point 6:** "6. Endorsements on certificates of disability simply ordering the discharge of enlisted men, will not be recorded in this book. The fact of the discharge being ordered will be noted in the "Book of Discharges," which will be noticed presently. In all other cases the endorsement must be copied; the memorandum preceding the endorsement giving the name of the soldier concerned, the date and place from which such certificates were sent, and a brief description of the cause or causes for discharge. A note (in red ink) will also be made referring to the entry made in the "Discharge Book."—See Fig. 4."
+
+6.  **Refine Transcription Details:**
+    *   "Fig. 1" -> "Fig. 1"
+    *   "&c." -> "&c."
+    *   "&c., merely referring" -> "&c., merely referring"
+    *   "Brevet Major R. C. G——" -> The dashes indicate censored names. I should transcribe them as hyphens or em-dashes representing the redacted text. The image uses long dashes. I'll use standard hyphens or em-dashes to represent them clearly. The prompt says "Preserve original spelling". The text has `R. C. G——`. I will use `G——`.
+    *   Quote marks: The text uses curly quotes " ". I will try to preserve them if possible, or straight quotes if standard text is preferred. The guidelines say "Transcribe exactly as written". I will use the visual representation.
+    *   Em-dashes: "—"
+    *   Asterisks: There are three asterisks separated by spaces `* * *` under "privates".
+    *   "Department of Utah," -> "(Department of Utah,)" - wait, looking closely at the parenthesis. It's `( Department of Utah,)`.
+
+7.  **Final Polish:** Check against the guidelines.
+    *   Plain text only. No markdown.
+    *   Preserve line breaks? "Preserve line breaks as they appear". Okay, I need to be careful about how I format the output. Usually, transcriptions flatten paragraphs unless strict layout preservation is requested. The guideline says "Don't attempt to preserve formatting (bold, italic, underline, indentation)". It implies normalizing whitespace but keeping the text. Standard transcription usually presents text in readable blocks. I will group lines into paragraphs.
+    *   Wait, looking at the guideline "Preserve line breaks as they appear". But then "Don't attempt to preserve formatting... indentation". This is slightly contradictory if interpreted strictly. Usually, "line breaks as they appear" means don't merge words across lines (hyphenation) but paragraph breaks matter. I will format it as standard paragraphs.
+    *   Let's look at the text again.
+    *   Top header: "31"
+    *   First paragraph/indent: "Fort Bridger..."
+    *   Number 4.
+    *   Number 5.
+    *   Paragraph following 5 ("It sometimes happens").
+    *   Number 6.
+
+    Let's draft the text.
+
+    31
+    Fort Bridger, by Special Order, No. 90, (Department of Utah,) of September 22, 1858, for the trial of privates * * * Brevet Major R. C. G——, Captain 7th Infantry, president.
+    4. Requisitions for ordnance and ordnance stores, &c., not being entered in the book of "Letters Received," the memorandum preceding the endorsement will give the name of the officer making the requisition, the name of the company or post for which the stores are required, and the date of receipt of such requisition.
+    Where the endorsement on the requisition is a simple reference or a mere approval, it is not necessary to record it in full in this book; a memorandum showing the action taken being all that is required. Fig. 1 shows the mode of noting requisitions and subsequent action thereon.
+    5. Endorsements on letters, reports, &c., merely referring or forwarding such communications, need not be recorded in this book; a note (in red ink) in the book of "Letters Received," showing the disposition made of such communications, being all that is necessary. On recording a subsequent endorsement, however, (should any be made,) reference must be made to the first one, although not recorded.—See Fig. 2. In all other cases the endorsement will be recorded in full.
+    It sometimes happens that the endorsement made on a communication, at department or general headquarters, simply approves of the views contained in the endorsement of the post or regimental commander, &c., without stating what those views are; in which case, both endorsements must be recorded in the book, in order to give a perfect understanding of the import of the last endorsement.—See Fig. 3.
+    6. Endorsements on certificates of disability simply ordering the discharge of enlisted men, will not be recorded in this book. The fact of the discharge being ordered will be noted in the "Book of Discharges," which will be noticed presently. In all other cases the endorsement must be copied; the memorandum preceding the endorsement giving the name of the soldier concerned, the date and place from which such certificates were sent, and a brief description of the cause or causes for discharge. A note (in red ink) will also be made referring to the entry made in the "Discharge Book."—See Fig. 4.
+
+    Re-reading the text carefully to catch typos.
+    "memorandum pre-ceding" -> "preceding"
+    "forwarding such communi-cations" -> "communications" (hyphenated at end of line) -> "transcribe the complete word". OK, so "communications".
+    "communi-cation" -> "communication"
+    "endorsement.—See Fig. 3." -> The dash is before See.
+
+    Let's check the asterisks under "privates". There are three separate asterisks.
+    "privates * * *"
+
+    Let's check the redacted name. "Brevet Major R. C. G——". It looks like two long dashes or em-dashes.
+
+    Let's check the headers/margins. The page number 31 is centered. I will include it at the top.
+
+    One detail: "Captain 7th Infantry". The image actually has "Infantry" but maybe "Infantry"? No, it looks like "Infantry". Wait, let me zoom in on crop 1 and 2. Crop 1 shows "Infantry". Yes.
+
+    Wait, looking at the very first line of text body: "Fort Bridger, by Special Order, No. 90, (Department of Utah,) of September 22, 1858, for the trial of privates * * *"
+    The next line starts "Brevet Major R. C. G——, Captain 7th Infantry, president."
+    There is an indent for "4.".
+
+    Let's assemble the final string.
+</think>
+
+31
+Fort Bridger, by Special Order, No. 90, (Department of Utah,) of September 22, 1858, for the trial of privates * * *
+Brevet Major R. C. G——, Captain 7th Infantry, president.
+4. Requisitions for ordnance and ordnance stores, &c., not being entered in the book of "Letters Received," the memorandum preceding the endorsement will give the name of the officer making the requisition, the name of the company or post for which the stores are required, and the date of receipt of such requisition.
+Where the endorsement on the requisition is a simple reference or a mere approval, it is not necessary to record it in full in this book; a memorandum showing the action taken being all that is required. Fig. 1 shows the mode of noting requisitions and subsequent action thereon.
+5. Endorsements on letters, reports, &c., merely referring or forwarding such communications, need not be recorded in this book; a note (in red ink) in the book of "Letters Received," showing the disposition made of such communications, being all that is necessary. On recording a subsequent endorsement, however, (should any be made,) reference must be made to the first one, although not recorded.—See Fig. 2. In all other cases the endorsement will be recorded in full.
+It sometimes happens that the endorsement made on a communication, at department or general headquarters, simply approves of the views contained in the endorsement of the post or regimental commander, &c., without stating what those views are; in which case, both endorsements must be recorded in the book, in order to give a perfect understanding of the import of the last endorsement.—See Fig. 3.
+6. Endorsements on certificates of disability simply ordering the discharge of enlisted men, will not be recorded in this book. The fact of the discharge being ordered will be noted in the "Book of Discharges," which will be noticed presently. In all other cases the endorsement must be copied; the memorandum preceding the endorsement giving the name of the soldier concerned, the date and place from which such certificates were sent, and a brief description of the cause or causes for discharge. A note (in red ink) will also be made referring to the entry made in the "Discharge Book."—See Fig. 4.

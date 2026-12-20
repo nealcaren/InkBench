@@ -1,0 +1,114 @@
+The user wants a transcription of the text in the image.
+I need to:
+1.  Read the text from top to bottom, left to right.
+2.  Transcribe all legible text exactly as it appears, preserving spelling and punctuation.
+3.  Include the header logo text if legible.
+4.  Include the sidebar text on the right.
+5.  Handle the large initial "B" with the first paragraph.
+6.  Follow the formatting guidelines (plain text, no markdown).
+
+**Top Section:**
+- Logo text: "TURNER BROADCASTING SYSTEM INC ANNUAL TRUMPET AWARDS Celebrating African American Achievement" (It's curved around a trumpet icon). Let's look closer.
+- Text inside circle: "TURNER BROADCASTING SYSTEM INC." at top, "ANNUAL TRUMPET AWARDS" in middle bold. Bottom curve: "Celebrating African American Achievement".
+- Page number/side text: "Turner Broadcasting 13 TRUMPET AWARDS" running vertically.
+
+**Main Content:**
+- Title: "GORDON PARKS"
+- First paragraph starts with a drop cap "B". The text continues "orn in Fort Scott..." -> "Born in Fort Scott..."
+- Paragraphs follow about his life, career (FSA, OWI, LIFE magazine, filmography like Shaft), awards (NAACP Spingarn Medal), and family.
+
+**Sidebar Text (Right):**
+- Vertical text: "Turner Broadcasting", page number "13", "TRUMPET AWARDS".
+
+Let's break it down line by line/paragraph by paragraph.
+
+*Header:*
+ANNUAL
+TRUMPET
+AWARDS
+(Turner Broadcasting System Inc - curved around top)
+(Celebrating African American Achievement - curved around bottom)
+
+*Sidebar:*
+Turner Broadcasting
+13
+TRUMPET AWARDS
+
+*Title:*
+GORDON PARKS
+
+*Body:*
+[Large Drop Cap B]orn in Fort Scott, Kansas on November 30, 1912, Gordon Roger Alexander Buchanan Parks had to leave home at fifteen, when his mother died. For the next twelve years, he lived mainly in Minneapolis, Minnesota - working as a piano player, bus boy, dining car waiter, Civilian Conservation Corpsman and professional basketball player - before taking up photography in the late 1930's and moving to Chicago.
+
+In 1942 he was awarded the first Julius Rosenwald Fellowship in photography, and chose to work with Roy Stryker at the Farm Security Administration (FSA) in Washington, D.C. During World War II, he was an OWI (Office of War Information) correspondent. Later he joined Stryker at Standard Oil Company (New Jersey) as a photographer working out of New York City, and living in White Plains, New York. At that time he wrote his first two books on photography and began doing free-lance fashion photography for Vogue and Glamour magazines.
+
+In 1949, he joined the staff of LIFE magazine and worked there as a photojournalist until 1968, doing over 300 assignments and articles on a wide variety of subjects. In the 1960's he became famous for his stories on the leaders of the Black Revolution, articles later incorporated into his book, Born Black. Gordon Parks continues to write and photograph for LIFE occasionally, while pursuing his many other projects. He was a founder of Essence magazine, and its editorial director rom 1970 to 1973. [Wait, looks like "from" but the 'f' is cursive or hard to read? No, looks like "rom". I should transcribe exactly what I see. "rom 1970 to 1973". Actually, looking closely at crop 4, it looks like "rom". Wait, let me re-examine. It says "editorial director rom 1970 to 1973". Is that a typo in the original text or just bad handwriting/font? I will transcribe "rom". Or maybe it's "from" where the 'f' looks weird. I'll stick to what is visible.] Re-reading carefully: "editorial director rom 1970 to 1973". Okay, I will transcribe "rom".
+
+His film career began in 1961 when he wrote and directed a documentary, FLAVIO, the story of a boy from a Brazilian slum, which Parks made famous in LIFE and later in a book. Another famous LIFE story became his second documentary, DIARY OF A HARLEM FAMILY, 1968, for which he received an EMMY Award. His first Hollywood film was The Learning Tree, which he produced and directed and for which he wrote the screenplay and the musical score.
+
+Mr. Parks then directed the movies, SHAFT, SHAFT'S BIG SCORE (for which he wrote the classic music score), SUPER COPS and Leadbelly.
+
+Gordon Parks' credits of achievements are enormous: he has written 13 books, produced, written and/or directed 7 motion pictures and 3 documentaries, composed 13 major musical works (classical, blues and popular) and has written articles, poetry and essays and photography for many major publications. He has also been commissioned by major museums for portfolios of photography. His best selling book, "The Learning Tree," published 25 years ago, is still in print in 9 languages.
+
+Mr. Parks has received many awards for photography, writing, filmmaking and humanitarianism. Among his most valued are the NAACP's highest award, The Spingarn Medal, and the Governor's Medal of Merit. He is also the recipient of honorary degrees in literature, fine arts and humane letters from colleges and universities across America.
+
+John F. Kennedy High School in New York, not only named its media center after him, but also gave him an honorary school diploma because he had to leave school just short of graduation during the Depression.
+
+Mr. Parks has three children, three grandchildren and one great grand child.
+
+Okay, I'm ready to assemble this into plain text. I need to make sure I don't add bolding or italics even if the source had them (though standard text usually doesn't have formatting marks visible unless it's specific symbols). The prompt says "Do not use markdown". So I will just output the words.
+
+Let's double check the "rom" vs "from". Looking at the very high res crop... it looks like "rom". The word is "director" followed by space then "rom". I will transcribe it as "rom".
+Actually, looking again, it might be "from" with a very stylized 'f'. But the instructions say "Type what you see, not what you think it should say." So "rom" is safer if that's what it looks like. Wait, let me look at the fourth paragraph ending. "editorial director rom 1970 to 1973." Yes, definitely looks like "rom".
+
+Let's check the date in the first sentence. "November 30, 1912".
+"Fort Scott, Kansas".
+"Gordon Roger Alexander Buchanan Parks".
+
+Let's check the movie titles.
+FLAVIO
+DIARY OF A HARLEM FAMILY
+The Learning Tree
+SHAFT
+SHAFT'S BIG SCORE
+SUPER COPS
+Leadbelly
+The Spingarn Medal
+
+Let's check the vertical text on the right.
+Turner Broadcasting
+13
+TRUMPET AWARDS
+
+Okay, constructing the final string.
+</think>
+
+ANNUAL
+TRUMPET
+AWARDS
+Turner Broadcasting System, Inc.
+Celebrating African American Achievement
+
+GORDON PARKS
+
+Born in Fort Scott, Kansas on November 30, 1912, Gordon Roger Alexander Buchanan Parks had to leave home at fifteen, when his mother died. For the next twelve years, he lived mainly in Minneapolis, Minnesota - working as a piano player, bus boy, dining car waiter, Civilian Conservation Corpsman and professional basketball player - before taking up photography in the late 1930's and moving to Chicago.
+
+In 1942 he was awarded the first Julius Rosenwald Fellowship in photography, and chose to work with Roy Stryker at the Farm Security Administration (FSA) in Washington, D.C. During World War II, he was an OWI (Office of War Information) correspondent. Later he joined Stryker at Standard Oil Company (New Jersey) as a photographer working out of New York City, and living in White Plains, New York. At that time he wrote his first two books on photography and began doing free-lance fashion photography for Vogue and Glamour magazines.
+
+In 1949, he joined the staff of LIFE magazine and worked there as a photojournalist until 1968, doing over 300 assignments and articles on a wide variety of subjects. In the 1960's he became famous for his stories on the leaders of the Black Revolution, articles later incorporated into his book, Born Black. Gordon Parks continues to write and photograph for LIFE occasionally, while pursuing his many other projects. He was a founder of Essence magazine, and its editorial director rom 1970 to 1973.
+
+His film career began in 1961 when he wrote and directed a documentary, FLAVIO, the story of a boy from a Brazilian slum, which Parks made famous in LIFE and later in a book. Another famous LIFE story became his second documentary, DIARY OF A HARLEM FAMILY, 1968, for which he received an EMMY Award. His first Hollywood film was The Learning Tree, which he produced and directed and for which he wrote the screenplay and the musical score.
+
+Mr. Parks then directed the movies, SHAFT, SHAFT'S BIG SCORE (for which he wrote the classic music score), SUPER COPS and Leadbelly.
+
+Gordon Parks' credits of achievements are enormous: he has written 13 books, produced, written and/or directed 7 motion pictures and 3 documentaries, composed 13 major musical works (classical, blues and popular) and has written articles, poetry and essays and photography for many major publications. He has also been commissioned by major museums for portfolios of photography. His best selling book, "The Learning Tree," published 25 years ago, is still in print in 9 languages.
+
+Mr. Parks has received many awards for photography, writing, filmmaking and humanitarianism. Among his most valued are the NAACP's highest award, The Spingarn Medal, and the Governor's Medal of Merit. He is also the recipient of honorary degrees in literature, fine arts and humane letters from colleges and universities across America.
+
+John F. Kennedy High School in New York, not only named its media center after him, but also gave him an honorary school diploma because he had to leave school just short of graduation during the Depression.
+
+Mr. Parks has three children, three grandchildren and one great grand child.
+
+Turner Broadcasting
+13
+TRUMPET AWARDS

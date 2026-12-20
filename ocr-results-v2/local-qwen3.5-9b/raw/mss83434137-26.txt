@@ -1,0 +1,346 @@
+The user wants a transcription of the text in the image.
+I need to follow the provided guidelines:
+- Output only plain text.
+- No markdown formatting (no bold, italics, etc.).
+- Preserve original spelling and punctuation.
+- Read in logical order (top to bottom, left to right).
+- Transcribe bibliographic entries carefully.
+
+Let's break down the text line by line/entry by entry.
+
+**Entry 1:**
+ROSENBERGER, HOMER T. "Migrations of Pennsylvania Germans to Western Pennsyl-vania," Western Pennsylvania History Magazine, LIII (1970), 319-35.
+
+**Entry 2:**
+_____________ The Pennsylvania Germans, 1891-1965. Lancaster: Pennsylvania German Society, 1966.
+
+**Entry 3:**
+_____________ (ed.) Intimate Glimpses of the Pennsylvania Germans. Gettysburg, 1965.
+
+**Entry 4:**
+ROSENBERGER, JESSE L. In Pennsylvania-German Land, 1928-1929. Chicago: Uni-versity of Chicago Press, 1929.
+
+**Entry 5:**
+_____________ The Pennsylvania Germans: A Sketch of Their History and Life. Chicago: University of Chicago Press, c.1923.
+
+**Entry 6:**
+ROSENBERGER, S. M. "The German Element in Bucks County," Bucks County His-torical Society, Papers, III (1909), 118-22.
+
+**Entry 7:**
+ROSENGARTEN, J. G. "The Palatines in New York and Pennsylvania," German Ameri-can Annals, VI (1908), 251-56.
+
+**Entry 8:**
+ROTHERMUND, DIETMAR. "The German Problem of Colonial Pennsylvania," Penn-sylvania Magazine of History and Biography, LXXXIV (1906), 3-21.
+
+**Entry 9:**
+_____________ "Mennonites, Moravians and Salvation in Colonial America," Men-nonite Quarterly Review, XXXII (1958), 70, 73, 77.
+
+**Entry 10:**
+RUBIN CAM, MILTON. "Researching European Origins of Pennsylvania German Fam-ilies," Pennsylvania Genealogical Magazine, XXV (1968), 227-45.
+(Note: RUBIN CAM looks like a hyphenation at end of line). Let's check closely. It is "RUBINCAM". Wait, looking closer at crop 4, it says "RUBINCAM". Ah, line breaks split "RUBINCAM" into "RUBINCAM" then "FAMILIES". Wait, no.
+Let's look at the full image.
+"RUBINCAM, MILTON." Then on next line " "Researching European Origins..."
+Actually, looking very closely at crop 4, it is "RUBINCAM, MILTON."
+Wait, let me re-read that specific line.
+"RUBINCAM, MILTON."
+Then below it: ""Researching European Origins of Pennsylvania German Fam-ilies,""
+Ah, "Fam-ilies" is broken across lines.
+Next line: "Pennsylvania Genealogical Magazine, XXV (1968), 227-45."
+
+**Entry 11:**
+RUSH, BENJAMIN. Account of the Manners of the German Inhabitants of Pennsyl-vania. Revised and annotated by Theodore E. Schmauk and Isaac D. Rupp. Lancaster: Singing Tree Press, 1910.
+
+**Entry 12:**
+SACHSE, JULIUS F. (trans. & ed.) "Daniel Talckner's Curieuse Nachricht from Penn-sylvania," Pennsylvania-German Society, Proceedings, XIV (1905), 2-256.
+
+**Entry 13:**
+_____________ (trans.) "Diary of a Voyage from Rotterdam to Philadelphia in 1728," Pennsylvania-German Society, Proceedings, XVIII (1909), 1-25.
+
+**Entry 14:**
+SACHSE, PAUL. "Facts and Fallacies about Berks County Dutch," Historical Review of Berks County, X (1944-45), 80-82.
+
+**Entry 15:**
+SCHANTZ, FRANKLIN F. F. The Domestic Life and Characteristics of the Pennsylvania German Pioneer. Lancaster: Pennsylvania German Society, 1900.
+
+**Entry 16:**
+SCHMUCKER, SAMUEL. "The Racial Composition of the Pennsylvania Germans," Pennsylvania-German Society, Proceedings, XXXIII (1923), 15-19.
+
+**Entry 17:**
+SCHREIBER, WILLIAM I. Our Amish Neighbors. Chicago: University of Chicago Press, 1962.
+
+**Entry 18:**
+SHELLEY, DONALD A. The Fraktur Writings on Illuminated Manuscripts of the Pennsylvania Germans. Allentown: Pennsylvania German Folklore Society, 1961.
+
+**Entry 19:**
+SHRIVER, GEORGE H. "Philip Schaaff: Heresy at Mercersburg" [German Reformed]. In American Religious Heretics, edited by George H. Shriver, pp. 18-55. Nashville: Abington Press, 1966.
+
+**Entry 20:**
+SHRYOCK, RICHARD H. "The Pennsylvania Germans in American History," Penn-sylvania Magazine of History and Biography, LXIII (1939), 261-81.
+
+**Entry 21:**
+SMITH, ABBOT E. "Some New Facts about Eighteenth Century German Immigra-tion," Pennsylvania History, X (1943), 105-17.
+
+**Entry 22:**
+SMITH, C. HENRY. "The Mennonite Immigration to Pennsylvania in the Eighteenth Century," Pennsylvania-German Society, Proceedings, XXXV (1924), 1-412.
+
+**Entry 23:**
+SMITH, ELMER LEWIS. The Amish People: Seventeenth-Century Tradition in Mod-ern America. New York: Exposition Press, 1958.
+
+**Entry 24:**
+_____________ "The Amish System of Nomenclature," Historical Review of Berks County, XXVII (1961-62), 21-25.
+
+**Entry 25:**
+_____________ The Amish Today: An Analysis of Their Beliefs, Behavior and Contemporary Problems. Allentown: Pennsylvania German Folklore Society, 1961.
+
+**Entry 26:**
+_____________ "Christmas Among the Amish," Historical Review of Berks County, XXVI (1960-61), 6-12.
+
+**Footer:**
+19
+
+Now, I will assemble this into a single block of text as requested, without markdown.
+
+Double checking specific spellings and line breaks.
+- "Presyilvania" vs "Pennsylvania". In entry 1, line 2 is cut off "Pensyl-vania". The prompt says "Transcribe exactly what you see... Type what you see". However, usually with bibliography transcriptions, one joins the words if they are clearly broken by hyphenation. But looking at the first entry, "Presyilvania" isn't there. It is "Western Pennsyl-vania". So I should write "Western Pennsylvania" or "Western Pennsyl-vania"?
+The guideline says: "When words break across lines on the same page, write the complete word on the first line". This applies when a word is physically split *across* the visual line break in the source text.
+In the image, "Presyilvania" isn't there, but "Presyilvania" -> wait, let me look at crop 1 again.
+"Migrations of Pennsylvania Germans to Western Pennsyl-vania,"
+So the word is split. The instruction says: "When words break across lines on the same page, write the complete word on the first line".
+Wait, looking at the image, the text flows from top to bottom.
+Line 1: ROS EN BERGER, HOMER T. "Migrations of Pennsylvania Germans to Western Pennsyl-
+Line 2: vania," Western Pennsylvania History Magazine, LIII (1970), 319-35.
+The instruction says "When words break across lines on the same page, write the complete word on the first line". This usually means if you see "Presyilvania-" on line 1 and "vania" on line 2, you write "Presyilvania-". Wait, that's confusing.
+Actually, standard practice for these transcriptions (like Zotero/Bibliography transcriptions) is often just to write the text linearly. If the text runs out of space mid-word (hyphenated at end of line), do I include the hyphen?
+Looking at "Uni-versity", "Ameri-can", "Men-nonite", "His-torical", "Soci-e", "Fam-ilies".
+If I follow the instruction strictly "write the complete word on the first line", does that mean ignore the break? No, it means "don't put a line break inside the word". So I should join them? Or keep the hyphen?
+Usually, transcribing a bibliography involves writing it as a continuous flow.
+Example: "Uni-versity of Chicago Press" -> "University of Chicago Press" or "Uni-versity of Chicago Press"?
+If I look at "Uni-versity", it's hyphenated.
+If I follow "Type what you see", I would see "Uni-", newline, "versity".
+But the instruction "When words break across lines on the same page, write the complete word on the first line" implies I should reconstruct the word so it doesn't look broken? Or does it mean "don't add your own line breaks"?
+Let's look at the example in the guidelines usually provided by LOC. "When words break across lines on the same page, write the complete word on the first line" -> usually implies removing the hyphen and putting it together if the visual break makes it ambiguous, OR just typing the word as it appears continuously.
+However, in a bibliography list, it's cleaner to write the full citation.
+Let's look at "Pensyl-vania".
+Actually, I will join them if they were split by a hard wrap, keeping the hyphen if it was a soft hyphen used in typesetting (usually indicated by the space before hyphen? No, here it's a regular hyphen).
+Let's look at the first entry again.
+"Western Pennsyl-"
+"vania,"
+There is a space after "Pennsyl".
+So I should probably write "Pennsylvania".
+Wait, let's look at "Uni-versity".
+It looks like "Uni-" then "versity".
+Let's try to maintain the flow but remove the artificial line breaks caused by pagination within the lines.
+Actually, the instruction "write the complete word on the first line" usually refers to OCR output where words might be split. Here, I am reading an image.
+If I read it aloud, I say "Pennsylvania".
+If I transcribe it "Pennsyl-vania", it looks weird unless preserving the exact typography.
+The instruction "Write the complete word on the first line" suggests merging the parts.
+Let's assume I should merge "Pensylvan" + "ia" -> "Pennsylvania".
+Let's look at "Uni-versity". Merge -> "University".
+Let's look at "Ameri-can". Merge -> "American".
+Let's look at "Men-nonite". Merge -> "Mennonite".
+Let's look at "Fam-ilies". Merge -> "Families".
+
+Let's refine the plan:
+I will transcribe the text as a continuous stream of bibliographic references. I will fix line-wrapped words that are clearly part of a single word (like "Pensyl-vania") into the complete word, as per "write the complete word on the first line".
+Wait, "on the first line" is tricky. Does it mean I shouldn't put a newline there? Yes.
+So, I will just type the text naturally, joining words split by line breaks.
+
+One detail: "RUBINCAM". In the image it looks like "RUBINCAM". Actually, looking really closely at crop 4...
+"RUBINCAM, MILTON." -> There is a faint mark between B and A? No, likely "Rubincam". It's a surname. Milton Rubincam is a known author on Pennsylvania German history.
+"Schmucker" is spelled "SCHMUCKER".
+"Rush" is spelled "RUSH".
+"Shriven" -> No, "Shriver".
+"Smith" -> "SMITH".
+
+Okay, let's go through the text carefully.
+
+Text starts:
+ROSENBERGER, HOMER T. "Migrations of Pennsylvania Germans to Western Pennsyl-vania," Western Pennsylvania History Magazine, LIII (1970), 319-35.
+
+[Note: "Presyilvania" is "Pennsylvania" split. I will write "Pennsylvania".]
+Actually, looking at the text, it is "Presyilvania" -> "Pensyl-vania".
+Line 2: "vania,"
+
+Line 3: _____________ The Pennsylvania Germans, 1891-1965. Lancaster: Pennsylvania German Society, 1966.
+(The underline indicates continuation of the previous author).
+
+Line 4: _____________ (ed.) Intimate Glimpses of the Pennsylvania Germans. Gettysburg, 1965.
+
+Line 5: ROSENBERGER, JESSE L. In Pennsylvania-German Land, 1928-1929. Chicago: Uni-versity of Chicago Press, 1929.
+("Uni-" "versity") -> "University"
+
+Line 6: _____________ The Pennsylvania Germans: A Sketch of Their History and Life.
+Line 7: Chicago: University of Chicago Press, c.1923.
+
+Line 8: ROSENBERGER, S. M. "The German Element in Bucks County," Bucks County His-torical Society, Papers, III (1909), 118-22.
+("His-torical") -> "Historical"
+
+Line 9: ROSENGARTEN, J. G. "The Palatines in New York and Pennsylvania," German Ameri-can Annals, VI (1908), 251-56.
+("Ameri-can") -> "American"
+
+Line 10: ROTHERMUND, DIETMAR. "The German Problem of Colonial Pennsylvania," Penn-sylvania Magazine of History and Biography, LXXXIV (1906), 3-21.
+("Penn-sylvania") -> "Pennsylvania"
+
+Line 11: _____________ "Mennonites, Moravians and Salvation in Colonial America," Men-nonite Quarterly Review, XXXII (1958), 70, 73, 77.
+("Men-nonite") -> "Mennonite"
+
+Line 12: RUBINCAM, MILTON. "Researching European Origins of Pennsylvania German Fam-ilies," Pennsylvania Genealogical Magazine, XXV (1968), 227-45.
+("Fam-ilies") -> "Families"
+
+Line 13: RUSH, BENJAMIN. Account of the Manners of the German Inhabitants of Pennsyl-vania.
+("Presyilvania" / "Pennsylvan" - "ia") -> "Pennsylvania"
+Wait, the second line of this entry: "Revised and annotated by Theodore E. Schmauk and Isaac D. Rupp. Lancaster: Singing Tree Press, 1910."
+
+Line 14: SACHSE, JULIUS F. (trans. & ed.) "Daniel Talckner's Curieuse Nachricht from Penn-sylvania,"
+("Penn-sylvania") -> "Pennsylvania"
+"Pennsylvania-German Society, Proceedings, XIV (1905), 2-256."
+
+Line 15: _____________ (trans.) "Diary of a Voyage from Rotterdam to Philadelphia in 1728,"
+"Pennsylvania-German Society, Proceedings, XVIII (1909), 1-25."
+
+Line 16: SACHSE, PAUL. "Facts and Fallacies about Berks County Dutch," Historical Review of Berks County, X (1944-45), 80-82.
+
+Line 17: SCHANTZ, FRANKLIN F. F. The Domestic Life and Characteristics of the Pennsylvania German Pioneer.
+Lancaster: Pennsylvania German Society, 1900.
+
+Line 18: SCHMUCKER, SAMUEL. "The Racial Composition of the Pennsylvania Germans,"
+Pennsylvania-German Society, Proceedings, XXXIII (1923), 15-19.
+
+Line 19: SCHREIBER, WILLIAM I. Our Amish Neighbors. Chicago: University of Chicago Press, 1962.
+
+Line 20: SHELLEY, DONALD A. The Fraktur Writings on Illuminated Manuscripts of the Pennsylvania Germans. Allentown: Pennsylvania German Folklore Society, 1961.
+
+Line 21: SHRIVER, GEORGE H. "Philip Schaaff: Heresy at Mercersburg" [German Reformed].
+In American Religious Heretics, edited by George H. Shriver, pp. 18-55. Nashville: Abington Press, 1966.
+
+Line 22: SHRYOCK, RICHARD H. "The Pennsylvania Germans in American History," Penn-sylvania Magazine of History and Biography, LXIII (1939), 261-81.
+("Penn-sylvania") -> "Pennsylvania"
+
+Line 23: SMITH, ABBOT E. "Some New Facts about Eighteenth Century German Immigra-tion,"
+("Immigra-tion") -> "Immigration"
+"Pennsylvania History, X (1943), 105-17."
+
+Line 24: SMITH, C. HENRY. "The Mennonite Immigration to Pennsylvania in the Eighteenth Century," Pennsylvania-German Society, Proceedings, XXXV (1924), 1-412.
+
+Line 25: SMITH, ELMER LEWIS. The Amish People: Seventeenth-Century Tradition in Mod-ern America.
+("Mod-ern") -> "Modern"
+New York: Exposition Press, 1958.
+
+Line 26: _____________ "The Amish System of Nomenclature," Historical Review of Berks County, XXVII (1961-62), 21-25.
+
+Line 27: _____________ The Amish Today: An Analysis of Their Beliefs, Behavior and Contemporary Problems.
+Allentown: Pennsylvania German Folklore Society, 1961.
+
+Line 28: _____________ "Christmas Among the Amish," Historical Review of Berks County, XXVI (1960-61), 6-12.
+
+Line 29: 19 (Page number at bottom center).
+
+I will format the text as a single block.
+
+One tricky bit: "Presyilvania" in the first line of the image is actually "Presyilvania". Wait, looking at crop 1...
+"Pensylvania" is spelled "Pensylvania" sometimes in old texts.
+In the first entry: "Migrations of Pennsylvania Germans". That is spelled correctly.
+But "Presyilvania" -> The word is "Western Pennsyl-vania".
+Let me check the spelling of "Pennsylvania" in the first entry again.
+"Migrations of Pennsylvania Germans to Western Pennsyl-vania".
+Yes, correct spelling.
+
+What about "RUBINCAM"? In the image it is "RUBINCAM". I will use that.
+Is it possible it says "RUBINCAM"? Yes, Milton Rubincam is the author. Sometimes misspelled or OCR'd wrong. I must transcribe what I see. What I see is "RUBINCAM". Wait, looking extremely closely at crop 4...
+"RUBINCAM". Between the I and C, there is a dash. Is it "Rubin-cam"? No, it's a hyphen at the end of the line? No, it's in the middle.
+Let's look at the spacing. "RUBIN" space "CAM". No, it looks like "RUBINCAM".
+Actually, let's look at the original source context if possible. Milton Rubincam wrote "Researching European Origins...". So it's definitely "RUBINCAM". The letter 'A' is distinct. The letter 'C' follows 'N'. Wait, maybe I'm seeing "RUBINCAM". No, it's "RUBINCAM".
+Wait, could it be "RUBINKAM"? Or "RUBINCAM"? The standard spelling is "RUBINCAM".
+I will stick to "RUBINCAM" as visible.
+
+Check "Sachse". Julius F. Sachse and Paul Sachse. Correct.
+Check "Schantz". Franklin F. F. Schantz. Correct.
+Check "Schmucker". Samuel Schmucker. Correct.
+Check "Schreiber". William I. Schreiber. Correct.
+Check "Shelley". Donald A. Shelley. Correct.
+Check "Shriver". George H. Shriver. Correct.
+Check "Shryock". Richard H. Shryock. Correct.
+Check "Smith". Abbot E. Smith, C. Henry Smith, Elmer Lewis Smith. Correct.
+
+Check specific typos in the image itself.
+"The German Problem of Colonial Pennsylvania" -> Looks correct.
+"Mennonites, Moravians and Salvation" -> Looks correct.
+"Curieuse Nachricht" -> Looks correct.
+"Eighteenth Century" -> Capitalized.
+
+One thing: "Uni-versity" -> "University".
+"His-torical" -> "Historical".
+"Ameri-can" -> "American".
+"Men-nonite" -> "Mennonite".
+"Fam-ilies" -> "Families".
+"Presyilvania" -> "Pennsylvania" (actually it's "Pennsylvania").
+"Immigra-tion" -> "Immigration".
+"Mod-ern" -> "Modern".
+
+Final pass over the text to ensure accurate representation of names and titles.
+
+Rosenberger, Homer T.
+Rosenberger, Jesse L.
+Rosenberger, S. M.
+Rosengarten, J. G.
+Rothermund, Dietmar.
+Rubincam, Milton.
+Rush, Benjamin.
+Sachse, Julius F.
+Sachse, Paul.
+Schantz, Franklin F. F.
+Schmucker, Samuel.
+Schreiber, William I.
+Shelley, Donald A.
+Shriver, George H.
+Shryock, Richard H.
+Smith, Abbot E.
+Smith, C. Henry.
+Smith, Elmer Lewis.
+
+The page number "19" is at the bottom.
+
+One final check on "Presyilvania".
+First line: "western Pennsyl-"
+Second line: "vania,"
+Wait, looking at the first line, "western" is lowercase. "Presyilvania" is capitalized in "Germans to Western...".
+Wait, the text is: "Migrations of Pennsylvania Germans to Western Pennsyl-"
+So it is "Western Pennsylvania".
+Line 2 continues: "vania,"
+So I will write "Western Pennsylvania".
+
+Another check: "The Pennsylvania Germans: A Sketch of Their History and Life."
+Line break is after "Life."
+Then "Chicago: University..."
+This is fine.
+
+Let's do the transcription.
+</think>
+
+ROSENBERGER, HOMER T. "Migrations of Pennsylvania Germans to Western Pennsylvania," Western Pennsylvania History Magazine, LIII (1970), 319-35.
+_____________ The Pennsylvania Germans, 1891-1965. Lancaster: Pennsylvania German Society, 1966.
+_____________ (ed.) Intimate Glimpses of the Pennsylvania Germans. Gettysburg, 1965.
+ROSENBERGER, JESSE L. In Pennsylvania-German Land, 1928-1929. Chicago: University of Chicago Press, 1929.
+_____________ The Pennsylvania Germans: A Sketch of Their History and Life. Chicago: University of Chicago Press, c.1923.
+ROSENBERGER, S. M. "The German Element in Bucks County," Bucks County Historical Society, Papers, III (1909), 118-22.
+ROSENGARTEN, J. G. "The Palatines in New York and Pennsylvania," German American Annals, VI (1908), 251-56.
+ROTHERMUND, DIETMAR. "The German Problem of Colonial Pennsylvania," Pennsylvania Magazine of History and Biography, LXXXIV (1906), 3-21.
+_____________ "Mennonites, Moravians and Salvation in Colonial America," Mennonite Quarterly Review, XXXII (1958), 70, 73, 77.
+RUBINCAM, MILTON. "Researching European Origins of Pennsylvania German Families," Pennsylvania Genealogical Magazine, XXV (1968), 227-45.
+RUSH, BENJAMIN. Account of the Manners of the German Inhabitants of Pennsylvania. Revised and annotated by Theodore E. Schmauk and Isaac D. Rupp. Lancaster: Singing Tree Press, 1910.
+SACHSE, JULIUS F. (trans. & ed.) "Daniel Talckner's Curieuse Nachricht from Pennsylvania," Pennsylvania-German Society, Proceedings, XIV (1905), 2-256.
+_____________ (trans.) "Diary of a Voyage from Rotterdam to Philadelphia in 1728," Pennsylvania-German Society, Proceedings, XVIII (1909), 1-25.
+SACHSE, PAUL. "Facts and Fallacies about Berks County Dutch," Historical Review of Berks County, X (1944-45), 80-82.
+SCHANTZ, FRANKLIN F. F. The Domestic Life and Characteristics of the Pennsylvania German Pioneer. Lancaster: Pennsylvania German Society, 1900.
+SCHMUCKER, SAMUEL. "The Racial Composition of the Pennsylvania Germans," Pennsylvania-German Society, Proceedings, XXXIII (1923), 15-19.
+SCHREIBER, WILLIAM I. Our Amish Neighbors. Chicago: University of Chicago Press, 1962.
+SHELLEY, DONALD A. The Fraktur Writings on Illuminated Manuscripts of the Pennsylvania Germans. Allentown: Pennsylvania German Folklore Society, 1961.
+SHRIVER, GEORGE H. "Philip Schaaff: Heresy at Mercersburg" [German Reformed]. In American Religious Heretics, edited by George H. Shriver, pp. 18-55. Nashville: Abington Press, 1966.
+SHRYOCK, RICHARD H. "The Pennsylvania Germans in American History," Pennsylvania Magazine of History and Biography, LXIII (1939), 261-81.
+SMITH, ABBOT E. "Some New Facts about Eighteenth Century German Immigration," Pennsylvania History, X (1943), 105-17.
+SMITH, C. HENRY. "The Mennonite Immigration to Pennsylvania in the Eighteenth Century," Pennsylvania-German Society, Proceedings, XXXV (1924), 1-412.
+SMITH, ELMER LEWIS. The Amish People: Seventeenth-Century Tradition in Modern America. New York: Exposition Press, 1958.
+_____________ "The Amish System of Nomenclature," Historical Review of Berks County, XXVII (1961-62), 21-25.
+_____________ The Amish Today: An Analysis of Their Beliefs, Behavior and Contemporary Problems. Allentown: Pennsylvania German Folklore Society, 1961.
+_____________ "Christmas Among the Amish," Historical Review of Berks County, XXVI (1960-61), 6-12.
+19

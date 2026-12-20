@@ -1,0 +1,103 @@
+The user wants a transcription of the text in the image. I need to read the text from top to bottom, left to right, preserving the original spelling and formatting as much as possible without markdown.
+
+1.  **Top Right Handwriting:**
+    "Depot March 23, 1855" (looks like "Depo")
+    "SerVol. 30. Pag 194" (Looks like "Ser Vol. 30. Pag 194")
+    "Graves & Weston Propr"
+
+2.  **Main Title:**
+    "AMERICAN UNION."
+
+3.  **Text below title (Left):**
+    "GRAVES & WESTON,"
+    "36 WASHINGTON ST., BOSTON."
+
+4.  **Text below title (Right):**
+    "TWO DOLLARS A YEAR,"
+    "PAYABLE IN ADVANCE."
+
+5.  **Small text above the main separator line (Center):**
+    "[ENTERED, ACCORDING TO ACT OF CONGRESS, IN THE YEAR 1855, BY GRAVES & WESTON, IN THE CLERK'S OFFICE OF THE DISTRICT COURT OF THE DISTRICT OF MASSACHUSETTS.]"
+
+6.  **Large text below separator line:**
+    "EACH NUMBER COMPLETE IN ITSELF---NO ADVERTISEMENTS---NO CONTINUED STORIES."
+
+7.  **Bottom Line:**
+    "VOLUME XIII."
+    "SATURDAY MORNING, MARCH 24, 1855."
+    "NUMBER XXI."
+
+Let me double check the handwritten parts.
+First line: "Depo" is a bit crossed out or messy. It looks like "Recepd March 23, 1855" or "Depot". Let's look closer. "Depo" with an S over it? No, looks like "Recep March 23, 1855" or "Deprec". Actually, looking at the first letter, it looks like an 'S' or 'De'. Let's assume "Sep" or "Recd". Wait, looking really closely at crop 1... it looks like "Recd March 23, 1855". No, that's "Depo". Let's look at the third letter. Looks like an 'e'. So "Deco"? Or maybe "Sep". The date is clearly 1855. "March 23". Underneath: "Ser Vol. 30. Pag 194". This likely means Serial Volume 30 Page 194. And "Graves & Weston Propr".
+
+Let's re-examine the top right text. It looks like "Rec'd March 23, 1855". Then "Ser Vol. 30. Pag 194". Then "Graves & Weston propr".
+
+Let's look at the main title. "AMERICAN UNION." with decorative elements underneath. The circles have state names/abbreviations inside them but they are tiny. I will transcribe what is legible. I see "IOWA", "WIS.", "ALA.", "ARK.", "MISS.", "VA.", "N.C.", "R.I.", "CEN.DEL.", "PENNSYLVANIA" (wait no), "MARYLAND", "CONN.", "PA", "MASS.", "NY", "IND.", "LA.", "TEX.". These are small but readable. I don't think I need to list every single one unless they stand out, but the prompt says "Transcribe all legible text". However, listing 20+ tiny abbreviations might be too much detail and could clutter the output if not strictly necessary for a header. But wait, usually newspaper headers contain state names. Let me look closer. The circles contain symbols or names. I see "IOWA", "WIS.", "ALA.", "ARK.", "M.ISSOURI" (miss). "VA.", "N.C.", "R.I.", "C.O.", "TENN.", "SC.", "MD.", "DE.", "PENNA.", "MASS.", "CON.", "N.Y.", "Vermont" maybe?, "Conn.", "Maine". It's quite small. Transcribing the main large text is the priority. I will focus on the main printed text.
+
+Let's look at the registered agent text again.
+"[ENTERED, ACCORDING TO ACT OF CONGRESS, IN THE YEAR 1855, BY GRAVES & WESTON, IN THE CLERK'S OFFICE OF THE DISTRICT COURT OF THE DISTRICT OF MASSACHUSETTS.]"
+
+Main slogan: "EACH NUMBER COMPLETE IN ITSELF---NO ADVERTISEMENTS---NO CONTINUED STORIES."
+
+Bottom info:
+"VOLUME XIII."
+"Saturday Morning, March 24, 1855." -> The date is typed/sans serif font. "SATURDAY MORNING, MARCH 24, 1855."
+"NUMBER XXI."
+
+Let's refine the top right note.
+It looks like "Rec'd March 23, 1855"
+Then "Ser Vol. 30. Pag 194"
+Then "Graves & Weston propr" (propr. = proprietor)
+
+Let's do this line by line.
+Line 1 (handwritten): Rec'd March 23, 1855
+Line 2 (handwritten): Ser Vol. 30. Pag 194
+Line 3 (handwritten): Graves & Weston propr
+
+Title: AMERICAN UNION.
+
+Subhead Left:
+GRAVES & WESTON,
+36 WASHINGTON ST., BOSTON.
+
+Decorative border (hard to read specific text, mostly seals).
+
+Subhead Right:
+TWO DOLLARS A YEAR,
+PAYABLE IN ADVANCE.
+
+Legal Text:
+[ENTERED, ACCORDING TO ACT OF CONGRESS, IN THE YEAR 1855, BY GRAVES & WESTON, IN THE CLERK'S OFFICE OF THE DISTRICT COURT OF THE DISTRICT OF MASSACHUSETTS.]
+
+Slogan:
+EACH NUMBER COMPLETE IN ITSELF---NO ADVERTISEMENTS---NO CONTINUED STORIES.
+
+Footer:
+VOLUME XIII.
+SATURDAY MORNING, MARCH 24, 1855.
+NUMBER XXI.
+
+There is a number written on the left side margin vertically: "13." or similar. Looks like "13." near the top. There's also a vertical mark next to it. I'll skip marginal scribbles unless clear.
+
+Okay, ready to assemble.
+</think>
+
+Rec'd March 23, 1855
+Ser Vol. 30. Pag 194
+Graves & Weston propr
+
+AMERICAN UNION.
+
+GRAVES & WESTON,
+36 WASHINGTON ST., BOSTON.
+
+TWO DOLLARS A YEAR,
+PAYABLE IN ADVANCE.
+
+[ENTERED, ACCORDING TO ACT OF CONGRESS, IN THE YEAR 1855, BY GRAVES & WESTON, IN THE CLERK'S OFFICE OF THE DISTRICT COURT OF THE DISTRICT OF MASSACHUSETTS.]
+
+EACH NUMBER COMPLETE IN ITSELF---NO ADVERTISEMENTS---NO CONTINUED STORIES.
+
+VOLUME XIII.
+SATURDAY MORNING, MARCH 24, 1855.
+NUMBER XXI.

@@ -1,0 +1,143 @@
+The user wants a transcription of the text in the image.
+I need to follow the provided guidelines:
+- Preserve original spelling and punctuation.
+- No markdown formatting (bold, headers, etc.).
+- Transcribe in logical reading order.
+- No introduction or commentary.
+
+**Text Analysis:**
+1.  Top center title: "THE CONSCRIPTION."
+2.  Below that: "ALSO"
+3.  Next line: "SPEECHES"
+4.  Below that: "OF THE"
+5.  Author/Subject: "HON. W. D. KELLEY, OF PENNSYLVANIA,"
+6.  Below that: "IN"
+7.  Location/Body: "THE HOUSE OF REPRESENTATIVES,"
+8.  Below that: "ON"
+9.  Topic list starts:
+    -   "THE CONSCRIPTION;"
+    -   "THE WAY TO ATTAIN AND SECURE PEACE;"
+    -   "AND ON"
+    -   "ARMING THE NEGROES."
+10. Additional content note:
+    -   "WITH A"
+    -   "LETTER FROM SECRETARY CHASE."
+11. There is an illustration of an American flag below this text. I should skip the image description but focus on the text around it.
+12. Bottom text:
+    -   "PHILADELPHIA:"
+    -   "PRINTED FOR GRATUITOUS DISTRIBUTION."
+    -   "1863."
+
+**Drafting the transcription:**
+THE CONSCRIPTION.
+
+ALSO
+
+SPEECHES
+
+OF THE
+
+HON. W. D. KELLEY, OF PENNSYLVANIA,
+
+IN
+
+THE HOUSE OF REPRESENTATIVES,
+
+ON
+
+THE CONSCRIPTION;
+
+THE WAY TO ATTAIN AND SECURE PEACE;
+
+AND ON
+
+ARMING THE NEGROES.
+
+WITH A
+
+LETTER FROM SECRETARY CHASE.
+
+PHILADELPHIA:
+
+PRINTED FOR GRATUITOUS DISTRIBUTION.
+
+1863.
+
+**Review against constraints:**
+- Did I miss any punctuation? The semicolons after CONSCRIPTION and PEACE are there. The comma after KELLEY,OF PENNSYLVANIA, is there. The colon after PHILADELPHIA is there.
+- Is the spacing preserved roughly? Yes, using line breaks to separate phrases as they appear centered.
+- No markdown. Just plain text.
+
+Let's refine the layout to match the visual flow best while keeping it linear.
+
+THE CONSCRIPTION.
+
+ALSO
+
+SPEECHES
+
+OF THE
+
+HON. W. D. KELLEY, OF PENNSYLVANIA,
+
+IN
+
+THE HOUSE OF REPRESENTATIVES,
+
+ON
+
+THE CONSCRIPTION;
+
+THE WAY TO ATTAIN AND SECURE PEACE;
+
+AND ON
+
+ARMING THE NEGROES.
+
+WITH A
+
+LETTER FROM SECRETARY CHASE.
+
+[Image of flag] - usually, unless it's labeled text, I don't transcribe images, just the text. The prompt says "Transcribe all legible text". There is no text inside the flag except stars which aren't words. So I will skip the flag description.
+
+Bottom section:
+PHILADELPHIA:
+PRINTED FOR GRATUITOUS DISTRIBUTION.
+1863.
+
+Looks good. Ready to generate.
+</think>
+
+THE CONSCRIPTION.
+
+ALSO
+
+SPEECHES
+
+OF THE
+
+HON. W. D. KELLEY, OF PENNSYLVANIA,
+
+IN
+
+THE HOUSE OF REPRESENTATIVES,
+
+ON
+
+THE CONSCRIPTION;
+
+THE WAY TO ATTAIN AND SECURE PEACE;
+
+AND ON
+
+ARMING THE NEGROES.
+
+WITH A
+
+LETTER FROM SECRETARY CHASE.
+
+PHILADELPHIA:
+
+PRINTED FOR GRATUITOUS DISTRIBUTION.
+
+1863.

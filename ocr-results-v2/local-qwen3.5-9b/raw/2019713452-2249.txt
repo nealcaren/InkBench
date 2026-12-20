@@ -1,0 +1,104 @@
+The user wants a transcription of the text in the image.
+I need to follow the guidelines:
+- Plain text only.
+- No markdown formatting.
+- Preserve original spelling and punctuation (though I'll fix layout issues like newlines for readability where appropriate, but strictly following "Read and transcribe columns in logical reading order").
+- Transcribe marginalia within [* *].
+- Handle handwritten notes appropriately.
+
+Let's break down the text from top to bottom.
+
+Top section:
+MARTIN'S HISTORY OF FRANCE.
+(underscore line)
+THE
+DECLINE OF THE FRENCH MONARCHY.
+(checkmark mark, not text)
+By HENRI MARTIN.
+(There is a checkmark above By)
+TRANSLATED FROM THE FOURTH PARIS EDITION,
+By MARY L. BOOTH.
+VOL. I.
+(Image of a coat of arms with angels - skip)
+
+Bottom section (publisher info):
+BOSTON:
+WALKER, FULLER, AND COMPANY.
+1866.
+(Handwritten note to the right): proprietors? looks like "proprietors" or "propr...". Actually it looks like "proprietor" maybe? No, let's look closer. It looks like "proprietor" written in cursive. Wait, looking at the very end, it looks like "Nov. 28. 1865." below that. And "Vol. 40. P. 965" below that.
+Wait, let me re-examine the handwritten part.
+It says "proprietor" crossed out? No, just written.
+Then underneath: Nov. 28. 1865.
+Then underneath that: Vol. 40. P. 965.
+Actually, looking really closely at the handwriting on the right:
+First word: looks like "proprietor" or similar. Maybe "property"? No, likely a librarian's stamp or notation. Let's look at the letters. p-r-o-p-r-i-e-t-o-r-s? Or just r? It looks like "proprietor" followed by something else? No, it looks like "proprietor".
+Wait, let me look at the whole block again.
+"Boston: Walker, Fuller, and Company. [underline] 1866."
+To the right of "Company": There is handwritten text "proprietor" (looks like 's' might be there but unclear).
+Underneath that date "Nov. 28. 1865."
+Underneath that "Vol. 40. P. 965"
+
+Wait, looking at the very bottom left, there is a faint signature or mark. Looks like "3" or a flourish.
+Also, there is a check mark near "THE DECLINE..." no, it's above "By Henri Martin".
+
+Let's refine the transcription.
+
+MARTIN'S HISTORY OF FRANCE.
+
+THE
+DECLINE OF THE FRENCH MONARCHY.
+
+[check mark]
+
+By HENRI MARTIN.
+
+TRANSLATED FROM THE FOURTH PARIS EDITION,
+
+By MARY L. BOOTH.
+
+VOL. I.
+
+[Image]
+
+BOSTON:
+WALKER, FULLER, AND COMPANY.
+1866.
+
+* * proprietors
+Nov. 28. 1865.
+Vol. 40. P. 965 * *
+
+Let's look at the handwriting again.
+It looks like "proprietor" is written next to Company. It looks like a possessive 's' maybe. "proprietors".
+The date is clear: Nov. 28. 1865.
+The shelfmark/bib number: Vol. 40. P. 965.
+
+So the marginalia should be placed after the main text.
+
+Let's assemble the final string.
+</think>
+
+MARTIN'S HISTORY OF FRANCE.
+
+THE
+
+DECLINE OF THE FRENCH MONARCHY.
+
+By HENRI MARTIN.
+
+TRANSLATED FROM THE FOURTH PARIS EDITION,
+
+By MARY L. BOOTH.
+
+VOL. I.
+
+BOSTON:
+
+WALKER, FULLER, AND COMPANY.
+
+1866.
+
+[* *
+proprietors
+Nov. 28. 1865.
+Vol. 40. P. 965* *]

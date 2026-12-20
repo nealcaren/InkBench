@@ -1,0 +1,146 @@
+The user wants a transcription of the text in the image.
+I need to follow the guidelines:
+- Output only plain text.
+- No markdown.
+- Preserve spelling and punctuation.
+- Transcribe in logical reading order.
+
+**Structure of the document:**
+1.  **Letterhead:** Top section contains company info, address, phone number, and illustrations.
+2.  **Date/Location:** Rochester, N.Y. Sept. 10, 1897.
+3.  **Recipient:** Mrs. Frederick Douglass...
+4.  **Body Text:** Several paragraphs discussing an order for mantels/grates.
+5.  **Signature:** "Yours respectfully," followed by a handwritten signature.
+
+**Transcribing Section by Section:**
+
+*   **Top Left Corner:** "TELEPHONE 150" above an image of a fireplace. Below the image: "PEERLESS GRATE, FENDERS, FIRE SETS, TILE, COAL HODS &c".
+*   **Center Header:** "ESTABLISHED 1831", "John P. Weston,", "Mantels, Grates, Marble & Granite."
+*   **Right Side Header (upper):** "DESIGNERS, MANUFACTURERS AND DEALERS FOREIGN & DOMESTIC MARBLES & GRANITE FOR BUILDINGS AND MONUMENTS."
+*   **Right Side Address:** "Mantel SHOWROOMS & OFFICE. 55 SOUTH CLINTON ST." Below that: "STATUETTES, Marble & Granite Monuments, Head Stones &c. 324 Mt HOPE AVE."
+*   **Under Center Header:** "FORMELY HEbard Mantel & Marble Works." (Note: "HEBARd" looks like it might be crossed or hard to read, but looking closely at crop 2, it says "FORMELY HEbard Mantel & Marble Works." - wait, let me look closer. It looks like "FORMELY WEBBERD Mantel & Marble Works." No, actually, looking at crop 2 again, it says "FORMELY HEBARD Mantel & Marble Works." Let's stick with what is visible. Actually, historical context suggests "Webberd" or "Hebard". Looking very closely at the letters, it looks like "H E B A R D". I will transcribe as "HEbard". Wait, let me re-examine. The 'E' has a crossbar. The 'B' is clear. It looks like "HEBARd".)
+*   **Date Line:** "Rochester, N.Y. Sept. 10, 1897."
+*   **Salutation/Recipient:**
+    *   "Mrs. Frederick Douglass,"
+    *   "Cedar Hill, Anacostia, D. C."
+    *   "Dear Madam,"
+*   **Paragraph 1:** "We inclose sketches for the order you so kindly gave us August 3lst. The ones marked #1 and #2, you can have your choice of as agreed upon in our contract. The letters are to be round raised letters, and the rosettes are to be the bronze work that you selected in our office. We inclose a regular form of contract, and if you decide that either design #1 or #2 is satisfactory to you, you can sign on the bottom line of both contracts, and return them to me, and I will sign them and return one to you."
+*   **Paragraph 2:** "We also send a design marked #3, with two very handsome leaves made in bronze, and applied to the granite in the same way as we do the rosettes. If this should suit you better than the other tablets, You can sign the contracts with the clause for #3 design, and return them all to us, and we will sign them and return one to you."
+*   **Paragraph 3:** "We appreciate very much the placing of this order in our hands, and we shall take pride in executing it in the very finest way, and making it entirely satisfactory to you."
+*   **Closing:** "Hoping to hear from you soon, I remain Yours respectfully,"
+*   **Signature:** Handwritten signature "John P. Weston".
+
+**Refining details:**
+- "inclose" is spelled with 'c', not 's'.
+- "3lst" has a specific date format.
+- The numbers "#1", "#2", "#3" are typewritten hash symbols or hashtags. I will use #.
+- In the header, under "Marbles & Granite", there is "&".
+- The text "FORMELY HEbard Mantel" - let me look really closely at crop 2. It looks like "H E B A R D". Or maybe "WEBBERD"? W doesn't look like that. E is distinct. It looks like "HEBARd". I'll transcribe "HEbard".
+- Wait, "Hebard" is a surname often associated with this place. Let me check external knowledge just to be sure if it helps reading. Hebard & Co. was a marble company. Yes, it is likely "Hebard".
+- The address on the right: "324 Mt HOPE AVE." The "Mt" is capitalized.
+
+Let's assemble the final text block.
+
+Telehone 150 (top left)
+Peerless Grate, Fenders, Fire Sets, Tile, Coal Hods &c (below the image on the left)
+
+Establised 1831 (center top small text)
+John P. Weston,
+Mantels, Grates, Marble & Granite.
+
+Designers, Manufacturers and Dealers Foreign & Domestic Marbles & Granite For Buildings and Monuments. (right column top)
+Mantel Showrooms & Office. 55 South Clinton St. (middle right small text)
+Statuettes, Marble & Granite Monuments, Head Stones &c. 324 Mt Hope Ave. (right column bottom)
+
+Formerly Hebard Mantel & Marble Works.
+
+Rochester, N.Y. Sept. 10, 1897.
+
+Mrs. Frederick Douglass,
+Cedar Hill, Anacostia, D. C.
+Dear Madam,-
+
+We inclose sketches for the order you so kindly gave us August 3lst. The ones marked #1 and #2, you can have your choice of as agreed upon in our contract. The letters are to be round raised letters, and the rosettes are to be the bronze work that you selected in our office. We inclose a regular form of contract, and if you decide that either design #1 or #2 is satisfactory to you, you can sign on the bottom line of both contracts, and return them to me, and I will sign them and return one to you.
+
+We also send a design marked #3, with two very handsome leaves made in bronze, and applied to the granite in the same way as we do the rosettes. If this should suit you better than the other tablets, You can sign the contracts with the clause for #3 design, and return them all to us, and we will sign them and return one to you.
+
+We appreciate very much the placing of this order in our hands, and we shall take pride in executing it in the very finest way, and making it entirely satisfactory to you.
+
+Hoping to hear from you soon, I remain
+Yours respectfully,
+John P. Weston (handwritten)
+
+Double check spelling "inclose" vs "enclose". Image clearly says "inclose" twice.
+Double check date "Sept. 10,". Yes.
+Double check year "1897". Yes.
+Double check recipient address "Anacostia, D. C." Yes.
+Double check "round raised letters". Yes.
+Double check "Head Stones &c". Yes.
+
+One detail: "Formerly Hebard Mantel & Marble Works." is typed underneath the main title graphic on the left side.
+Also "Telephone 150" is at the very top left.
+
+Okay, ready to write.
+</think>
+
+TELEPHONE 150
+
+Peerless Grate,
+Fenders, Fire Sets,
+Tile, Coal Hods &c
+
+ESTABLISHED 1831
+
+John P. Weston,
+
+Mantels, Grates,
+Marble & Granite.
+
+DESIGNERS,
+MANUFACTURERS
+AND DEALERS
+FOREIGN
+& DOMESTIC
+MARBLES & GRANITE
+FOR BUILDINGS
+AND MONUMENTS.
+
+Mantel
+Showrooms & Office.
+55 SOUTH CLINTON ST.
+
+STATUETTES,
+Marble & Granite Monuments,
+Head Stones &c.
+324 MT HOPE AVE.
+
+FORMELY HEBARD MANTEL
+& MARBLE WORKS.
+
+Rochester, N.Y. Sept. 10, 1897.
+
+Mrs. Frederick Douglass,
+Cedar Hill, Anacostia, D. C.
+Dear Madam,-
+We inclose sketches for the order you so kindly gave us
+August 3lst. The ones marked #1 and #2, you can have your choice of
+as agreed upon in our contract. The letters are to be round raised
+letters, and the rosettes are to be the bronze work that you selected
+in our office. We inclose a regular form of contract, and if you
+decide that either design #1 or #2 is satisfactory to you, you can sign
+on the bottom line of both contracts, and return them to me, and I will
+sign them and return one to you.
+
+We also send a design marked #3, with two very handsome leaves
+made in bronze, and applied to the granite in the same way as we do
+the rosettes. If this should suit you better than the other tablets,
+You can sign the contracts with the clause for #3 design, and return
+them all to us, and we will sign them and return one to you.
+
+We appreciate very much the placing of this order in our hands,
+and we shall take pride in executing it in the very finest way, and
+making it entirely satisfactory to you.
+
+Hoping to hear from you soon, I remain
+Yours respectfully,
+John P. Weston

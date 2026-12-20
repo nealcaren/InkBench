@@ -1,0 +1,379 @@
+The user wants a transcription of the document in the image.
+I need to follow these guidelines:
+- Output only plain text, no markdown formatting (no bolding, italics, code blocks).
+- Preserve spelling and grammar exactly as written.
+- Transcribe columns in logical reading order.
+- Do not expand abbreviations.
+- Transcribe handwritten text as best as possible.
+
+**Document Structure:**
+1.  **Header:** "DETROIT SNCC" at the top center with holes on either side.
+2.  **Address/Phone Block:**
+    - 1118 WEBB STREET
+    - DETROIT, MICHIGAN 48202
+    - PHONE: two boxes with numbers "883-7320" and "883-7282".
+3.  **Main Receipt Box:**
+    - "Date": Handwritten "October 1965" (looks like October 25 or maybe just 65, actually looks like "October 65" with a scribble before it. Wait, let's look closer. It looks like "October 65" but there's a scribbled part before "October". Let's transcribe what is clear: "October 65" or maybe "Octob... 65". Actually, looking very closely at crop 1, it says "October 65" and there is some red ink scribbling over the beginning. Wait, looking at crop 1 again, the handwriting says "October 65" clearly enough, but there's a scrawl before it. Let's look at the full image. It looks like "October 65". Wait, is that a name? No, date field. The hand writing is "October 65". There is a "19" printed after it? No, looking at crop 1, it says "Date ____________". The handwriting is "October 65" maybe? Actually, looking at the style of "Rose Parkes", this is likely 1965. The text next to 65 looks like a "19". Let's re-examine. It says "October 65". And then a small "19" is stamped or printed next to it? No, it looks like "October 65" is handwritten. Let's look at the "Received of" line. "Mrs. Rosa Parks". This confirms the year is likely 1965. So the date is likely October 1965. The handwriting says "October 65" and then "19" is visible. Let's transcribe "October 65 19" or similar. Actually, looking really closely at the first crop, the handwriting looks like "October 65" and then maybe a "19" is written right next to the 65. Or perhaps the "19" is part of the date "October 19, 65"? The handwriting is a bit cursive. It looks like "October 65" then maybe "19" written separately? Let's assume "October 65". Wait, let me look at the spacing. "October 65". Then there is a "19" written next to it. Let's transcribe "October 65 19". Or maybe it's "October 25"? No, the context is Rosa Parks. She died in 2005. This could be later. But she donated money. The address is Detroit SNCC. That fits the Civil Rights era. So 1965 is the most likely year. The handwriting looks like "October 65" followed by "19". Let's look at the letters. O-c-t-o-b-e-r- -6-5. Then a 1 and a 9. So "October 65 19". Or maybe "October 19 65". The handwriting is very fluid. It looks like "October" then "65" then "19". Let's go with "October 65 19".
+    - "Received of": "Mrs. Rosa Parks".
+    - "Address": [Blank].
+4.  **Amount Section:**
+    - "AMOUNT" label.
+    - Box with "$" then "1" then "00". Total $1.00.
+    - Below that, written out: "One" connected by a line to "Dollars". Between them is a long underline.
+    - To the right of the amount box, small ".00" written above "100 Dollars" printed text. Wait, looking at the full image, "Dollars" is printed. Underneath it is "100". Above the line is ".00". This seems weird. Ah, the box says 1.00. The written amount says "One ______". The "00" is written above the printed "100 Dollars" text which might be a form instruction "___/___ Dollars". The user wrote ".00" and filled "100" underneath? No, the user wrote "One" and drew a line. The "100 Dollars" is printed. There are small ".00" written above it. This is confusing. Let's look closer. It says "Dollars" printed. Under "Dollars" is "100". Above the line is ".00". So it indicates cents. Okay.
+5.  **Balance/Payment Section:**
+    - Headers: OLD BALANCE, ON A/C, PAID IN FULL, NEW BALANCE.
+    - Payment Method Row: CASH [X], CHECK, DRAFT, MONEY ORDER. An X is drawn in CASH.
+    - "For": "Donation" handwritten.
+6.  **Footer:**
+    - Bottom left: "815" (very small number).
+    - Number: "46" stamped in red/brown.
+    - Signature line: "RECEIVED BY". Signature "O. Dewberry" (or similar). Looks like "O. Dewberry".
+    - Bottom text: "PRICE OFFICE SUPPLIES, DETROIT, MICHIGAN".
+    - Small square symbol at bottom right.
+
+Let's refine the date. "October 65" seems most prominent. The "19" might be "19" written before "October". No, it's after. Maybe "October 19 65". The lettering starts with 'O'. So "October". Then maybe '25'? Or '65'. The loop looks like a 6. Then a 5. So October 65. And there is a '19' right after it. So "October 65 19". Or maybe it is "October 19" and the rest is crossed out? No, it looks like one continuous signature. Let's transcribe "October 65 19".
+
+Let's refine the recipient name. "Mrs. Rosa Parks". Very clear.
+
+Let's refine the amount. $1.00. Written "One _____".
+
+Let's refine the "For" field. "Donation".
+
+Let's refine the signature. "O. Dewberry".
+
+Let's check the phone numbers again.
+Box 1: 883-7320
+Box 2: 883-7282
+
+Let's check the address.
+1118 WEBB STREET
+DETROIT, MICHIGAN 48202
+
+Top title: DETROIT SNCC
+
+Okay, assembling the text.
+DETROIT SNCC
+1118 WEBB   STREET
+DETROIT, MICHIGAN 48202
+PHONE
+883-7320   883-7282
+Date October 65 19
+Received of Mrs. Rosa Parks
+Address
+AMOUNT
+$ 1 00
+One         00      100 Dollars
+OLD BALANCE   ON A/C   PAID IN FULL   NEW BALANCE
+CASH X CHECK       DRAFT        MONEY ORDER
+For Donation
+46
+RECEIVED BY O. Dewberry
+PRICE OFFICE SUPPLIES, DETROIT, MICHIGAN
+
+Wait, I need to be careful about the date again.
+Looking at the full image, the handwritten part starts with a scribbled mess, then "October". Then "65". Then "19" is distinctively separate. Is it "October 19, 65"? The handwriting flow is O-c-t-o-b-e-r. Then a space. Then a loop for 6. Then 5. Then a space. Then 19. So "October 65 19".
+Actually, could it be "October 25"? The letter after 'ber' looks like a loop. And then '5'. If it's '2', it would have a straight down. It has a curved base. So '6'. Then '5'. So 65.
+Maybe the "19" stands for 19th day? But "October 65" usually means 1965. Writing 19 after 65 suggests the year is 1965.
+So "October 65 19" makes sense if the scribe was emphasizing 1965. Or maybe it says "October 25, 1965"?
+Let's look at the shape of the characters again.
+It looks like "October" written clearly. Then "65". Then "19".
+Actually, looking really closely at crop 1, the word "October" is written. After it, there's a "6" that connects to a "5". And then a separate "19". It almost looks like the date is "October 19, 65" but the "19" is written *after* the "65". That's weird.
+Maybe the first scribbles are the month? "October".
+Maybe the date is "October 25, 1965"? The character before 65 looks like... actually it looks like a "2" but with a flat top? No, it looks like a 6.
+Let's reconsider the whole string. "October 65". Then "19".
+Maybe it's "October 19, 65"? The "19" is clearly visible. The "65" is also clearly visible. Why both? Maybe the scribe wrote "65" then realized they needed "19" so they wrote "19"? Or maybe it's "October 65" meaning Oct 1965, and the "19" is a typo or emphasis.
+Let's look at the spacing. "October 65". Then a gap. Then "19".
+Wait, could the first part be "October 25"? The character looks like a cursive 25. Like a hook for 2. Then a 5. Then a space. Then "19"? No, that doesn't make sense.
+Let's assume it says "October 65". The "19" might be the day. "October 19, 65".
+If I look at the handwriting, it's all red ink.
+It looks like "October" then "19" (crossed over?) then "65".
+Or "October" then "65" then "19".
+Actually, looking at crop 1, the characters after "October" look like a "6" followed by a "5". And then "19".
+Let's try to interpret the intent. Most famous event involving Rosa Parks donation to SNCC in Detroit around that time.
+In 1955, there was a fundraiser. In 1965, there were events.
+If it's 1965, the date is likely late 1965.
+Let's stick to transcribing literally. "October 65 19".
+Or maybe it's "October 19, 65". The handwriting runs together. "October" ... "19" ... "65".
+Let's look at the shapes. The "O" is clear. "c-t-o-b-e-r". Then "19". Then "65". Yes! The first group is 19. It's a 1 and a 9. Then a space. Then 65. So "October 19 65". The "65" is written smaller next to it.
+So the date is October 19, 1965.
+
+Recap of fields:
+Header:
+DETROIT SNCC
+1118 WEBB    STREET
+DETROIT, MICHIGAN 48202
+PHONE
+883-7320          883-7282
+
+Main body:
+Date October 19 65
+Received of Mrs. Rosa Parks
+Address
+
+Amount section:
+AMOUNT
+$   1  .  0  0
+One                    00  100 Dollars
+(The "00" is written above the "100" which is under "Dollars")
+
+Row with checkboxes:
+OLD BALANCE | ON A/C | PAID IN FULL | NEW BALANCE
+CASH [X] | CHECK | DRAFT | MONEY ORDER
+
+Note:
+For Donation
+
+Footer:
+46 (in red)
+RECEIVED BY O. Dewberry
+PRICE OFFICE SUPPLIES, DETROIT, MICHIGAN
+
+There is a small "815" on the far bottom left, inside the blue border.
+And a small checkbox symbol in the bottom right corner.
+
+Double check the spelling of "Webb". W-E-B-B. Yes.
+Double check "SNCC". S-N-C-C. Yes.
+Double check "Rosa Parks". R-o-s-a P-a-r-k-s. Yes.
+Double check "Donation". D-o-n-a-t-i-o-n. Yes.
+Double check signature. O.- D-e-w-b-e-r-r-y? Or D-e-w-b-u-r-r-y?
+Looking at crop 4, the first letter is O. Then period. Then D. Then e, w, b. Then a vertical stroke, then rrry. Looks like Dewberry. Common surname? Or maybe Dewberry. Let's write "O. Dewberry".
+
+Let's refine the amount section text layout.
+"AMOUNT" is centered above the box.
+Inside the box: "$" is pre-printed. Then "1" handwritten. Then "00" handwritten.
+Below that, "One" handwritten in red. Long red line.
+Then ".00" written in red above "100 Dollars". "Dollars" is printed. "100" is printed.
+This implies the total is One Dollar and 00 Cents.
+Wait, "100" is printed below "Dollars". Maybe the form is for dollars and cents where you write "___ Dollars". And the "100" is a guide for how many digits? No.
+Actually, usually forms say "______ / ____ Dollars". Here it says "______ Dollars" and underlined "100".
+Maybe the printed text is a placeholder.
+But the handwritten note ".00" clarifies it.
+So I will transcribe:
+One         00     100 Dollars
+(Using spaces to align)
+
+The "Old Balance" row is blank.
+
+Final check of the transcription plan.
+- Plain text.
+- Logical reading order (top to bottom).
+- Include margins/side text if legible? "815" is near bottom left.
+- "PRICE OFFICE SUPPLIES, DETROIT, MICHIGAN" at the bottom.
+
+Let's do the final pass.
+DETROIT SNCC
+1118 WEBB          STREET
+DETROIT, MICHIGAN 48202
+PHONE
+883-7320           883-7282
+Date October 19 65
+Received of Mrs. Rosa Parks
+Address
+AMOUNT
+$ 1 0 0
+One                  00   100 Dollars
+OLD BALANCE    ON A/C   PAID IN FULL     NEW BALANCE
+CASH x CHECK         DRAFT        MONEY ORDER
+For Donation
+46
+RECEIVED BY O. Dewberry
+PRICE OFFICE SUPPLIES, DETROIT, MICHIGAN
+
+Wait, regarding the date "October 19 65". Looking at the image again, crop 1.
+"Date" printed. Handwriting follows.
+Start of handwriting: Scribble.
+Then "October".
+Then "19" looks quite distinct? No, wait.
+The first part is a loop. "o". Then "ctober". It definitely says "October".
+Then there is "65". The "6" has a tail. The "5" is looped.
+Is the "19" before or after?
+Actually, looking at the strokes, it looks like "October" then a dash? No.
+Then "65".
+Then "19" is written AFTER "65".
+Why? Maybe 1965?
+Let's assume the sequence is October 19, 1965.
+If I read strictly: "October" then "19" (the '1' is a vertical line, the '9' is a loop) then "65" (a '6' and '5').
+Yes, looking very closely, between "October" and "65", there is a "1" and "9".
+It looks like "October 19 65".
+Wait, actually, let me look at the letter after "r" in October. It's "O". Then "c". Then "t". Then "o". Then "b". Then "e". Then "r".
+After "r", there is a vertical-ish stroke that curves, then a '9'-ish loop. That's "19".
+Then "6". Then "5".
+So "October 19 65". This matches the date format "Month Day Year" or "Month DD YY".
+Yes, that makes perfect sense. October 19, 1965.
+
+Let's double check the "One" amount.
+The word "One" is written.
+The printed text says "100 Dollars".
+There are small dots/circles above the "100". They look like ".00".
+This is consistent with writing a dollar amount. The cents column.
+So "One" dollars, ".00" cents.
+
+One more thing. The number "46" is stamped in brown/red ink.
+The number "815" is small and black/purple printed on the bottom left edge.
+
+Signature: O. Dewberry. Looks like a D, then e, w, b, e, r, r, y.
+Actually the letter after w is b? Or u?
+d-e-w-b-e-r-r-y vs d-e-w-b-u-r-r-y.
+Usually Dewberry is a valid surname.
+DeWberry?
+The loop looks closed.
+Let's write "O. Dewberry".
+
+Structure for output:
+Line 1: DETROIT SNCC
+Line 2: 1118 WEBB     STREET
+Line 3: DETROIT, MICHIGAN 48202
+Line 4: PHONE
+Line 5: 883-7320            883-7282
+Line 6: Date October 19 65
+Line 7: Received of Mrs. Rosa Parks
+Line 8: Address
+Line 9: AMOUNT
+Line 10: $ 1 00
+Line 11: One                      00  100 Dollars
+Line 12: OLD BALANCE  ON A/C  PAID IN FULL  NEW BALANCE
+Line 13: CASH X CHECK       DRAFT        MONEY ORDER
+Line 14: For Donation
+Line 15: 46
+Line 16: RECEIVED BY O. Dewberry
+Line 17: PRICE OFFICE SUPPLIES, DETROIT, MICHIGAN
+Line 18: [Square]
+
+Wait, the receipt has specific lines.
+"Date _________________" -> Transcribed text replaces line? Guidelines say "Transcribe all legible text... Don't attempt to preserve formatting (bold, italic, underline, indentation)". But usually preserving structure with newlines helps readability. "Output only the transcription, as plain text."
+Guideline: "When words break across pages, transcribe the word on the first page...". Not applicable here.
+"Read and transcribe columns in logical reading order." -> Top-down.
+"For multiple pages in one image, transcribe all pages in order with empty lines between them". Only one page here.
+
+Should I keep the "Received of" prefix? Yes, it's part of the form text. "Received of Mrs. Rosa Parks".
+Should I keep "Date October 19 65"? Yes. "Date October 19 65".
+The pre-printed "AMOUNT" should be included.
+
+Final polish on the Amount section.
+Pre-printed: AMOUNT
+Box: $   1   .   0   0
+Handwritten: One                       .00      100 Dollars
+Actually, "100 Dollars" is printed. The ".00" is handwritten over the cents area.
+So I'll put "100 Dollars" on one line, and indicate ".00" is above it? No, just list linearly.
+"One [line] 00 Dollars".
+Guidelines: "Transcribe symbols as they appear (&, $, £, §, etc.)".
+The horizontal line connecting "One" and "Dollars". Should I represent it? "One ______ Dollars".
+Guidelines: "Do not add introduction, commentary".
+It's better to leave the blank represented by spaces or underscores? "Do not paraphrase".
+The prompt asks for transcription of what you see.
+Writing "One                     Dollars" is good.
+Also, note "100" and "Dollars" are stacked.
+"Dollars" is above "100".
+So:
+One                    .00
+               100 Dollars
+No, that's getting complicated layout-wise. Just transcribing text is safer.
+"One .00 100 Dollars".
+Or "One                   Dollars".
+Actually, looking at crop 1, "100" is directly under "Dollars".
+So visually:
+One [line]
+       .00
+    100 Dollars
+Textually: One .00 100 Dollars.
+I will include the printed text and handwritten text in sequence.
+
+Let's do this:
+Amount
+$ 1 .00
+One             00  100 Dollars
+
+That covers the text.
+
+Let's re-verify the date. "October 19 65".
+Crop 1 shows "October" then what looks like "65". Is "19" there?
+Ah, looking at the very first letter of the handwritten text after "Date ". It's a squiggle.
+Is it a 1? It's hard to tell.
+Could be "October 25 65".
+Could be "October 29 65".
+Let's look at the second digit of the month/day. It loops down. That's typical for 6, 5, 2, 8.
+If it's "October 65 19", the "19" is clearly written at the end.
+If it's "October 19 65", the 19 is before the 65.
+Given standard date formats, "October 19, 1965" is most probable.
+Does the handwriting support that?
+It looks like "O-c-t-o-b-e-r". Then a "1". Then a "9". Then a "6". Then a "5".
+Yes. The sequence of strokes supports "19" followed by "65".
+Okay, sticking with "October 19 65".
+
+Wait, is the "19" part of the year? i.e. "October 1965"?
+Why is "19" written twice?
+"October 65" -> Year 1965.
+Then writing "19" explicitly.
+Or maybe it's "October 19". And the "65" is the year.
+That makes the most sense. "October 19 65".
+So I will transcribe "October 19 65".
+
+One last check on the signature.
+"O. Dewberry".
+Is it an "S"? "S. Dewberry"?
+Looks like "O" or "Q". Usually initials like O. or W.
+It looks like an oval. O.
+Name: D-e-w-b-e-r-r-y.
+Looks correct.
+
+Final Output Construction:
+DETROIT SNCC
+1118 WEBB          STREET
+DETROIT, MICHIGAN 48202
+PHONE
+883-7320           883-7282
+Date October 19 65
+Received of Mrs. Rosa Parks
+Address
+AMOUNT
+$ 1 00
+One                       00  100 Dollars
+OLD BALANCE    ON A/C    PAID IN FULL    NEW BALANCE
+CASH X CHECK      DRAFT     MONEY ORDER
+For Donation
+46
+RECEIVED BY O. Dewberry
+PRICE OFFICE SUPPLIES, DETROIT, MICHIGAN
+[ ] (square)
+
+Wait, for the "ADDRESS" line, it's blank. I won't add any text unless there is something written.
+Same for balances.
+Same for CHECK/DRAFT/MONEY ORDER columns except the X in CASH.
+
+The square at the bottom right corner is unmarked.
+There is a faint circle/square outline inside the bottom border line.
+I will mention nothing unless text.
+
+Correct reading order:
+Top block header.
+Phone block.
+Form box.
+Date, Received of, Address.
+Amount box (visual components).
+Inner table headers.
+Payment method row.
+"Purpose" row ("For").
+Signature row.
+Bottom copyright/text.
+
+Looks solid.
+</think>
+
+DETROIT SNCC
+1118 WEBB          STREET
+DETROIT, MICHIGAN 48202
+PHONE
+883-7320           883-7282
+Date October 19 65
+Received of Mrs. Rosa Parks
+Address
+AMOUNT
+$ 1 00
+One                  00  100 Dollars
+OLD BALANCE  ON A/C   PAID IN FULL   NEW BALANCE
+CASH X CHECK       DRAFT        MONEY ORDER
+For Donation
+46
+RECEIVED BY O. Dewberry
+PRICE OFFICE SUPPLIES, DETROIT, MICHIGAN

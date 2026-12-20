@@ -1,0 +1,75 @@
+The user wants a transcription of the text in the image.
+I need to read the text from top to bottom, preserving spelling and punctuation exactly as it appears.
+
+1.  **Header:** "REPORTS OF CASES"
+2.  **Subtitle 1:** "ARGUED AND DETERMINED"
+3.  **Subtitle 2:** "IN THE"
+4.  **Main Title:** "SUPREME COURT" (Large font)
+5.  **Subtitle 3:** "OF THE" (There is a checkmark or scribble above "OF", but no legible text. I will omit the mark unless it looks like text. It looks like a checkmark.)
+6.  **Subtitle 4:** "STATE OF NEW YORK,"
+7.  **Subtitle 5:** "WITH"
+8.  **Subtitle 6:** "Copious Notes and References." (Italicized serif font)
+9.  **Separator line** (wavy lines)
+10. **Author 1:** "BY GEORGE CAINES,"
+11. **Author 1 Title:** "COUNSELLOR AT LAW."
+12. **Separator line** (wavy lines)
+13. **Edition:** "THIRD EDITION,"
+14. **Description:** "CAREFULLY REVISED AND CORRECTED,"
+15. **Connector:** "WITH"
+16. **Description continued:** "ADDITIONAL NOTES EMBRACING THE MORE RECENT DECISIONS."
+17. **Author 2:** "BY WILLIAM G. BANKS,"
+18. **Author 2 Title:** "COUNSELLOR AT LAW."
+19. **Volume info:** "IN THREE VOLUMES."
+20. **Volume number:** "VOL. III."
+21. **Publisher Location 1:** "NEW YORK:"
+22. **Publisher Name 1:** "BANKS, GOULD & CO., 144 NASSAU STREET."
+23. **Publisher Location 2:** "ALBANY:"
+24. **Publisher Name 2:** "GOULD, BANKS & CO., 475 BROADWAY."
+25. **Year:** "1854."
+
+Let's double check spelling.
+- "Caines" is spelled with an 's'.
+- "Counsellor" is spelled with two 'l's.
+- "Gould, Banks & Co." matches.
+
+Structure:
+Top section centered.
+Middle section centered.
+Bottom section centered (publisher info).
+
+I will output plain text with line breaks corresponding to the logical reading order.
+</think>
+
+REPORTS OF CASES
+ARGUED AND DETERMINED
+IN THE
+SUPREME COURT
+OF THE
+STATE OF NEW YORK,
+WITH
+Copious Notes and References.
+
+~~~
+
+By GEORGE CAINES,
+COUNSELLOR AT LAW.
+~~~
+
+THIRD EDITION,
+CAREFULLY REVISED AND CORRECTED,
+WITH
+ADDITIONAL NOTES EMBRACING THE MORE RECENT DECISIONS.
+
+By WILLIAM G. BANKS,
+COUNSELLOR AT LAW.
+
+IN THREE VOLUMES.
+
+VOL. III.
+
+NEW YORK:
+BANKS, GOULD & CO., 144 NASSAU STREET.
+ALBANY:
+GOULD, BANKS & CO., 475 BROADWAY.
+
+1854.

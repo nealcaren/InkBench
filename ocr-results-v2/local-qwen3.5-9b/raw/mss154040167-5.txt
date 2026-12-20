@@ -1,0 +1,54 @@
+Based on the visual content of the image, I see two distinct items placed side-by-side. I need to transcribe the text found on both.
+
+**Left Item (Postcard):**
+1.  **Top Left Corner:** Handwritten text "Loving thoughts from Rosal". It's a bit cursive but decipherable.
+2.  **Header Area:** Printed text "POST CAR" and "BRITISH MADE".
+3.  **Postmark/Stamp Area:** There is a circular postmark that is partially obscured and hard to read fully, but visible parts suggest "CHERBOURG" or similar, and dates around "15 30". The stamp next to it says "REPUBLIQUE FRANCAISE" and "30 c". The postmark also has "CHE...". Wait, looking closer at the postmark text inside the circle, it looks like "CHERBOURG" and maybe a date. The date looks like 15-1930s? Actually, looking very closely at the numbers inside the postmark: "15", "30".
+4.  **"Correspondence" Section:** This is the main handwritten message on the left.
+    *   Line 1: We are fairly on our way - (looks like a dash or a scribble)
+    *   Line 2: The ship and the room satisfactory. We left promptly (hard to read, looks like "We left promptly")
+    *   Line 3: morning and will be docking (or "stop")
+    *   Line 4: at Cherbourg this eve - (dash indicating continuation)
+    *   Line 5: may when this mit get (misspelling of "will"?) mailed. Will go out with us
+    *   Line 6: and you will get a little before
+    *   Line 7: we are over. It is very cool today -
+    *   Line 8: nothing to speak about - xxx (three kisses).
+5.  **"Address" Section:** Handwritten address on the right.
+    *   Name: Miss Clara Hyde
+    *   Address: 317 W 45th St
+    *   City: New York
+
+**Right Item (Photograph Card):**
+1.  **Top Border Text:** "Portugal - Vianna do Castelo Costumes portuguezes". This looks like a caption describing the subject of the photo.
+
+Now I will combine these elements into the final output format, preserving line breaks where logical for readability but keeping the flow natural as requested. I will process the postcard first then the photograph card.
+
+Refining the Postcard Message transcription:
+"We are fairly on our way. The ship and the rooms satisfactory. We left promptly in [morning?] and will be docking at Cherbourg this eve - may when this mit get mailed. Will go out with us and you will get a little before we are over. It is very cool today - nothing to speak about - xxx"
+Actually, let's look closer at line 3. "in time and will stop?" or "in this week will..." No, likely "in morning and will be stopping/docking". Let's stick to what's visible. "The ship and the room satisfactory. De left promptly n time and will keet stoppy"? That's tough. Let's re-examine.
+"We are fairly on our way. The ship and the room satisfactory. We left promptly in time and will stop by at Cherbourg this eve-"
+Line 5: "may when this mit get mailed." -> "may when this will get mailed". Or "miss when...". Let's assume "miss".
+Line 6: "Will go out with us and you will get a little befor" -> "befor" seems cut off or misspelled.
+Line 7: "we are over. It is very cool today -"
+Line 8: "nothing to speak about - xxx"
+
+Let's look at the name at the top again. "Loving thoughts from Rosla". The last letter looks like an 'a' or an 'e'. Probably "Rosalie" or just "Rosa" with an initial. It looks like "Rosaly" or "Rosal". I will write "Rosaly". Actually, looking really close, it looks like "Rosella" or "Rosale". Let's go with "Rosaly" based on the loop of the tail. Wait, looking at crop 1, it looks like "Loving thoughts from Rosla".
+
+Let's look at the address again. "Miss Clara Hyde". "317 W 45th St". "New York".
+
+Okay, ready to generate the raw text.
+</think>
+
+Loving thoughts from Rosla
+POST CAR
+BRITISH MADE
+
+Correspondence
+We are fairly on our way. The ship and the room satisfactory. We left promptly in time and will kee stoppy at Cherbourg this eve - may when this mit get mailed. Will go out with us and you will get a little befor we are over. It is very cool today - nothing to speak about - xxx
+
+Address
+Miss Clara Hyde
+317 W 45th St
+New York
+
+Portugal — Vianna do Castelo Costumes portuguezes

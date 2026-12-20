@@ -1,0 +1,518 @@
+The user wants a transcription of the document provided in the image.
+I need to follow specific guidelines:
+- Transcribe exactly what is seen, preserving spelling and punctuation.
+- Use plain text, no markdown.
+- Include headers and addresses.
+- Handle layout (columns) by reading logically (usually left column, then right column).
+- Transcribe handwritten signature at the end.
+
+**Step 1: Analyze the document structure.**
+It's a letter on letterhead.
+- Top header: Latin motto, Organization name ("International Woman Suffrage Alliance").
+- Officers listed below the title (President, Vice-Presidents, Secretaries, Treasurer) with addresses.
+- Left column: "AFFILIATED ASSOCIATIONS" list by country.
+- Right column: Date, Recipient address, Salutation ("My dear Miss Peck:"), Body of the letter, Closing ("Yours cordially," + Signature).
+- Bottom left: "AFFILIATED COMMITTEES" (starts at bottom left).
+
+**Step 2: Transcription - Section by Section.**
+
+**Header:**
+"In NECESSARIIS UNITAS, IN DUBIIS LIBERTAS, IN OMNIBUS CARITAS."
+International Woman Suffrage Alliance
+
+**Officers List:**
+PRESIDENT, CARRIE CHAPMAN CATT,
+2 WEST 86TH STREET, NEW YORK, U.S.A.
+
+SECRETARIES, MARTINA KRAMERS,
+92 KRUISKADE, ROTTERDAM, HOLLAND.
+ANNA LINDEMANN.
+DEGERLOCH, STUTTGART, GERMANY
+SIGNE BERGMAN,
+10A ARSENALSGATAN, STOCKHOLM, SWEDEN.
+
+1ST VICE-PRESIDENT, MILLICENT FAWCETT, LL.D.
+2 GOWER STREET, LONDON, ENGLAND.
+
+2ND VICE-PRESIDENT, ANNIE FURUHJELM,
+HELSINGFORS, FINLAND.
+
+TREASURER, ADELA STANTON COIT, 30 HYDE PARK GATE, LONDON, ENGLAND.
+
+**Left Column (Affiliated Associations):**
+AFFILIATED ASSOCIATIONS.
+Australia:
+Women's Political Association,
+President : MISS VIDA GOLDSTEIN.
+Whitehall, Bank Place, Melbourne.
+Belgium :
+President : Mme. DR. JULIE GILAIN,
+39 Rue Charles Martel, Brussels.
+Bulgaria:
+Woman's Rights Alliance.
+President : Mme. I. MALINOFF
+Uliza Graf-Ignatieff II, Sofia.
+Canada:
+Dominion Woman Suffrage Association.
+President : DR. AUGUSTA STOWE GULLEN,
+461 Spadina Avenue, Toronto.
+Denmark:
+Danske Kvindeforeningers Valgretsforbund.
+President : FRU LOUISE NORLUND,
+28 Ahlefeldtsgade, Copenhagen,
+Finland:
+Finsk Kvinnosaksforbundet Unionem.
+President : ANNIE FURUHJELM,
+Helsingfors.
+France:
+President : Mme. DR. JEANNE E. SCHMAHL,
+41 Rue Gazan, Paris,
+Germany:
+Deutscher Verband für Frauenstimmrecht.
+President : DR. JUR. ANITA AUGSPURG,
+Huglfing, Oberbayern.
+Great Britain :
+Union of Woman Suffrage Societies,
+President : Mrs. MILLICENT FAWCETT,
+2 Gower Street, London.
+Hungary:
+Feministak Egyesulete.
+President : Fräulein VILMA GLÜCKLICH,
+VI Kemnitzer-u-19, Budapest.
+Italy:
+Comitato Nazionale per il Voto Alla Donna.
+President : SIGNORA GIACENTA MARTINI,
+Piazza Pilotta 5, Rome.
+Netherlands:
+Vereeniging voor Vrouwenkiesrecht.
+President : DR. ALETTA JACOBS,
+Tesselschadestraat, Amsterdam.
+Norway:
+Landskvindestemmeretsforeningen.
+President : Fru F. M. QVAM,
+Gjevan per Stenkjaer.
+Russia :
+Union of Defenders of Women's Rights.
+Secretary : Mme. MARIE TSCHEKOFF,
+Rue Nikolaevskaia, Maison 84, log 9, St. Petersburg.
+Servia :
+President : Mrs. SAVKA SUBBOTITCH,
+17 Brancova ouliza, Belgrade.
+South Africa:
+Cape Colony : Women's Enfranchisement League.
+President : Mrs. IRENE ASHBY MACFADYEN
+LUNDERSTON, Plumstead.
+Natal; Women's Suffrage League.
+President : Mrs. OONA ANKETILL,
+160 Bellevue Road, Durban.
+Sweden:
+Landsföreningen för Kvinnans Politiska Rösträtt,
+President : DR. LYDIA WAHLSTRÖM,
+22 Johannesgatan, Stockholm.
+Switzerland :
+Verband für Frauenstimmrecht.
+President : M. M. de Morsier, Deputy,
+Geneva.
+The United States :
+National-American Woman Suffrage Association.
+President : REV. ANNA H. SHAW,
+Moylan, Penn,
+
+**Right Column / Letter Content:**
+Date: February 6, 1911.
+Recipient Address:
+Miss Mary Gray Peck,
+R.D. No.2
+Geneva, N.Y.
+
+Salutation: My dear Miss Peck:
+
+Body Paragraph 1:
+In the "WOMAN'S JOURNAL" of next week there will be a statement concerning boarding houses, hotels and steamers, and this is the best I can do in the way of information.
+
+Body Paragraph 2:
+I am expecting to sail on March 31st. I have made my application for space on the North German Lloyd, but if I fail there I shall try for a steamer sailing the same date on the Hamburg-American line. Miss Hay is going with me. Do you want to go as early as that? It would be a great pleasure to have you go with us. I do not suppose you would enjoy staying in Stockholm so long, but if not you could remain in Germany, as I think you wanted to be there a while anyway.
+
+Body Paragraph 3:
+I have written to ask Mrs. Potter to stay with me when she is in New York about the 1st of March. I hope I shall catch her. I presume she wil[?] not care to go until later in the season,-but there is one advantage, you do get the winter rates in the month of March, and that is something. I think it is important that you should engage your passage soon, as I find the places are largely taken on all the lines, and the best and cheapest rooms go first.
+
+Body Paragraph 4:
+I have sent your name again to Miss Shaw to-day, together with other names in hand, as a candidate for a delegateship. Will you tell me as soon as you can whether you will positively go or not, and also tell me if you would like me to engage steamer passage for you.
+
+Closing: Yours cordially,
+[Signature] Carrie Chapman Catt
+
+**Bottom Left:**
+AFFILIATED COMMITTEES.
+Austria :
+FRAU E. VON FURTH,
+VIII. Reichsratsgasse, Vienna.
+Bohemia :
+MISS M. STEPANKOVA,
+23 Vsehrdova, Prague III.
+
+**Review against constraints:**
+- Plain text only.
+- No markdown.
+- Exact spelling (e.g., "Willem" vs "William", "Guer" vs "Gure" etc. - though here it looks fairly standard English/German mixed).
+- Watch out for abbreviations (e.g., "N.Y.", "Dr.", "Mrs."). The prompt says "Do not expand abbreviations". I will keep them as seen.
+- Handwritten signature needs to be transcribed. It clearly says "Carrie Chapman Catt". Wait, looking closely at the cursive... "Carrie Chapman Catt". It's a bit scribbly but recognizable.
+- Check for line breaks. The prompt says "Preserve line breaks as they appear". This applies to the text block. Since it's a single page image, I will just write out the text flowing naturally but respect paragraph breaks.
+- Note on "North German Lloyd": In the image it's split across lines "German Lloyd,". I will join words. "German Lloyd". Actually, looking at the image, "North Ger-man Lloyd" isn't split, but "Ger-man" might be "steam-er sailing the same date". Let's look closer. "made my application for space on the North German Lloyd, but if I fail there I shall try for a steam-er sailing". So "steam-er" has a hyphen. I should probably include that hyphen if it's an actual line break in the middle of a word, or just correct it to "steamer"? The prompt says "When words break across lines... write the complete word on the first line". However, this looks like a typo or a soft hyphen in the typeset text itself because the letters "er" are on the next line. Wait, let me look at the image again very carefully.
+Line: "...try for a steam-"
+Next line: "-er sailing..."
+So it's "steam-er". I will transcribe it as "steam-er" if the hyphen exists, or just "steamer" if it's a line break. It looks like a hyphenated word split across the line due to justification. Standard practice for these prompts usually implies joining the word unless it's a distinct abbreviation. But strict adherence says "transcribe exactly as written". If there is a hyphen visually separating the word across lines, I will put the hyphen. Wait, the instruction says "When words break across pages, transcribe the word on the first page. When words break across lines on the same page, write the complete word on the first line". This refers to typographical justification marks often represented as 'soft hyphens' or simply the visual break. If I look at "steam-", the hyphen is visible. But the instruction "write the complete word on the first line" suggests re-assembling the word without the break mark if possible, or just treating it as one word. Let's look at "sailing". No break. "to-go"? No. "as-soon"? No.
+Actually, looking at "steam-", there is a dash. And "er" is on the next line. I will write "steamer" to avoid confusion, or "steam-er" if the hyphen is part of the word itself. The instruction "write the complete word on the first line" usually means "Steamer".
+Let's check "WOMAN'S JOURNAL". The apostrophe is visible.
+"Miss Hay" -> "Miss Hay"
+"Stockholm" -> "Stockholm"
+"Hamburg-American" -> "Hamburg-American"
+"North German Lloyd" -> "North German Lloyd"
+"Penn," -> "Penn,"
+"March 31st." -> "March 31st." (looks like 31st)
+"R.D. No.2" -> "R.D. No.2"
+"30 HYDE PARK GATE" -> "30 HYDE PARK GATE"
+"10A ARSENALSGATAN" -> "10A ARSENALSGATAN"
+
+Let's refine the "steam-er" part.
+Text: "...try for a steam- / -er sailing..."
+Instruction: "When words break across lines on the same page, write the complete word on the first line".
+This implies: "...try for a steamer sailing..." (joining the parts).
+
+Let's look at "wil l not". "presume she wil[l?] not". It looks like "wil" then maybe a tiny smudge or 'l'. "will" makes more sense contextually. "she will not".
+Let's look at "log 9". "Maison 84, log 9".
+Let's look at "QVAM". Capitalized.
+Let's look at "Glücklichen"? No, "GLÜCKLICH". "Vienna" vs "Budapest".
+"Austria" section is at the bottom.
+
+Okay, let's proceed with transcription.
+
+**Drafting the content:**
+"In NECESSARIIS UNITAS, IN DUBIIS LIBERTAS, IN OMNIBUS CARITAS."
+International Woman Suffrage Alliance
+
+PRESIDENT, CARRIE CHAPMAN CATT,
+2 WEST 86TH STREET, NEW YORK, U.S.A.
+
+SECRETARIES, MARTINA KRAMERS,
+92 KRUISKADE, ROTTERDAM, HOLLAND.
+ANNA LINDEMANN.
+DEGERLOCH, STUTTGART, GERMANY
+SIGNE BERGMAN,
+10A ARSENALSGATAN, STOCKHOLM, SWEDEN.
+
+1ST VICE-PRESIDENT, MILLICENT FAWCETT, LL.D.
+2 GOWER STREET, LONDON, ENGLAND.
+
+2ND VICE-PRESIDENT, ANNIE FURUHJELM,
+HELSINGFORS, FINLAND.
+
+TREASURER, ADELA STANTON COIT, 30 HYDE PARK GATE, LONDON, ENGLAND.
+
+AFFILIATED ASSOCIATIONS.
+February 6, 1911.
+
+Australia:
+Women's Political Association,
+President : MISS VIDA GOLDSTEIN.
+Whitehall, Bank Place, Melbourne.
+Belgium :
+President : Mme. DR. JULIE GILAIN,
+39 Rue Charles Martel, Brussels.
+Bulgaria:
+Woman's Rights Alliance.
+President : Mme. I. MALINOFF
+Uliza Graf-Ignatieff II, Sofia.
+Canada:
+Dominion Woman Suffrage Association.
+President : DR. AUGUSTA STOWE GULLEN,
+461 Spadina Avenue, Toronto.
+Denmark:
+Danske Kvindeforeningers Valgretsforbund.
+President : FRU LOUISE NORLUND,
+28 Ahlefeldtsgade, Copenhagen,
+Finland:
+Finsk Kvinnosaksforbundet Unionem.
+President : ANNIE FURUHJELM,
+Helsingfors.
+France:
+President : Mme. DR. JEANNE E. SCHMAHL,
+41 Rue Gazan, Paris,
+Germany:
+Deutscher Verband für Frauenstimmrecht.
+President : DR. JUR. ANITA AUGSPURG,
+Huglfing, Oberbayern.
+Great Britain :
+Union of Woman Suffrage Societies,
+President : Mrs. MILLICENT FAWCETT,
+2 Gower Street, London.
+Hungary:
+Feministak Egyesulete.
+President : Fräulein VILMA GLÜCKLICH,
+VI Kemnitzer-u-19, Budapest.
+Italy:
+Comitato Nazionale per il Voto Alla Donna.
+President : SIGNORA GIACENTA MARTINI,
+Piazza Pilotta 5, Rome.
+Netherlands:
+Vereeniging voor Vrouwenkiesrecht.
+President : DR. ALETTA JACOBS,
+Tesselschadestraat, Amsterdam.
+Norway:
+Landskvindestemmeretsforeningen.
+President : Fru F. M. QVAM,
+Gjevran per Stenkjaer.
+Russia :
+Union of Defenders of Women's Rights.
+Secretary : Mme. MARIE TSCHEKOFF,
+Rue Nikolaevskaia, Maison 84, log 9, St. Petersburg.
+Servia :
+President : Mrs. SAVKA SUBBOTITCH,
+17 Brancova ouliza, Belgrade.
+South Africa:
+Cape Colony : Women's Enfranchisement League.
+President : Mrs. IRENE ASHBY MACFADYEN
+LUNDERSTON, Plumstead.
+Natal ; Women's Suffrage League.
+President : Mrs. OONA ANKETILL,
+160 Bellevue Road, Durban.
+Sweden:
+Landsföreningen för Kvinnans Politiska Rösträtt,
+President : DR. LYDIA WAHLSTRÖM,
+22 Johannesgatan, Stockholm.
+Switzerland :
+Verband für Frauenstimmrecht.
+President : M. M. de Morsier, Deputy,
+Geneva.
+The United States :
+National-American Woman Suffrage Association.
+President : REV. ANNA H. SHAW,
+Moylan, Penn,
+
+Miss Mary Gray Peck,
+R.D. No.2
+Geneva, N.Y.
+
+My dear Miss Peck:
+
+In the "WOMAN'S JOURNAL" of next week there will be a statement concerning boarding houses, hotels and steamers, and this is the best I can do in the way of information.
+
+I am expecting to sail on March 31st. I have made my application for space on the North German Lloyd, but if I fail there I shall try for a steamer sailing the same date on the Hamburg-American line. Miss Hay is going with me. Do you want to go as early as that? It would be a great pleasure to have you go with us. I do not suppose you would enjoy staying in Stockholm so long, but if not you could remain in Germany, as I think you wanted to be there a while anyway.
+
+I have written to ask Mrs. Potter to stay with me when she is in New York about the 1st of March. I hope I shall catch her. I presume she will not care to go until later in the season, - but there is one advantage, you do get the winter rates in the month of March, and that is something. I think it is important that you should engage your passage soon, as I find the places are largely taken on all the lines, and the best and cheapest rooms go first.
+
+I have sent your name again to Miss Shaw today, together with other names in hand, as a candidate for a delegateship. Will you tell me as soon as you can whether you will positively go or not, and also tell me if you would like me to engage steamer passage for you.
+
+Yours cordially,
+Carrie Chapman Catt
+
+AFFILIATED COMMITTEES.
+Austria :
+FRAU E. VON FURTH,
+VIII. Reichsratsgasse, Vienna.
+Bohemia :
+MISS M. STEPANKOVA,
+23 Vsehrdova, Prague III.
+
+One final check on "will". The text is "she wil[l?] not". It looks like a faint vertical bar. Given context, "will". I'll write "will".
+Check "tomorrow" or "today"? "to-day". Yes, hyphenated in text.
+"1st of March".
+"Steamer". In second paragraph: "try for a steam- er sailing" -> "steamer".
+Also "to-day" in 4th paragraph.
+
+Wait, "to-day" is spelled "to-day" in the fourth paragraph ("to-day, together").
+In the address it is "N.Y.".
+"Miss Hay" -> capitalized? "Miss Hay".
+"Lloyd," -> "Lloyd,"
+"Hamburg-American" -> "Hamburg-American".
+"Gulfing" -> "Huglfing".
+"Gievran" -> "Gjevran".
+
+Looks good. I will format the output as plain text, matching the flow of the document. I'll place the Affiliated Associations on the left and the letter body on the right in terms of logical ordering, but since it's a two-column layout, typically transcription reads top-to-bottom, left-to-right.
+However, for letterheads, the address (recipient) is usually read after the date. The date is near the top right.
+Structure:
+Header info
+List of officers
+Then "AFFILIATED ASSOCIATIONS" starts on left.
+Date and recipient start on right/middle.
+Letter body follows.
+Bottom left: "AFFILIATED COMMITTEES".
+
+Reading order logic:
+1. Header motto
+2. Org Name
+3. President/CAT address
+4. Secretaries/Kramers address
+5. 1st VP/Fawcett address
+6. 2nd VP/Furuhjelm address
+7. Treasurer/Coit address
+8. Affiliated Associations (Left Col) - this starts at "Australia".
+9. Date/Recipient (Right Col, middle)
+10. Letter Body (Right Col)
+11. Affiliated Committees (Left Col, bottom)
+
+This is a valid "logical reading order". I will follow this sequence.
+
+Double checking "Steam-er" split.
+Text: "try for a steam- [newline] -er sailing"
+If I strictly follow "write the complete word on the first line", it becomes "...try for a steamer sailing...".
+Wait, actually, looking at the image, there is a visible hyphen after "steam". The hyphen is at the end of the line. Then "er" starts the new line.
+So the word is split. "Write the complete word on the first line". So "steamer".
+
+One tricky bit: "Gjevran per Stenkjaer." Is it Gjevran? Or Geveran? Looks like 'Gjevran'.
+"Mme. DR."
+"FRU" (capitalized).
+"Fräulein".
+"REV."
+
+Sign: "Carrie Chapman Catt". It's cursive. C-a-r-r-i-e C-h-a-p-m-a-n C-a-t-t.
+Wait, let's look at the signature again.
+First name: "Carrie".
+Middle/Last: "Chapman Catt".
+Actually, the last name "Catt" is clear.
+The middle name part "Chapman" is a bit loop-y. It looks like "Chapman".
+Wait, could it be "Carrie Chapman Catt"? Yes.
+
+Let's double check "Miss Hay".
+"Miss Hay is going with me."
+
+Check "R.D. No.2".
+"R.D. No.2"
+"Geneva, N.Y."
+
+Check "WOMAN'S JOURNAL". Double quotes around WOMAN'S JOURNAL? In image, yes: In the "WOMAN'S JOURNAL" of next week.
+
+Check punctuation in Affiliated Associations.
+Colon after Country? Yes, "Australia:".
+Comma after association name? Yes, "Women's Political Association,".
+Space before colon? Sometimes yes. "President : MISS". Yes, space before colon.
+I will preserve spaces before colons where they appear.
+
+Ready to generate.
+</think>
+
+IN NECESSARIIS UNITAS, IN DUBIIS LIBERTAS, IN OMNIBUS CARITAS.
+International Woman Suffrage Alliance
+
+PRESIDENT, CARRIE CHAPMAN CATT,
+2 WEST 86TH STREET, NEW YORK, U.S.A.
+
+SECRETARIES, MARTINA KRAMERS,
+92 KRUISKADE, ROTTERDAM, HOLLAND.
+ANNA LINDEMANN.
+DEGERLOCH, STUTTGART, GERMANY
+SIGNE BERGMAN,
+10A ARSENALSGATAN, STOCKHOLM, SWEDEN.
+
+1ST VICE-PRESIDENT, MILLICENT FAWCETT, LL.D.
+2 GOWER STREET, LONDON, ENGLAND.
+
+2ND VICE-PRESIDENT, ANNIE FURUHJELM,
+HELSINGFORS, FINLAND.
+
+TREASURER, ADELA STANTON COIT, 30 HYDE PARK GATE, LONDON, ENGLAND.
+
+February 6, 1911.
+
+Miss Mary Gray Peck,
+R.D. No.2
+Geneva, N.Y.
+
+My dear Miss Peck:
+
+In the "WOMAN'S JOURNAL" of next week there will be a statement concerning boarding houses, hotels and steamers, and this is the best I can do in the way of information.
+
+I am expecting to sail on March 31st. I have made my application for space on the North German Lloyd, but if I fail there I shall try for a steamer sailing the same date on the Hamburg-American line. Miss Hay is going with me. Do you want to go as early as that? It would be a great pleasure to have you go with us. I do not suppose you would enjoy staying in Stockholm so long, but if not you could remain in Germany, as I think you wanted to be there a while anyway.
+
+I have written to ask Mrs. Potter to stay with me when she is in New York about the 1st of March. I hope I shall catch her. I presume she will not care to go until later in the season,-but there is one advantage, you do get the winter rates in the month of March, and that is something. I think it is important that you should engage your passage soon, as I find the places are largely taken on all the lines, and the best and cheapest rooms go first.
+
+I have sent your name again to Miss Shaw today, together with other names in hand, as a candidate for a delegateship. Will you tell me as soon as you can whether you will positively go or not, and also tell me if you would like me to engage steamer passage for you.
+
+Yours cordially,
+Carrie Chapman Catt
+
+AFFILIATED ASSOCIATIONS.
+Australia:
+Women's Political Association,
+President : MISS VIDA GOLDSTEIN.
+Whitehall, Bank Place, Melbourne.
+Belgium :
+President : Mme. DR. JULIE GILAIN,
+39 Rue Charles Martel, Brussels.
+Bulgaria:
+Woman's Rights Alliance.
+President : Mme. I. MALINOFF
+Uliza Graf-Ignatieff II, Sofia.
+Canada:
+Dominion Woman Suffrage Association.
+President : DR. AUGUSTA STOWE GULLEN,
+461 Spadina Avenue, Toronto.
+Denmark:
+Danske Kvindeforeningers Valgretsforbund.
+President : FRU LOUISE NORLUND,
+28 Ahlefeldtsgade, Copenhagen,
+Finland:
+Finsk Kvinnosaksforbundet Unionem.
+President : ANNIE FURUHJELM,
+Helsingfors.
+France:
+President : Mme. DR. JEANNE E. SCHMAHL,
+41 Rue Gazan, Paris,
+Germany:
+Deutscher Verband für Frauenstimmrecht.
+President : DR. JUR. ANITA AUGSPURG,
+Huglfing, Oberbayern.
+Great Britain :
+Union of Woman Suffrage Societies,
+President : Mrs. MILLICENT FAWCETT,
+2 Gower Street, London.
+Hungary:
+Feministak Egyesulete.
+President : Fräulein VILMA GLÜCKLICH,
+VI Kemnitzer-u-19, Budapest.
+Italy:
+Comitato Nazionale per il Voto Alla Donna.
+President : SIGNORA GIACENTA MARTINI,
+Piazza Pilotta 5, Rome.
+Netherlands:
+Vereeniging voor Vrouwenkiesrecht.
+President : DR. ALETTA JACOBS,
+Tesselschadestraat, Amsterdam.
+Norway:
+Landskvindestemmeretsforeningen.
+President : Fru F. M. QVAM,
+Gjevran per Stenkjaer.
+Russia :
+Union of Defenders of Women's Rights.
+Secretary : Mme. MARIE TSCHEKOFF,
+Rue Nikolaevskaia, Maison 84, log 9, St. Petersburg.
+Servia :
+President : Mrs. SAVKA SUBBOTITCH,
+17 Brancova ouliza, Belgrade.
+South Africa:
+Cape Colony : Women's Enfranchisement League.
+President : Mrs. IRENE ASHBY MACFADYEN
+LUNDERSTON, Plumstead.
+Natal ; Women's Suffrage League.
+President : Mrs. OONA ANKETILL,
+160 Bellevue Road, Durban.
+Sweden:
+Landsföreningen för Kvinnans Politiska Rösträtt,
+President : DR. LYDIA WAHLSTRÖM,
+22 Johannesgatan, Stockholm.
+Switzerland :
+Verband für Frauenstimmrecht.
+President : M. M. de Morsier, Deputy,
+Geneva.
+The United States :
+National-American Woman Suffrage Association.
+President : REV. ANNA H. SHAW,
+Moylan, Penn,
+
+AFFILIATED COMMITTEES.
+Austria :
+FRAU E. VON FURTH,
+VIII. Reichsratsgasse, Vienna.
+Bohemia :
+MISS M. STEPANKOVA,
+23 Vsehrdova, Prague III.

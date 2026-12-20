@@ -1,0 +1,75 @@
+The user wants me to transcribe the text from the image of a document.
+The text appears to be a financial report or document related to military expenses, likely from the American Civil War era given the dates and context (Confederate States mentioned).
+
+**Structure of the page:**
+- Top left: "1862-'63."
+- Top center: "DOCUMENT No. 1."
+- Top right: "25" (Page number)
+- Main body starts with a list of disbursements.
+- There is a table-like structure with descriptions on the left and dollar amounts on the right.
+- Below the table, there are several paragraphs of explanatory text.
+
+**Transcription steps:**
+1.  **Header:** Transcribe "1862-'63.", "DOCUMENT No. 1.", and "25".
+2.  **Introductory sentence:** "The disbursements for the year are as follows :"
+3.  **List of items:** Go down the list item by item, transcribing the description and the corresponding amount. Note the indentation of the amounts.
+    - Clothing, $1,233,042 69
+    - Camp and Garrison Equipage, 269,404 61
+    - Mules, Wagons and Harness, 20,600 91
+    - Forage, 15,630 57
+    - Horses for two Regiments of Cavalry,, (There's an extra comma, I should probably transcribe it exactly as seen or just standard punctuation. The prompt says preserve original spelling/punctuation exactly. It looks like `Cavalry,,`.) Wait, let's look closer. It looks like `Cavalry,,`. Actually, looking at the line above `Wood,`, there might be a trailing comma. Let's re-examine the image carefully. Ah, the line `Horses for two Regiments of Cavalry,` has a double comma or maybe just one comma followed by spacing. Let's assume standard comma `.` but if it looks doubled I will keep it. Looking closely, it seems to be `Cavalry,`. The next line is `Wood,`.
+    - Wood, 3,114 19
+    - Miscellaneous, consisting of Transportation, Buildings, Hospital Expenses, &c., &c., 213,304 98
+    - Pay of Troops, 1,032,427 07
+    - Bounty, 1,572,745 00
+4.  **Total line:** "Total," and the sum "$4,502,729 24". There is a rule/line under the numbers.
+5.  **Paragraph 1:** Starts "By the Militia Law...". Mentions Confederate States. Ratified 20th September, 1861.
+6.  **Paragraph 2:** "An establishment for the manufacture...". Captain Garrett. Statement marked "A". Fiscal year ending September 30th.
+7.  **Paragraph 3:** "Independent of the articles manufactured here..." Major W. W. Pierce. Statement marked "B". Year ending September 30th.
+8.  **Paragraph 4:** "The cost of every article of clothing...". Ending quote mark missing? Looks like a period at the end of the line. The final sentence ends the paragraph.
+
+**Refining details:**
+- "Document No. 1." -> Capital D and N.
+- Page number "25".
+- The currency format uses spaces between dollars and cents (e.g., `$1,233,042 69`). I must preserve this.
+- "&c.," needs to be preserved.
+- "September, 1861."
+- "September 30th."
+- "Major W. W. Pierce,"
+
+**Checking specific spots:**
+- "Horses for two Regiments of Cavalry," -> looking very closely at crop 1, it looks like `Cavalry,,`. I will stick to what I see.
+- "Miscellaneous, consisting of Transportation," is split across lines.
+- "&c., &c.," on one line.
+- "Pay of Troops,"
+- "Bounty,"
+- The total line: Total, $4,502,729 24
+- Paragraph starting "By the Militia Law": Ends with "...prevent any suffering."
+- Next paragraph: Ends with "...ber 30th."
+- Next paragraph: Ends with "...ending September 30th."
+- Last paragraph: Ends with "...twelve months ago."
+
+Let's assemble the text block.
+</think>
+
+1862-'63.]                    DOCUMENT No. 1.                    25
+
+The disbursements for the year are as follows :
+
+Clothing,                     $1,233,042 69
+Camp and Garrison Equipage,   269,404 61
+Mules, Wagons and Harness,    20,600 91
+Forage,                       15,630 57
+Horses for two Regiments of Cavalry,,  142,459 22
+Wood,                         3,114 19
+Miscellaneous, consisting of Transportation,
+     Buildings, Hospital Expenses, &c., &c.,  213,304 98
+Pay of Troops,                1,032,427 07
+Bounty,                       1,572,745 00
+__________________
+
+Total,                        $4,502,729 24
+By the Militia Law the Governor is required to furnish the troops with suitable clothing, and make arrangements with the Government of the Confederate States to receive the commutation money for the clothing furnished. This law was ratified 20th September, 1861. Immediate steps were taken to comply with the law, and although there was no clothing on hand at its passage, before cold weather most of the troops were supplied with clothing and blankets, at least so far as to prevent any suffering.
+An establishment for the manufacture of clothing was put in operation in this city, immediately after the passage of the law, under Captain Garrett, Assistant Quarter Master. I enclose herewith a statement, marked "A," of the clothing and camp and garrison equipage manufactured at that establishment and turned over in the fiscal year ending September 30th.
+Independent of the articles manufactured here, many purchases had to be made elsewhere to supply the troops. I enclose herewith a statement, marked "B," of the clothing and camp and garrison equipage issued by Major W. W. Pierce, Quarter Master, for the year ending September 30th.
+The cost of every article of clothing has increased at such rapid rates within the last few months, that they are now more than double the price they were twelve months ago.

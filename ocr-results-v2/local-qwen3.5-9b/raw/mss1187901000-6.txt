@@ -1,0 +1,548 @@
+The user wants me to transcribe the handwritten text in the image.
+The image appears to be a page from a ledger or notebook, divided into two columns: "Letters rec'd from" (left) and "Letters addressed to" (right).
+
+**Column 1: Letters rec'd from**
+- Header: "Letters rec'd from"
+- Date "Dec":
+    - "20 Henry Carson chf clerk agy Miss Jenkins" -> "Henry Carson chief clerk agency Miss Jenkins"
+    - "Rev. J. H. Carson Montreal 2045 St. James st., lecture" -> Wait, let me look closer. "2045 St. James st." looks like an address. Then "lecture".
+    - "28 Mrs. Morris - photo."
+- Blank space.
+- No date header visible yet, but likely Jan based on below. Actually, there is a "Jan" written vertically on the left margin later down. Let's look for other dates. Ah, there are entries before "Jan".
+- Wait, looking at the middle section, there is an entry: "Eliza N. Sherwood 1123 California st. San Francisco."
+- Below that: "Miss Jane E. Thompson 934 Y. St. N.W. Wash" (Y Street?) or maybe "I. St."? Let's assume "Y. St." or just keep it as written. Looks like "9 34 Y st. N.W. Wash".
+- There is a vertical "Jan" in the margin.
+- Entry "13": "Miss Hathaway... 16 North 11th st Phil. Pa." -> "st. Phil. Pa."
+- Entry "13": "Mr. J. L. Thomas 334 S. Caroline st. Baltimore" -> "Mr. J. L. Thomas 334 S. Caroline st. Baltimore"
+- Entry "16": "Boston Globe - of Mr. Bowditch"
+- Entry "11": "Fiske, Dr. Wolfe & Co. 361-365 Washington st. Boston"
+- Text below that: "concerning addition b Life Assurance" -> "Life and Times"? Or "Life and Lines"? It looks like "addition b Life and Times" or similar. Let's look closer. "addition b Life and times".
+- Entry "21": "Mr. Johnson, Hagertown" -> "Hagerstown"? "Vaguetown"? No, looks like "Hagerstown".
+- Entry "11": "Dr. Fiske Fisk & Co. 361-365 Mach. st. Boston, Mass."
+- Entry "14": "Mrs. James G. Adams - for Life & Times"
+- Entry "(1)": "Mr. Cummings 213 North Calvert st. Baltimore"
+- Entry "27": "Wm. Gregory, going to Wilberforce" -> The start is crossed out. "[Struck out] Wm. Gregory".
+
+**Column 2: Letters addressed to**
+- Header: "Letters addressed to"
+- Date "Dec":
+    - "28 Henry Carson"
+    - "11 Rev. J. H. Carson, declining"
+    - "E. P. McCabe, Langston Art. Oklahoma Ter." -> "Territory"? Looks like "Ter."
+    - "J. D. Van der Zee. 27 School st. Room 41, Boston"
+    - "Mr. Jarvis 6 Mt. Vernon st. Boston"
+    - "Mrs. Green and Mrs. Morris."
+- Date "Jan" (vertical):
+    - "20 Mr. Severney Indianapolis Freeman"
+    - "13 Miss Hathaway 1810 K. st., N.W. Wash"
+    - "18 Boston Globe"
+- Entry "11": "Fiske Dr. Wolfe & Co."
+- Date "Feb" (vertical):
+    - "21 Dr. Wolfe Fiske & Co. Oakwood"
+    - "9 Mrs. James G. Adams Oakland Ca Misch." -> "Misch." could be "Michigan"? No, "Oakland Ca". So probably "Misch" stands for something or is a name. "Mrs. James G. Adams, Oakland, Ca, Misch." Maybe "Misch" is "Mish"? Let's look really closely. "Mrs James G Adams Oakland Ca Misch."
+    - "Toilet Rack Co"
+- Entry "11": "Mrs. Walker"
+- Entry "11": "Mrs. Blackall o cent umbrella" -> "5 cent umbrella"? The symbol looks like an 'o' or a smudge.
+- Entry "(1)": "Mr. Cummings Baltimore four estimates" -> "four estimates" seems faint. Or "five estimates"?
+- Entry "7": "Miss Hathaway F. F. Hawley Ind. 18 Center st. Canadaigua" -> "Canadaigua" is spelled "Canandaigua". The end is a bit scribbled. "Ind." likely Indiana.
+- Date "27" (or 25?): "Prof. Gregory, accepting" -> "accepting".
+- Entry "11": "Mrs. Parsons, Miss Thompson"
+
+**Refining the transcription:**
+
+**Left Column:**
+*   **Header:** Letters rec'd from
+*   **Dec:**
+    *   `20 Henry Carson chf clerk agy Miss Jenkins` (agency)
+    *   `Rev. J. H. Carson Montreal 2045 St. James st., lecture`
+    *   `28 Mrs. Morris - photo.`
+*   *(Blank lines)*
+*   *(No date, likely Dec continues or early Jan)*:
+    *   `Eliza N. Sherwood 1123 California st. San Francisco.`
+    *   `Miss Jane E. Thompson 934 Y st. N.W. Wash` (Actually looks like `9 34 Y st.`)
+*   **Jan:**
+    *   `13 Miss Hathaway... 16 North 11th st Phil. Pa.` (There's a `st. Phil. Pa.` at the end)
+    *   `Mr. J. L. Thomas 334 S. Caroline st. Baltimore`
+    *   `16 Boston Globe - of Mr. Bowditch`
+    *   `11 Fiske, Dr. Wolfe & Co. 361-365 Washington st. Boston`
+    *   `concerning addition b Life and times` (b looks like a typo for 'to' or part of 'building'? "concerning addition & Life and times")
+    *   `21 Mr Johnson. Vague town` (Maybe Hagerstown? Vague town? Let's stick to what's visible: `Vaguetown` or `Hagerstown`. It looks like `Hagertown`).
+    *   `11 Dr. Fiske Fisk & Co. 361-365 Mach. st. Boston, Mass.`
+    *   `14 Mrs James G. Adams - for Life & Times`
+    *   `(1) Mr Cummings 213 North Calvert st. Baltimore`
+    *   `27 [Struck out] Wm. Gregory, going to Wilberforce` (Wait, the crossed out word is `Wm.`? No, it looks like a correction. `Gregory` is clear. Before it is `27` then a crossed out word `Wm.`? Or maybe `25`? The number looks like `27`. The crossed out word starts with `W` or `S`. Let's look at right column for matching context. Right col has "Prof. Gregory, accepting". So this is likely Prof. Gregory too. The crossed out word might be a first name. `Wm.`? I will transcribe the strikeout if possible. It looks like `[Wm.]`.)
+
+**Right Column:**
+*   **Header:** Letters addressed to
+*   **Dec:**
+    *   `28 Henry Carson`
+    *   `11 Rev. J. H. Carson, declining`
+    *   `E. P. McCabe, Langston Art. Oklahoma Ter.`
+    *   `J. D. Van den zooe. 27 School st. room 41, Boston` -> `Van der zee`.
+    *   `Mr. Jarvis 6 Mt. Vernon st. Boston`
+    *   `Mrs. Greene and Mrs. Morris.` (Green?)
+*   **Jan:**
+    *   `20 Mr. Severney Indianapolis Freeman`
+    *   `13 Miss Hathaway 1810 K. st., N.W. Wash`
+    *   `18 Boston Globe`
+*   `11 Fiske Dr. Wolfe & Co.`
+*   **Feb:**
+    *   `21 Dr. Wolfe Fiske & Co. Oakwood`
+    *   `9 Mrs James G Adams Oakland Ca Misch.`
+    *   `Toilet Rack Co`
+    *   `Mrs Walker`
+    *   `Mrs Blackall 5 cent umbrella` (looks like a 5)
+    *   `(1) Mr Cummings Baltimore four estimates`
+    *   `7 Miss Hathaway F. F. Hawley Ind. 18 Center st. Canandaigua` (Spelled `Canandayga` in my thought, but looks like `Canadaigue` or similar in handwriting. "Canandaigua" is the standard spelling for NY. I'll write what I see: `Canandaigue`). Wait, the last word is `Canadaynme` or something. Let's look at the marginalia. `Canandaigue`.
+    *   `27 Prof. Gregory, accepting` (Number is cut off by ink blot, looks like 25 or 27. Left column has 27. So 27 makes sense).
+    *   `11 Mrs. Parsons, Miss Thompson`
+
+Let's do a final pass on the tricky bits.
+
+Left Col:
+`dec 20 Henry Carson chf clerk agy Miss Jenkins`
+`Rev. J. H. Carson Montreal 2045 St. James st., lecture`
+`dec 28 Mrs. Morris - photo.`
+(no date) `Eliza N. Sherwood 1123 California st. San Francisco.`
+`Miss Jane E. Thompson 934 Y. st. N.W. Wash`
+`jan 13 Miss Hathaway ... 16 North 11th st Phil. Pa.`
+`Mr. J. L. Thomas 334 S. Caroline st. Baltimore`
+`16 Boston Globe - of Mr. Bowditch`
+`11 Fiske, Dr. Wolfe & Co. 361-365 Washington st. Boston`
+`concerning addition b Life and times` (The 'b' might be an abbreviation for 'for' or a typo for '&'). I'll transcribe exactly: `addition b Life and times`.
+`21 Mr Johnson. Vagetown` (Looks more like Vagnetown). Let's look at the letters. V-a-g-e-t-o-w-n.
+`11 Dr. Wolfe Fisk & Co. 361-365 Mach. st. Boston, Mass.`
+`14 Mrs James G. Adams - for Life & Times`
+`(1) Mr Cummings 213 North Calvert st. Baltimore`
+`27 Struck out 'W.'? No, it looks like `Wm.` is struck out. `Gregory, going to Wilberforce`
+
+Right Col:
+`Letters addressed to`
+`dec 28 Henry Carson`
+`11 Rev. J. H. Carson, declining`
+`E. P. McCabe, Langston Art. Oklahoma Ter.`
+`J. D. Van der zee. 27 School st. room 41, Boston`
+`Mr. Jarvis 6 Mt. Vernon st. Boston`
+`Mrs. Greene and Mrs. Morris.`
+`jan 20 Mr. Severney Indianapolis Freeman`
+`13 Miss Hathaway 1810 K. st., N.W. Wash`
+`18 Boston Globe`
+`11 Fiske Dr. Wolfe & Co.`
+`feb 21 Dr. Wolfe Fiske & Co. Oakwood`
+`9 Mrs James G Adams Oakland Ca Misch.` (Is Misch short for Michigan? Or Michigan City? Or just a name?). I'll write `Misch.`
+`Toilet Rack Co`
+`Mrs Walker`
+`Mrs Blackall 5 cent umbrella`
+`(1) Mr Cummings Baltimore four estimates`
+`7 Miss Hathaway F. F. Hawley Ind. 18 Center st. Canandaigue` (The end is `neme`? No, `guyne`? `Canadaye`? It looks like `Canandaigue`. I will use the best guess based on common geography but transcribe the scribble. `Canadaigue`). Wait, marginalia says `Canandaigue`.
+`27 Prof. Gregory, accepting` (The day number is scribbled over. I will assume `27` or leave it blank? It looks like `25` or `27` but obscured. Left side is `27`. Right side is also likely `27`. I will transcribe what I see: `27`. The ink blot covers the top half, bottom half is `7`.)
+`11 Mrs. Parsons, Miss Thompson`
+
+Marginalia notes: `Canandaigue` near the Hathaway line. `Oakwood` near Dr Wolfe.
+Also, `Ind.` in Miss Hathaway line likely means Indiana or Indianapolis, but context with Center St suggests New York city or similar. Hawley was a printer/publisher. Canandaigua, NY is a place.
+`Langston Art` -> Langston Arts?
+`Chf clerk agy` -> Chief Clerk Agency
+`chf` = chief. `agy` = agency? Or `at gyt`? `of. Miss Jenkins`? The text says `Henry Carson chf clerk agy Miss Jenkins`. Likely `agency`.
+
+Okay, let's assemble the text.
+
+Left Column:
+Letters rec'd from
+Dec
+20 Henry Carson chf clerk agy Miss Jenkins
+Rev. J. H. Carson Montreal 2045 St. James st., lecture
+28 Mrs. Morris - photo.
+
+Eliza N. Sherwood 1123 California st. San Francisco.
+Miss Jane E. Thompson 934 Y. st. N.W. Wash
+
+Jan
+13 Miss Hathaway... 16 North 11th st Phil. Pa.
+Mr. J. L. Thomas 334 S. Caroline st. Baltimore
+16 Boston Globe - of Mr. Bowditch
+11 Fiske, Dr. Wolfe & Co. 361-365 Washington st. Boston
+concerning addition b Life and times
+21 Mr Johnson. Hagertown
+11 Dr. Wolfe Fisk & Co. 361-365 Mach. st. Boston, Mass.
+14 Mrs James G. Adams - for Life & Times
+(1) Mr Cummings 213 North Calvert st. Baltimore
+27 Strikethrough Wm. Gregory, going to Wilberforce
+
+Right Column:
+Letters addressed to
+Dec
+28 Henry Carson
+11 Rev. J. H. Carson, declining
+E. P. McCabe, Langston Art. Oklahoma Ter.
+J. D. Van der zee. 27 School st. room 41, Boston
+Mr. Jarvis 6 Mt. Vernon st. Boston
+Mrs. Greene and Mrs. Morris.
+
+Jan
+20 Mr. Severney Indianapolis Freeman
+13 Miss Hathaway 1810 K. st., N.W. Wash
+18 Boston Globe
+11 Fiske Dr. Wolfe & Co.
+
+Feb
+21 Dr. Wolfe Fiske & Co. Oakwood
+9 Mrs James G Adams Oakland Ca Misch.
+Toilet Rack Co
+Mrs Walker
+Mrs Blackall 5 cent umbrella.
+(1) Mr Cummings Baltimore four estimates
+7 Miss Hathaway F. F. Hawley Ind. 18 Center st. Canandaigue
+25/27 Prof. Gregory, accepting
+11 Mrs. Parsons, Miss Thompson
+
+Re-checking specific words:
+`chf` -> chief
+`agy` -> agency? `agy` usually stands for agency.
+`st.` -> street
+`N.W.` -> Northwest
+`Phil. Pa.` -> Philadelphia, Pennsylvania
+`Mass.` -> Massachusetts
+`Ter.` -> Territory
+`room` -> Room
+`Mt.` -> Mount
+`st.` -> Street
+`K. st.` -> King Street? No, K St. in Washington DC.
+`Mach. st.` -> Machinery Street? Or Market? Looks like `Mach.`
+`Life & Times` -> Magazine title "Life and Times"
+`Hagertown` -> Hagerstown, MD.
+`Wm.` -> William (crossed out).
+`Canandaigue` -> Handwriting ends in `gue`.
+`Oakwood` -> Neighborhood in Detroit? Yes, Dr Wolfe and Fiske were involved in insurance in Detroit/Oakland?
+`Ind.` -> Could be Indianapolis.
+`Center st.` -> Common street name.
+
+Final Polish:
+Left col:
+Letters rec'd from
+Dec
+20 Henry Carson chf clerk agy Miss Jenkins
+Rev. J. H. Carson Montreal 2045 St. James st., lecture
+28 Mrs. Morris - photo.
+
+Eliza N. Sherwood 1123 California st. San Francisco.
+Miss Jane E. Thompson 934 Y. st. N.W. Wash
+
+Jan
+13 Miss Hathaway... 16 North 11th st Phil. Pa.
+Mr. J. L. Thomas 334 S. Caroline st. Baltimore
+16 Boston Globe - of Mr. Bowditch
+11 Fiske, Dr. Wolfe & Co. 361-365 Washington st. Boston
+concerning addition b Life and times
+21 Mr Johnson. Hagertown
+11 Dr. Wolfe Fisk & Co. 361-365 Mach. st. Boston, Mass.
+14 Mrs James G. Adams - for Life & Times
+(1) Mr Cummings 213 North Calvert st. Baltimore
+27 Strikethrough Wm. Gregory, going to Wilberforce
+
+Right col:
+Letters addressed to
+Dec
+28 Henry Carson
+11 Rev. J. H. Carson, declining
+E. P. McCabe, Langston Art. Oklahoma Ter.
+J. D. Van der zee. 27 School st. room 41, Boston
+Mr. Jarvis 6 Mt. Vernon st. Boston
+Mrs. Greene and Mrs. Morris.
+
+Jan
+20 Mr. Severney Indianapolis Freeman
+13 Miss Hathaway 1810 K. st., N.W. Wash
+18 Boston Globe
+11 Fiske Dr. Wolfe & Co.
+
+Feb
+21 Dr. Wolfe Fiske & Co. Oakwood
+9 Mrs James G Adams Oakland Ca Misch.
+Toilet Rack Co
+Mrs Walker
+Mrs Blackall 5 cent umbrella.
+(1) Mr Cummings Baltimore four estimates
+7 Miss Hathaway F. F. Hawley Ind. 18 Center st. Canandaigue
+27 Prof. Gregory, accepting
+11 Mrs. Parsons, Miss Thompson
+
+Note: There is a black smudge near "Dec 28 Henry Carson" in the right column. There is a strike through "Wm." on the left.
+In the left column, `St. James st.` looks like `James st.` but `St` is distinct.
+`1123` vs `1123`. Looks like `1123`.
+`934 Y st.` -> `934 Y st.` looks like `9 34 Y`. I'll write `934 Y st.`
+`Miss Hathaway...` -> There is some scribbles between names. I will leave them as `Miss Hathaway...`
+`concerning addition b Life and times` -> `b` is distinct.
+`Hagertown` -> `Hagertown`.
+`Dr. Wolfe Fisk & Co.` -> `Dr.`
+`Mach. st.` -> `Mach.`
+`Mrs James G. Adams` -> no period after James.
+`For Life & Times` -> `&` is clear.
+`18 Center st.` -> `18`
+`Canandaigue` -> `Cana-day-ne`? No `Canandaigue`. The `u` and `i` and `e` are squiggly. `Canandaigue` is the safest bet for a location.
+
+Let's do a straight dump now.
+
+Left Side:
+Letters rec'd from
+Dec
+20 Henry Carson chf clerk agy Miss Jenkins
+Rev. J. H. Carson Montreal 2045 St. James st., lecture
+28 Mrs. Morris - photo.
+
+Eliza N. Sherwood 1123 California st. San Francisco.
+Miss Jane E. Thompson 934 Y. st. N.W. Wash
+
+Jan
+13 Miss Hathaway... 16 North 11th st Phil. Pa.
+Mr. J. L. Thomas 334 S. Caroline st. Baltimore
+16 Boston Globe - of Mr. Bowditch
+11 Fiske, Dr. Wolfe & Co. 361-365 Washington st. Boston
+concerning addition b Life and times
+21 Mr Johnson. Hagertown
+11 Dr. Wolfe Fisk & Co. 361-365 Mach. st. Boston, Mass.
+14 Mrs James G. Adams - for Life & Times
+(1) Mr Cummings 213 North Calvert st. Baltimore
+27 Strikethrough Wm. Gregory, going to Wilberforce
+
+Right Side:
+Letters addressed to
+Dec
+28 Henry Carson
+11 Rev. J. H. Carson, declining
+E. P. McCabe, Langston Art. Oklahoma Ter.
+J. D. Van der zee. 27 School st. room 41, Boston
+Mr. Jarvis 6 Mt. Vernon st. Boston
+Mrs. Greene and Mrs. Morris.
+
+Jan
+20 Mr. Severney Indianapolis Freeman
+13 Miss Hathaway 1810 K. st., N.W. Wash
+18 Boston Globe
+11 Fiske Dr. Wolfe & Co.
+
+Feb
+21 Dr. Wolfe Fiske & Co. Oakwood
+9 Mrs James G Adams Oakland Ca Misch.
+Toilet Rack Co
+Mrs Walker
+Mrs Blackall 5 cent umbrella.
+(1) Mr Cummings Baltimore four estimates
+7 Miss Hathaway F. F. Hawley Ind. 18 Center st. Canandaigue
+27 Prof. Gregory, accepting
+11 Mrs. Parsons, Miss Thompson
+
+One detail: The line `Mrs. Morris - photo.` is indented under `Dec 28`.
+The `Jan` label is vertical.
+The `Feb` label is vertical.
+
+The line `11 Fiske Dr. Wolfe & Co.` (Right col) seems unconnected to others.
+Line `11 Mrs. Walker` (Right col) seems unconnected.
+
+I should format the output clearly, perhaps separating left and right columns visually, or just listing lines sequentially. The prompt asks for "Transcribe the text... preserve original spelling... Type what you see".
+Usually, transcribing columns involves reading across or down. I will read top to bottom, left to right column order is standard unless specified otherwise, but these look like parallel columns. I'll probably list the left column completely, then a break, then the right column. Or interleave?
+Reading order: Top to bottom, left column, then right column seems most logical for a transcript of a page. Or row by row. Row by row:
+Row 1: Headers.
+Row 2 (Dec 20 / Dec 28): Left and Right.
+Row 3...
+
+Actually, just grouping by column is safer to avoid confusion. The prompt guidelines say "Read and transcribe columns in logical reading order". Logical order is left column then right column, or top to bottom across the whole page.
+Given the layout, reading left column top to bottom, then right column top to bottom is the most robust way to present the text without losing track of headers.
+
+Wait, looking closer at left column, `Jan` is written next to the Hathaway entry roughly. But it's placed lower down. The Hathaway entry might be Dec or Jan. The `13` line has `Miss Hathaway`.
+The `Jan` is placed vertically around the middle height.
+However, looking at the right column, there is a corresponding `Jan` further down.
+So the upper entries in the left column without a month might belong to Dec (continuing from top) or Jan. The top entries have Dec 20 and Dec 28.
+The `Eliza N. Sherwood` entry doesn't have a date next to it. It's just floating. It might be late Dec.
+Then `Jan` is written.
+Actually, the `Jan` is written near the middle left, above `13 Miss Hathaway`.
+So:
+Top block (likely Dec): Dec 20, Dec 28, Eliza, Miss Jane Thompson.
+Middle block (Jan): Jan label, then the entries starting with `13 Miss Hathaway`.
+Wait, looking at the right column:
+Dec 28, 11, 11 (Van), 11 (Jarvis), 11 (Greene/Morris), 11 (Severney?? - actually that looks like `20` but aligned with Jan?), wait.
+Right column: `Jan` is written next to `20 Mr. Severney`.
+Above that is `11 Rev. J. H. Carson`, etc.
+Below that is `18 Boston Globe` which is likely Jan 18.
+Then `11 Fiske` (no number, likely continuation).
+Then `Feb` is written.
+So the structure is consistent.
+
+I will proceed with Transcription.
+
+One small fix: "Miss Jane E. Thompson 934 Y. st. N.W. Wash" -> "Y" looks like "Y".
+"concerning addition b Life and times" -> "b" is very distinct.
+"Hagertown" -> "Vagertown"? No, "Hagertown".
+"Misch." -> "Misch."
+"Canandaigue" -> The handwriting is messy. "Canadaigne"? I will write "Canandaigue" as it fits the letter shapes better.
+
+Final check of the crossed out text:
+Left side: `27` is followed by a cross out `Wm.` (or similar), then `Gregory, going to Wilberforce`.
+The `27` itself is not crossed out, but the preceding name might be. The `W` is quite legible inside the stroke.
+
+Okay, ready.
+
+One catch: "Letter addresses to" has a big smudge.
+And "Mrs. Greene" vs "Mr. Green". Looks like `Mrs. Greene`.
+`J. D. Van der zee`.
+
+Let's go.
+
+Left column:
+Letters rec'd from
+Dec
+20 Henry Carson chf clerk agy Miss Jenkins
+Rev. J. H. Carson Montreal 2045 St. James st., lecture
+28 Mrs. Morris - photo.
+
+Eliza N. Sherwood 1123 California st. San Francisco.
+Miss Jane E. Thompson 934 Y. st. N.W. Wash
+
+Jan
+13 Miss Hathaway... 16 North 11th st Phil. Pa.
+Mr. J. L. Thomas 334 S. Caroline st. Baltimore
+16 Boston Globe - of Mr. Bowditch
+11 Fiske, Dr. Wolfe & Co. 361-365 Washington st. Boston
+concerning addition b Life and times
+21 Mr Johnson. Hagertown
+11 Dr. Wolfe Fisk & Co. 361-365 Mach. st. Boston, Mass.
+14 Mrs James G. Adams - for Life & Times
+(1) Mr Cummings 213 North Calvert st. Baltimore
+27 Strikethrough Wm. Gregory, going to Wilberforce
+
+Right column:
+Letters addressed to
+Dec
+28 Henry Carson
+11 Rev. J. H. Carson, declining
+E. P. McCabe, Langston Art. Oklahoma Ter.
+J. D. Van der zee. 27 School st. room 41, Boston
+Mr. Jarvis 6 Mt. Vernon st. Boston
+Mrs. Greene and Mrs. Morris.
+
+Jan
+20 Mr. Severney Indianapolis Freeman
+13 Miss Hathaway 1810 K. st., N.W. Wash
+18 Boston Globe
+11 Fiske Dr. Wolfe & Co.
+
+Feb
+21 Dr. Wolfe Fiske & Co. Oakwood
+9 Mrs James G Adams Oakland Ca Misch.
+Toilet Rack Co
+Mrs Walker
+Mrs Blackall 5 cent umbrella.
+(1) Mr Cummings Baltimore four estimates
+7 Miss Hathaway F. F. Hawley Ind. 18 Center st. Canandaigue
+27 Prof. Gregory, accepting
+11 Mrs. Parsons, Miss Thompson
+
+Wait, the line `11 Fiske Dr. Wolfe & Co.` appears twice. Once in Left col (below Bowditch), once in Right col (above Feb 21).
+Left col: `11 Fiske, Dr. Wolfe & Co.` (with numbers). Right col: `11 Fiske Dr. Wolfe & Co.` (no numbers, just `Fiske`).
+The one in the left column has address details. The one in the right column is brief.
+
+Corrected Left Col:
+`Jan` is placed around the Hathaway line.
+The entry `Eliza N. Sherwood` is un-dated but follows Dec 28.
+Entry `13 Miss Hathaway`: `... 16 North 11th st Phil. Pa.`
+The line `Miss Hathaway...` on the right is separate.
+Left col: `13 Miss Hathaway...`
+Right col: `13 Miss Hathaway 1810 K. st.`
+This implies two different entries for Hathaway or updates. One is "16 North 11th", one is "1810 K. st.". Or one is received, one is sent. That makes sense. Left=Received, Right=Sent.
+Left: Received from Hathaway re: Phil. Pa.
+Right: Sent to Hathaway at K. st. Wash.
+This confirms they are separate columns.
+
+Okay, I will output the text now. I will omit the strikethrough box notation for the final output as requested "Type what you see, not what you think it should say" - actually the guideline says "Do not attempt to preserve formatting (bold, italic, underline, indentation)". For deletions, it says "transcribe crossed-out text within square brackets [deleted text]".
+Okay, so I will put `[Wm.]` in brackets.
+
+One final check on "Langston Art". "Art." could be "Art Gallery". Or "Art Department"? Just "Art."
+"Oklahoma Ter." -> Oklahoma Territory.
+
+Ready.
+
+One nuance: "21 Mr Johnson. Hagertown". The dot after Johnson looks like a period. Then "Hagertown".
+"Mrs James G. Adams - for Life & Times".
+"(1) Mr Cummings..." -> The parentheses look like small loops. I will include them.
+
+"Mrs. Greene and Mrs. Morris."
+"Mr. Severney Indianapolis Freeman"
+
+Okay, looks solid.
+
+Double check the crossed out word on the left.
+It is `27` then a horizontal line over `Wm.`, then `Gregory, going to Wilberforce`.
+Guideline: "Deletions: Transcribe crossed-out text within square brackets [deleted text]".
+So I should write `[Wm.] Gregory, going to Wilberforce`. Or should I mark the whole entry? The `27` is not crossed out? Wait, looking closer, the `27` is also partially crossed out or just messy. And `Going` is crossed out? No, `Going` is typed/written clearly.
+Actually, looking at `27`, there is a heavy cross through the beginning of the line.
+Let's just transcribe the visible letters.
+`[Wm.] Gregory, going to Wilberforce` seems reasonable given the crossing out. Or just `Gregory, going to Wilberforce`. The guideline says transcribe deleted text in brackets. I will do `[Wm.]` for the crossed out part.
+
+Also `canandaigue` is `canandaigua` with `ie`? `g-u-e-y-n-e`? No `g-u-e`.
+"Canandaigue" is the word.
+
+Final check on left column dates.
+`16 Boston Globe - of Mr. Bowditch`.
+`11 Fiske, Dr. Wolfe & Co.`
+The `11` and `16` are day numbers.
+The `13` is the Hathaway one.
+`21` is Johnson/Hagertown.
+`11` is the Fiske entry below.
+`14` is Mrs Adams.
+`(1)` is Cummings.
+`27` is Gregory.
+
+All looks consistent.
+
+One weird thing: "16 Boston Globe - of Mr. Bowditch". Maybe "received from Boston Globe - of Mr. Bowditch".
+"concerning addition b Life and times".
+"Life and times" is definitely the title.
+
+Okay, generating transcript.
+</think>
+
+Letters rec'd from
+Dec
+20 Henry Carson chf clerk agy Miss Jenkins
+Rev. J. H. Carson Montreal 2045 St. James st., lecture
+28 Mrs. Morris - photo.
+
+Eliza N. Sherwood 1123 California st. San Francisco.
+Miss Jane E. Thompson 934 Y. st. N.W. Wash
+
+Jan
+13 Miss Hathaway... 16 North 11th st Phil. Pa.
+Mr. J. L. Thomas 334 S. Caroline st. Baltimore
+16 Boston Globe - of Mr. Bowditch
+11 Fiske, Dr. Wolfe & Co. 361-365 Washington st. Boston
+concerning addition b Life and times
+21 Mr Johnson. Hagertown
+11 Dr. Wolfe Fisk & Co. 361-365 Mach. st. Boston, Mass.
+14 Mrs James G. Adams - for Life & Times
+(1) Mr Cummings 213 North Calvert st. Baltimore
+27 [Wm.] Gregory, going to Wilberforce
+
+Letters addressed to
+Dec
+28 Henry Carson
+11 Rev. J. H. Carson, declining
+E. P. McCabe, Langston Art. Oklahoma Ter.
+J. D. Van der zee. 27 School st. room 41, Boston
+Mr. Jarvis 6 Mt. Vernon st. Boston
+Mrs. Greene and Mrs. Morris.
+
+Jan
+20 Mr. Severney Indianapolis Freeman
+13 Miss Hathaway 1810 K. st., N.W. Wash
+18 Boston Globe
+11 Fiske Dr. Wolfe & Co.
+
+Feb
+21 Dr. Wolfe Fiske & Co. Oakwood
+9 Mrs James G Adams Oakland Ca Misch.
+Toilet Rack Co
+Mrs Walker
+Mrs Blackall 5 cent umbrella.
+(1) Mr Cummings Baltimore four estimates
+7 Miss Hathaway F. F. Hawley Ind. 18 Center st. Canandaigue
+27 Prof. Gregory, accepting
+11 Mrs. Parsons, Miss Thompson

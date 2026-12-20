@@ -1,0 +1,145 @@
+The user wants a transcript of the text in the image.
+
+1.  **Analyze the image:** It's a piece of stationery from the "Republican National Committee".
+2.  **Identify sections:**
+    *   Top left: "OFFICERS." list.
+    *   Top center: "HEADQUARTERS" and "REPUBLICAN NATIONAL COMMITTEE," and address.
+    *   Top right: "EXECUTIVE COMMITTEE." list.
+    *   Middle section: Date line (partially handwritten).
+    *   Body: Typed/scribbled message.
+    *   Closing: Signature and title.
+
+3.  **Transcribe Top Left ("OFFICERS."):**
+    *   OFFICERS.
+    *   CHAIRMAN: M. S. QUAY.
+    *   VICE-CHAIRMAN: J S. CLARKSON
+    *   TREASURER: W. W. DUDLEY.
+    *   SECRETARY: J. S. FASSETT.
+    *   CHAIRMAN'S SECRETARY: FRANK WILLING LEACH.
+
+4.  **Transcribe Top Center ("HEADQUARTERS"):**
+    *   HEADQUARTERS
+    *   REPUBLICAN NATIONAL COMMITTEE,
+    *   NO. 91 FIFTH AVENUE,
+
+5.  **Transcribe Top Right ("EXECUTIVE COMMITTEE."):**
+    *   EXECUTIVE COMMITTEE.
+    *   JOHN C. NEW,
+    *   J. S. CLARKSON,
+    *   A. L. CONGER,
+    *   GARRET A. HOBART,
+    *   SAMUEL FESSENDEN,
+    *   GEORGE R. DAVIS,
+    *   J. MANCHESTER HAYNES,
+    *   M. H. de YOUNG,
+    *   WM. CASSIUS GOODLOE.
+    *   EX OFFICIO:
+    *   M. S. QUAY,
+    *   W. W. DUDLEY,
+    *   J. S. FASSETT.
+
+6.  **Transcribe Date Line:**
+    *   (2) New York, __________________ 1888.
+    *   The "New York" is handwritten. The year is printed. There are blanks for the date.
+
+7.  **Transcribe Body Text:**
+    *   Hoping your health is such that you can favor us with at least a few speeches, and assuring you in advance of the hearty appreciation of the National Committee, and of the Republican party.
+    *   I am, Very truly yours., [This is centered closing] -> Wait, looking closely at indentation.
+    *   "I am," is indented more than the rest. "Very truly yours," follows below it.
+    *   Let's re-read carefully.
+    *   "Hoping your health is such that you can favor us with at least a few speeches, and assuring you in advance of the hearty appreciation of the National Committee, and of the Republican party."
+    *   Next block: "I am,"
+    *   Next line: "Very truly yours,"
+
+8.  **Transcribe Signature Area:**
+    *   Handwritten signature looks like "J. S. Clarkson".
+    *   Underneath: Vice-Chairman.
+
+9.  **Review and Refine:**
+    *   Check for typos in the original. "Fesstendn" vs "Fessenden"? Looks like "FESSENDEN".
+    *   "Garret A. Hobart".
+    *   "Wm. Cassius Goodloe".
+    *   "Frank Willing Leach".
+    *   Make sure to capture the layout order (Left column, center column, right column).
+    *   "OFFICERS." is top left.
+    *   "HEADQUARTERS" is top center.
+    *   "EXECUTIVE COMMITTEE." is top right.
+    *   Address is under the committee name.
+    *   Date line is below address.
+    *   Message body is centered.
+
+    Let's draft the final string.
+
+    OFFICERS.
+    CHAIRMAN: M. S. QUAY.
+    VICE-CHAIRMAN: J S. CLARKSON
+    TREASURER: W. W. DUDLEY.
+    SECRETARY: J. S. FASSETT.
+    CHAIRMAN'S SECRETARY: FRANK WILLING LEACH.
+
+    HEADQUARTERS
+    REPUBLICAN NATIONAL COMMITTEE,
+    NO. 91 FIFTH AVENUE,
+
+    EXECUTIVE COMMITTEE.
+    JOHN C. NEW,
+    J. S. CLARKSON,
+    A. L. CONGER,
+    GARRET A. HOBART,
+    SAMUEL FESSENDEN,
+    GEORGE R. DAVIS,
+    J. MANCHESTER HAYNES,
+    M. H. de YOUNG,
+    WM. CASSIUS GOODLOE.
+    EX OFFICIO:
+    M. S. QUAY,
+    W. W. DUDLEY,
+    J. S. FASSETT.
+
+    (2) New York, ________ 1888.
+
+    Hoping your health is such that you can favor us with at least a few speeches, and assuring you in advance of the hearty appreciation of the National Committee, and of the Republican party.
+
+    I am,
+    Very truly yours,
+    [Signature] J. S. Clarkson.
+    Vice-Chairman.
+
+    Wait, the signature line has the title underneath.
+    Let's assemble.
+</think>
+
+OFFICERS.
+CHAIRMAN: M. S. QUAY.
+VICE-CHAIRMAN: J S. CLARKSON
+TREASURER: W. W. DUDLEY.
+SECRETARY: J. S. FASSETT.
+CHAIRMAN'S SECRETARY: FRANK WILLING LEACH.
+
+HEADQUARTERS
+REPUBLICAN NATIONAL COMMITTEE,
+NO. 91 FIFTH AVENUE,
+
+EXECUTIVE COMMITTEE.
+JOHN C. NEW,
+J. S. CLARKSON,
+A. L. CONGER,
+GARRET A. HOBART,
+SAMUEL FESSENDEN,
+GEORGE R. DAVIS,
+J. MANCHESTER HAYNES,
+M. H. de YOUNG,
+WM. CASSIUS GOODLOE.
+EX OFFICIO:
+M. S. QUAY,
+W. W. DUDLEY,
+J. S. FASSETT.
+
+(2) New York, _________ 1888.
+
+Hoping your health is such that you can favor us with at least a few speeches, and assuring you in advance of the hearty appreciation of the National Committee, and of the Republican party.
+
+I am,
+Very truly yours,
+[J. S. Clarkson.]
+Vice-Chairman.

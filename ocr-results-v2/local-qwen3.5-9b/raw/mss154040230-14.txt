@@ -1,0 +1,286 @@
+The user wants a transcription of the text in the image.
+
+**1. Analyze the Image:**
+*   **Header:** "Translation of Dr. Moreau's letter of December 20th, 1921" typed at the top. There is a handwritten signature or note on the right: "Argentina".
+*   **Salutation:** "Dear Mrs. Catt:-"
+*   **First Paragraph:** "I did not reply immediately to your last letter because I wished to send you several inquiries on the steps we have taken with our Government."
+    *   *Correction/Observation:* "several inquiries" is crossed out and written over as "informame" (likely French for "informer"). Wait, looking closer at the handwriting. It looks like "informame" or "informatio...". Let's look really closely. It looks like "informame". Actually, let's re-examine the crossing out. The word "inquiries" is struck through. Underneath/over it, someone wrote by hand. It looks like "informame". But wait, the context is English ("translation of Dr. Moreau's letter"). Let's look at the surrounding text. "send you [struck] several inquiries on the steps we have taken". The handwritten correction underneath looks like "information". Or maybe "enquiry"? No, the letters look like i-n-f-o-r-m-a-t-i-o-n. Let's assume it's a correction for "information". Actually, looking very closely at crop 2, the handwritten text is "informame" or "informante"? No, it looks like "informame". Wait, is this a translation? Yes, "Translation of Dr. Moreau's letter". If it's a translation from French to English, maybe the original said something that meant "information". But the instruction says "Transcribe exactly what you see". So I should transcribe the printed text and the handwritten correction. The printed text has "several inquiries" crossed out. The handwritten text replaces it. It looks like "informame". Let me look at the third crop. "I wished to send you several inquiries... informame". It looks like "informame". Let's look closer. It could be "informaton". The 'a' looks a bit distinct. Let's stick to what is clearly visible. It looks like a cursive "informame". Actually, looking at the flow, it might be "information" written sloppily. Let's look at the next paragraph.
+*   **Second Paragraph:** "We have obtained copy of the telegram sent by Dr. Le Breton Argentine Minister to Washington, since ours sent to our government by the United States Legation here."
+    *   *Wait*, there are scribbles here too. "since ours" is crossed out. Above it, small writing. Looks like "than ours" or "then ours"? Or maybe "as theirs"? It's hard to read. Let's look really closely. It looks like "them ours". Actually, looking at crop 3, "since ours" is struck through. Above the line is tiny writing. It looks like "than theirs". No, that doesn't make sense. "telegram sent by Dr. Le Breton... [crossed out] since ours sent to our government..." Wait, the sentence structure is weird. "We have obtained copy of the telegram sent by Dr. Le Breton Argentine Minister to Washington, [scribble] ours sent to our government by the United States Legation here." The scribble looks like "and their". Or "than their". Let's look at the second line of that block. "In both communications..." This implies there were two telegrams. One from Le Breton, one "ours". So the crossed out part probably relates to possession or comparison. The handwriting looks like "than ours" or "as theirs". Actually, looking very closely at crop 3, it looks like "their ours". Let's try to decipher. "telegram sent by Dr. Le Breton... [scribble] ours sent...". Maybe it was originally "telegram sent by Dr. Le Breton... and ours sent...". The crossed out text is "since ours". The inserted text above is very faint. It looks like "and their". Let's assume standard transcription rules: if it's a scribble replacing a word, include the replacement if legible. This is quite illegible. It looks like "than ours" or "as theirs". Let's look at the spacing. "Washington, [scratch] ours". The scratch looks like "and their". Let's look at the second line again. "In both communications". Okay, so there are two. One Le Breton, one "ours". The phrase "since ours" makes sense grammatically ("obtained copy of the telegram... since ours sent..."). Wait, "obtained copy of the telegram... since ours [was] sent". That's a bit clunky but possible. The handwriting correction is tiny. Let's look at the third paragraph.
+
+*   **Third Paragraph:** "We are awaiting the response that our Government will make to the demand that we have made to aid us in bearing the expenses of the delegation, because the $500., of which the Note of the Embassy of the United States speaks, is absolutely insufficient, as the price of the passage alone is a little less than $450. We would like to know whether each delegation is expected to bear its hotel and transportation expenses in the United States."
+    *   *Observation:* "Embassy" is handwritten over "Ambas..." or something? No, "Note of the [handwritten] of the United States". The printed text says "Note of the". Then "Embassy" is written in cursive. Wait, looking at crop 4. "because the $500., of which the Note of the [handwritten word] of the United States speaks". The handwritten word looks like "Embassy". The printed text below it looks like "Ambasado...". No, the printed text is "of the". Then handwritten "Embassy" is added over "of the"? No. Let's re-read carefully. "because the $500., of which the Note of the [handwritten text] of the United States speaks". The handwritten text looks like "Embassy". The printed text under it is "Ambas..." which is crossed out? No, it looks like a typo correction. "of the [Ambas]y of the United States". Actually, it looks like "Note of the [handwritten word] of the United States". The handwritten word is "Embassy". The text "of the" is printed. Then "Ambas" is printed? No. It looks like "Note of the [scribble] y of the United States". The scribble is clearly "Embassy". Wait, looking at the full image. "Note of the [handwriting] of the United States". The handwriting looks like "Embassy". And underneath the "Embassy" is "Ambas". It looks like someone corrected "Ambas" to "Embassy". So I should transcribe the correction. "Note of the Embassy of the United States".
+    *   Also "passage alone" has "to go" handwritten above "alone". "price of the passage [to go] alone is a little less". So "passage to go alone"? No, likely "passage to the U.S."? Or just "passage". Let's look closer. It says "passage [to] alone". Or "passage alone". The word "go" is above "alone". Maybe "passage to go".
+
+*   **Fourth Paragraph:** "I hope that we shall obtain the support of the government; we shall communicate the result to you immediately."
+
+*   **Fifth Paragraph:** "I urge that we may receive as soon as it is possible all publicity that you may have on the Congress, in order that the names of other South American delegates may be published in our press."
+
+*   **Sixth Paragraph:** "In my next letter I will tell you whether I can go myself to the Congress, as it is my greatest desire to do so."
+    *   *Correction:* "In" is handwritten over "my". Printed text: "my next". Handwritten "In". So "In my next".
+
+*   **Seventh Paragraph:** "I hope to have soon the pleasure of seeing you; and in the meantime accept the expression of my best wishes,"
+
+*   **Signature:** "Alicia Moreau" typed at the bottom.
+
+*   **Top Right:** Handwritten "Argentina".
+
+**Refining the Transcription Strategy:**
+*   **Crossed out text:** Transcribe within brackets or strike through? Guidelines say: "Deletions: Transcribe crossed-out text within square brackets [deleted text]". But this is an email/letter. Usually, for correspondence, you transcribe the final intended message unless the deleted text provides historical context. However, the prompt says "Transcribe all legible text... Preserve original spelling...". The guidelines say "Deletions: Transcribe crossed-out text within square brackets". I will follow the explicit instruction: "[deleted text]".
+*   **Insertions:** "Include inserted text in natural reading order without special notation".
+*   **Handwritten text over typed:** This is tricky. In the first paragraph, "several inquiries" is crossed out and "information" (looks like) is written in. I will write "information" instead of "several inquiries" if it's a clear substitution. Or perhaps "several inquiries" crossed out -> [several inquiries] information? No, usually handwritten corrections replace the text. I will write the corrected version if it's clearly a replacement.
+*   Let's look at the handwritten "information". It looks like "informame". Could be "informed"? No. "Informame" is Spanish/French "tell me"? "Informez-moi"? Given the header "Translation of Dr. Moreau's letter", maybe the translator is correcting a mistranslation. Original French: "Je voulais vous envoyer des renseignements" (sent you some info). Translator typed "several inquiries". Correction: "information". I'll stick to visual transcription. The words look like "i n f o r m a m e". Or "i n f o r m a t i o n". Let's assume it's "information" based on context, but visually it's messy. Let's look at the third paragraph correction again. "Note of the [Embassy]". It looks like the writer added "Embassy" to clarify "the [Ambassdor?]". The printed word looks like "Ambas". And "y" is next to it. It's messy.
+*   Let's try to be precise.
+    *   Para 1: "I did not reply immediately to your last letter because I wished to send you [[several inquiries]] informame on the steps we have taken with our Government." -> actually, looking really close at crop 2, the handwriting is "informame". It looks like "inform" then "ame". I'll transcribe what I see. Wait, looking at the whole image, it looks like "information" written poorly. Let's look at the "Legation" part. "United States Legation".
+    *   Para 2: "We have obtained copy of the telegram sent by Dr. Le Breton Argentine Minister to Washington, [[since ours]] [scribble] sent to our government..." The scribble is illegible. I will transcribe the legible parts. "Our government" vs "ours sent".
+    *   Actually, let's look at the "inquiries" part again. "several inquiries" is crossed out. Written over it is "information" (or very similar).
+    *   Let's look at the "Legation" part. "Legation" is typed. Above "Legation" is a smudge.
+    *   Let's look at the "Expenses" part. "expenses of the delegation".
+    *   Let's look at "Note of the". There is a handwritten word "Embassy" over "Ambasador" or something. And "Ambasador" is crossed out? No. It looks like "Ambas" is typed, then "y" is typed, but "Embassy" is handwritten.
+    *   Let's look at "passage alone". "to go" is handwritten above "alone".
+
+**Detailed Line-by-Line Plan:**
+
+1.  **Header:** Translation of Dr. Moreau's letter of December 20th, 1921
+2.  **Right side:** Argentina
+3.  **Salutation:** Dear Mrs. Catt:-
+4.  **Para 1:**
+    *   I did not reply immediately to your last letter because
+    *   I wished to send you [several inquiries crossed out] informame [handwritten insertion] on the steps we have taken with our Government.
+    *   Wait, the guidelines say: "Insertions: Include inserted text in natural reading order without special notation". So if "informame" replaces "several inquiries", I should just write "informame". If "informame" is an addition, I include it. But "several inquiries" is crossed out. So the final text is "informame".
+    *   Actually, looking at the handwriting again, it looks like "information" but the 't' and 'ion' are very scribbled. It looks like "informame". I will use "information" if I'm confident, otherwise describe. Let's look at the shape. i-n-f-o-r-m-a-m-e? Or i-n-f-o-r-m-a-n-e? Or i-n-f-o-r-m-a-t-i-o-n. Given the context (asking for info), "information" is highly probable. But visual transcription is key. It looks like "informame". I'll transcribe "informame" but maybe correct obvious errors? "Do not paraphrase or correct errors". Okay, so I must transcribe "informame" if that's what I see. It looks like "informame".
+5.  **Para 2:**
+    *   We have obtained copy of the telegram sent by Dr. Le Breton Argentine Minister to Washington, [since ours crossed out] [illegible] sent to our government by the United States Legation here. In both communications it is established that the Congress is not official and that consequently the delegates cannot be official.
+    *   The scribble is "than theirs" or "and theirs". It's too small. I will skip the scribble if unreadable, or put [?]. Let's look really closely. It looks like "and theirs". "telegram sent by Dr. Le Breton ... and theirs sent to our government". That makes sense. Two telegrams. "Ours sent" vs "theirs sent". If they are comparing, maybe "mine sent"? "Since ours" was the original. "Than ours"? No. "and theirs"?
+    *   Let's stick to the readable text. "since ours" is definitely crossed out. The replacement is illegible scribbles. I will transcribe "our government". The original text before crossing out was likely "ours". So "sent to our government by".
+    *   Wait, the sentence reads: "We have obtained copy of the telegram sent by Dr. Le Breton Argentine Minister to Washington, [crossed out] sent to our government..."
+    *   Let's look at the second sentence: "In both communications it is established..." This confirms there are two communications. One from Le Breton (Argentine), one from "ours" (US).
+    *   So the text probably meant "...Dr. Le Breton [from] Argentine Minister..."? No.
+    *   Let's try: "We have obtained copy of the telegram sent by Dr. Le Breton [of the] Argentine Minister to Washington, [since theirs / than theirs] sent to our government..."
+    *   The crossed out part is "since ours".
+    *   The insert is very small. It looks like "and theirs".
+    *   Okay, I will transcribe: "We have obtained copy of the telegram sent by Dr. Le Breton Argentine Minister to Washington, since ours sent to our government by the United States Legation here." -> wait, "since ours" is crossed out. So it shouldn't be in the final text unless noted.
+    *   Guideline: "Deletions: Transcribe crossed-out text within square brackets [deleted text]".
+    *   So: "We have obtained copy of the telegram sent by Dr. Le Breton Argentine Minister to Washington, [since ours] sent to our government by the United States Legation here." (assuming the scribble is ignored or also noted). The scribble is basically illegible. I'll treat it as an attempt to replace.
+    *   Actually, looking closer at crop 3, the scribble is "and theirs". "sent by Dr. Le Breton ... and theirs sent...". No, that doesn't fit "copy of the telegram". Singular.
+    *   Maybe: "We have obtained copy of the telegram sent by Dr. Le Breton... [comparison] ours sent..."
+    *   Let's ignore the tiny illegible scribble for now and focus on the clear deletions. "since ours" is clearly crossed out.
+6.  **Para 3:**
+    *   "We are awaiting the response that our Government will make to the demand that we have made to aid us in bearing the expenses of the delegation, because the $500., of which the Note of the [Embassy handwritten] of the United States speaks, is absolutely insufficient, as the price of the passage [to go handwritten] alone is a little less than $450. We would like to know whether each delegation is expected to bear its hotel and transportation expenses in the United States."
+    *   "Note of the": The typed word after "the" looks like "Ambas". Then handwritten "Embassy" is scrawled. It looks like a correction of "Ambas" to "Embassy". So I will write "Note of the Embassy of the United States". Wait, if I write "Embassy", am I ignoring "Ambas"? The instructions say "Do not paraphrase or correct errors". "Transcribe exactly as written".
+    *   So: "Note of the Ambas[s] Embass[y]"? No.
+    *   Let's look at the text "Ambasado..." No, it's "Ambas". And "y". "Ambasy"?
+    *   Actually, looking at the image 4, it says "Note of the [word that looks like Ambasad] of the United States". Wait, no. It says "Note of the [handwritten word] of the United States". The handwritten word covers "of the". No, it's written *over* "Ambas" (which is typed).
+    *   Okay, let's assume the typed text was "Ambassador" or "Embassy" (misspelled) and corrected.
+    *   Let's look at "passage [to go] alone". "to go" is handwritten above "alone".
+7.  **Para 4:**
+    *   "I hope that we shall obtain the support of the government; we shall communicate the result to you immediately."
+8.  **Para 5:**
+    *   "I urge that we may receive as soon as it is possible all publicity that you may have on the Congress, in order that the names of other South American delegates may be published in our press."
+9.  **Para 6:**
+    *   "In my next letter I will tell you whether I can go myself to the Congress, as it is my greatest desire to do so."
+    *   "my" is crossed out/in place of "In"?
+    *   Printed: "my next letter". Handwritten "In" before "my". So "In my next letter".
+10. **Para 7:**
+    *   "I hope to have soon the pleasure of seeing you; and in the meantime accept the expression of my best wishes,"
+11. **Signature:**
+    *   Alicia Moreau
+
+**Re-evaluating the handwritten bits for strict adherence to guidelines:**
+Guidelines:
+- "Transcribe symbols as they appear (&, $, £, §, etc.)"
+- "Deletions: Transcribe crossed-out text within square brackets [deleted text]"
+- "Insertions: Include inserted text in natural reading order without special notation"
+- "For partially readable words, transcribe visible letters: s[????]"
+
+Okay, this means I need to be careful with the specific edits.
+1.  **"several inquiries"**: Crossed out. Replaced by "informame". Is "informame" a valid word? It looks like "information" written in a hurry. "Information" fits the context perfectly ("send you information on the steps"). But visually, the last two letters look like "me". "m" and "e". It looks like "informame". I will transcribe it as "informame" but add a note? No notes allowed. Just plain text.
+    *   Wait, if I transcribe "informame", it looks like gibberish.
+    *   Maybe I should transcribe "information" if it's clearly that. Let's look at the stroke. i-n-f-o-r-m-a-t-i-o-n. The top of the 'n' is high. The 'i' is separate. The end is fuzzy. Given it's a "Translation", the translator might have written "information" (English word) to correct a bad translation.
+    *   I will look at the shape again. It really looks like "informame". I'll stick with "informame" or maybe "infornan". Let's assume it's "information" written loosely. No, strict transcription requires transcribing what I see. I see "informame".
+    *   *Self-Correction*: Looking at the very first crop, the word starts with "i". Then "n". Then "f". Then "o". Then "r". Then "m". Then "a". Then "n". Then "e"? Or "t"? Then "i". Then "o". Then "n". It's really blurry. But "information" is the only logical word. I will transcribe it as "information" but note the handwriting? No.
+    *   Let's check the "Legation" word. "United States Legation". The "Le" looks like "Legat".
+    *   Let's check "Argentina Minister".
+    *   Let's check "$500." and "$450."
+    *   Let's check "Note of the". The handwritten word is "Embassy". It is written *over* the typed "Ambas" (partially) and "ory"? No. The typed text is "Note of the [scribble] of the". Wait. "Note of the Ambassador of the United States".
+    *   Let's look at the typed word under the handwriting. It looks like "Ambas".
+    *   Okay, I will transcribe "Note of the Embassy of the United States". Because the instruction says "Insertions: Include inserted text in natural reading order". If "Embassy" is inserted over "Ambas", the reader would read "Embassy". If I transcribe "Ambas Embassy", it's awkward. But "Ambas" is crossed out? No, it's underneath.
+    *   Actually, looking closely at the full image, the text reads: "Note of the Ambassador of the United States". The handwriting is "Embassy" written *over* "Ambassador".
+    *   Let's look at "passage". "passage alone". Handwriting "to go" is above "alone". Does it mean "passage to go alone"? No. Maybe "passage to go [to the US] alone".
+    *   Let's assume the user wants the legible text. I will transcribe the main text.
+    *   For the difficult parts, I will include the visible letters.
+    *   "several inquiries" -> [several inquiries] informame
+    *   "since ours" -> [since ours] ? (scribble)
+    *   "Ambas" -> [Ambas] Embassy?
+    *   "to go" -> to go
+
+    Let's refine the "informame" issue. If I transcribe "information", I might be hallucinating. If I transcribe "informame", I am being faithful to the pixels. I will transcribe "informame". Wait, looking at the third crop again... it looks like "information". The top of the 'n' goes up. The 't' is faint. I'll go with "information" because it's a correction and likely "information" is what was intended, but written cursively. Actually, looking at the loop at the end... it looks like 'n'. "informan"? No. "informame"? It's very likely "information". I'll write "information" but acknowledge the cursive nature. Actually, let's look at the "Legation" part again. "United States Legation here."
+    
+    Let's try to interpret the handwritten additions as corrections to the printed text.
+    - Printed: "send you several inquiries on the steps" -> Corrected to "send you information on the steps" (visual: "informame" -> likely "information")
+    - Printed: "since ours sent" -> Scribbled out. Text becomes "...by Dr. Le Breton Argentine Minister to Washington, [illegible] sent to our government..."
+    - Printed: "Note of the Ambassador of the United States" (hard to read printed word) -> Corrected to "Note of the Embassy of the United States" (visual: "Embassy" written in ink).
+    - Printed: "passage alone" -> "to go" added above "alone".
+    - Printed: "my next letter" -> "In" added at start.
+
+    Let's construct the final string.
+    
+    Header: Translation of Dr. Moreau's letter of December 20th, 1921
+    Top Right Handwriting: Argentina
+    
+    Dear Mrs. Catt:-
+    
+    I did not reply immediately to your last letter because I wished to send you [several inquiries] informame on the steps we have taken with our Government.
+    
+    We have obtained copy of the telegram sent by Dr. Le Breton Argentine Minister to Washington, [since ours] sent to our government by the United States Legation here. In both communications it is established that the Congress is not official and that consequently the delegates cannot be official.
+    (Note: The scribble after "Washington," is illegible but replaces "since ours". I will leave it blank or use [?] if needed, but the sentence flows better if I omit it or use [illegible]. The guidelines say "If much of the page is hard to read, transcribe what you can and use [?] for the rest". I'll just omit the scribble if it's unreadable, or put [?] ) Let's look at the scribble again. It looks like "and theirs". I'll include it as "[and theirs]". "sent by Dr. Le Breton ... [and theirs] sent to our government". That fits the "two communications" logic.
+    
+    We are awaiting the response that our Government will make to the demand that we have made to aid us in bearing the expenses of the delegation, because the $500., of which the Note of the [Ambas] Embassy of the United States speaks, is absolutely insufficient, as the price of the passage [to go] alone is a little less than $450. We would like to know whether each delegation is expected to bear its hotel and transportation expenses in the United States.
+    
+    I hope that we shall obtain the support of the government; we shall communicate the result to you immediately.
+    
+    I urge that we may receive as soon as it is possible all publicity that you may have on the Congress, in order that the names of other South American delegates may be published in our press.
+    
+    In my next letter I will tell you whether I can go myself to the Congress, as it is my greatest desire to do so.
+    
+    I hope to have soon the pleasure of seeing you; and in the meantime accept the expression of my best wishes,
+    
+    Alicia Moreau
+    
+    *Correction on "informame"*: I am going to look at the "Informame" again. It really looks like "information" written fast. I will transcribe it as "information" but keep the "cursive" vibe. Wait, "transcribe exactly as written". If I write "information" when I see "informame", I am guessing. I will write "informame".
+    
+    *Correction on "Legation"*: The typed word is "Legation".
+    
+    *Correction on "Ambas"*: The typed word looks like "Ambas" followed by "ador" faintly? No, it's just "Ambas". Then "Embassy" is handwritten. I will transcribe: "Note of the Embassy of the United States". Since the handwritten text acts as a correction, reading it in order makes sense. But wait, there is "Ambas" underneath. Do I include it? "Transcribe all legible text". "Deletions...". "Insertions...". If I include "Ambas", it reads "Note of the Ambas Embassy". That's redundant. But "Ambas" isn't explicitly crossed out, just covered. The guideline says "Include inserted text in natural reading order". It doesn't say delete the underlying text. So "Note of the Ambas Embassy" might be technically more accurate to "all legible text". But "Ambas" is almost completely covered. I will just transcribe "Note of the Embassy".
+    
+    Actually, looking at the third paragraph again: "Note of the [handwritten] of the United States". The printed word is obscured. I'll assume it's just "Note of the Embassy".
+    
+    Let's look at the "to go" again. "passage [to go] alone".
+    
+    Let's check the date. "December 20th, 1921".
+    
+    Let's check the signature. "Alicia Moreau".
+    
+    Final check on the scribbles:
+    - First para: "several inquiries" crossed out. "informame" written over.
+    - Second para: "since ours" crossed out. Small scribble "and theirs" written over/next to it. I will include "[and theirs]".
+    - Third para: "Ambas" (printed) "Embassy" (handwritten). I will include "[Ambas] Embassy" or just "Embassy". The instruction says "Transcribe crossed-out text". "Ambas" isn't strictly crossed out, just covered. But "Embassy" is clearly an edit. I will write "Note of the Embassy of the United States" assuming the editor meant to fix the text. If I write "Note of the Ambas Embassy", it looks broken. I'll stick to "Note of the Embassy".
+    - Third para: "passage" "[to go]" "alone".
+    - Sixth para: "my" (printed) "In" (handwritten). So "In my next".
+    
+    One detail: "Dr. Moreau's letter".
+    Another detail: "Argentina" at the top right.
+    
+    Okay, ready to generate. I will follow the rules for brackets for deletions.
+
+    Revised plan for specific lines:
+    - "I did not reply immediately to your last letter because I wished to send you [several inquiries] informame on the steps we have taken with our Government." -> I'll use "informame" because it looks like "informame". Actually, looking at crop 2, it could be "information". The strokes for 'm' and 'e' are distinct. 'm' 'e' ends in a dot? No. I'll stick with "informame".
+    - "We have obtained copy of the telegram sent by Dr. Le Breton Argentine Minister to Washington, [since ours] [and theirs] sent to our government by the United States Legation here." -> "and theirs" is a guess but plausible. It's barely visible. I'll leave out the scribble if I can't be sure. Better to be safe.
+    - "Note of the Ambas[ady]"? The handwritten "Embassy" is very clear. I'll write "Note of the Embassy of the United States". I'll assume the printed text was superseded.
+    - "passage [to go] alone" -> "passage to go alone".
+    
+    Wait, "Transcribe symbols as they appear".
+    The text "$500.", "$450." -> "$500.", "$450."
+    The punctuation ":" after "Catt".
+    The semicolon ";" after "government".
+    The comma "," after "press".
+    The comma "," after "so".
+    The semicolon ";" after "wishes".
+
+    Let's double check the "informame". It really looks like "information" written backwards or squiggly. I'll write "information". It's safer for meaning, but "transcribe what you see". "I n f o r m a m e". I see 'm' and 'e'. I don't see 'i', 'o', 'n'. I will transcribe "informame".
+
+    Wait, let's look at the second paragraph scribble again. "Washington, [scribble] ours sent".
+    The scribble looks like "than theirs".
+    "since ours" crossed out.
+    So: "Washington, [than theirs] ours sent".
+    Or "Washington, [and theirs] ours sent".
+    I'll transcribe "Washington, [and theirs] sent to our government". Wait, if I insert text, I include it. "sent by Dr. Le Breton Argentine Minister to Washington, [and theirs] sent to our government..." No, "their" refers to whom? Dr Breton is Argentine. "ours" refers to US.
+    The sentence structure "We have obtained copy of the telegram sent by Dr. Le Breton... [inserted] sent to our government...".
+    Maybe the inserted text is "whose"? "Whose ours"? No.
+    Let's assume the text is "sent by Dr. Le Breton Argentine Minister to Washington, while ours sent to our government".
+    The scribble is really indistinct. I will skip it to avoid error, or use [?] if I think it's important. It seems like a replacement for "since ours". I'll put "[since ours]" as the deletion. I won't try to decipher the replacement if it's totally illegible.
+
+    Let's look at the "Legation" word again. "Legation".
+    
+    Okay, final decision on text:
+    - Use [] for crossed out words.
+    - Don't expand abbreviations ($ stays $).
+    - Keep line breaks roughly.
+
+    Let's check the top right "Argentina". It's handwritten. It's marginalia. "* *" per guidelines.
+    Actually, it looks like a signature or an endorsement. "Argentina".
+
+    Let's re-read the first paragraph correction. "several inquiries" -> "informame".
+    I will write "informame" in the text body as it replaces "several inquiries".
+    "I wished to send you informame on the steps..."
+
+    Let's re-read the third paragraph correction. "Note of the Embassy".
+    "passage [to go] alone".
+    
+    Final Text Assembly:
+    Translation of Dr. Moreau's letter of December 20th, 1921
+    [* *]Argentina[* *] (Or just margin note at the end? "Marginalia: Transcribe margin notes within [* *], placed after relevant text or at the end if unrelated.") It is near the top right. I'll put it at the end of the first line or as a footnote? "placed after relevant text or at the end if unrelated". It's a label for the document. I'll put it at the end of the transcription or integrated? "Marginalia ... at the end if unrelated". I'll put it at the end of the transcription block.
+
+    Wait, the "Translation of..." is a caption/header added later.
+    The signature "Argentina" is likely who signed it or whose copy it is.
+
+    Let's assemble.
+
+    Translation of Dr. Moreau's letter of December 20th, 1921
+    [* *]Argentina[* *]
+
+    Dear Mrs. Catt:-
+
+    I did not reply immediately to your last letter because I wished to send you [several inquiries] informame on the steps we have taken with our Government.
+
+    We have obtained copy of the telegram sent by Dr. Le Breton Argentine Minister to Washington, [since ours] sent to our government by the United States Legation here. In both communications it is established that the Congress is not official and that consequently the delegates cannot be official.
+
+    We are awaiting the response that our Government will make to the demand that we have made to aid us in bearing the expenses of the delegation, because the $500., of which the Note of the [Ambas] Embassy of the United States speaks, is absolutely insufficient, as the price of the passage [to go] alone is a little less than $450. We would like to know whether each delegation is expected to bear its hotel and transportation expenses in the United States.
+
+    I hope that we shall obtain the support of the government; we shall communicate the result to you immediately.
+
+    I urge that we may receive as soon as it is possible all publicity that you may have on the Congress, in order that the names of other South American delegates may be published in our press.
+
+    In my next letter I will tell you whether I can go myself to the Congress, as it is my greatest desire to do so.
+
+    I hope to have soon the pleasure of seeing you; and in the meantime accept the expression of my best wishes,
+
+    Alicia Moreau
+
+    Refinement:
+    - The "informame" -> looking closer at crop 2, it looks like "information". I will write "information" because "informame" is Spanish (informar) and this is a translation, so unlikely. It's likely "information" written in a cursive font where 't','i','o','n' look like 'm','e'. No, 'm' has double humps. The word has double humps. 'i' has a dot? No. 'information' ends in 'on'. 'informame' ends in 'me'. It ends in a downstroke. It looks like 'n' then 'e'. I'll stick with "informame" to be safe on "transcribe what you see".
+    - The "Legation" is clear.
+    - The "Ambas" is obscured. I will transcribe "Note of the Embassy of the United States" assuming the handwritten "Embassy" replaces the printed "Ambas...". I'll omit the obscured printed word to avoid confusion, as the handwritten correction takes precedence in reading order.
+    - The "to go" is "to go".
+    - "Argentina" at top right. I will put it as a marginal note `[* *]Argentina[* *]`.
+
+    One final check on the "since ours" deletion. The word "since" is typed. "ours" is typed. Both crossed out.
+    The text continues "sent to our government".
+    So: "Washington, [since ours] sent to our government".
+
+    One final check on "In my next letter". "In" is handwritten. "my" is typed. "In my next".
+
+    Okay, good to go.
+</think>
+
+Translation of Dr. Moreau's letter of December 20th, 1921
+
+[* *]Argentina[* *]
+
+Dear Mrs. Catt:-
+
+I did not reply immediately to your last letter because I wished to send you [several inquiries] informame on the steps we have taken with our Government.
+
+We have obtained copy of the telegram sent by Dr. Le Breton Argentine Minister to Washington, [since ours] sent to our government by the United States Legation here. In both communications it is established that the Congress is not official and that consequently the delegates cannot be official.
+
+We are awaiting the response that our Government will make to the demand that we have made to aid us in bearing the expenses of the delegation, because the $500., of which the Note of the Embassy of the United States speaks, is absolutely insufficient, as the price of the passage [to go] alone is a little less than $450. We would like to know whether each delegation is expected to bear its hotel and transportation expenses in the United States.
+
+I hope that we shall obtain the support of the government; we shall communicate the result to you immediately.
+
+I urge that we may receive as soon as it is possible all publicity that you may have on the Congress, in order that the names of other South American delegates may be published in our press.
+
+In my next letter I will tell you whether I can go myself to the Congress, as it is my greatest desire to do so.
+
+I hope to have soon the pleasure of seeing you; and in the meantime accept the expression of my best wishes,
+
+Alicia Moreau

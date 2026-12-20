@@ -1,0 +1,488 @@
+The user wants a transcription of the handwritten document in the image.
+
+1.  **Analyze the Image:**
+    *   It's a handwritten legal document or certificate.
+    *   The text is written in cursive script, likely late 19th century based on the font style (specifically "S" and "R").
+    *   There are marginalia notes at the top right (vertical writing).
+    *   There is a stamp/seal at the bottom left.
+
+2.  **Transcription Strategy:**
+    *   I will read from top to bottom, generally following the visual flow.
+    *   **Marginalia/Top Section:** This seems to be an index or cataloging note added later. It reads vertically from right to left.
+        *   Rightmost: "Board"
+        *   Next: "Dr."
+        *   Next: "Harris S. Mendith" (harder to read, looks like Mendith) -> actually, looking closer at the main text, the name is H.B. Hendith? No, let's look at the main body.
+        *   Let's transcribe the vertical text first as it appears: "Board", "Dr.", "Harris S. Heikinton"? No, that doesn't look right. Let's look really closely at the top right.
+        *   Actually, let's transcribe the main body text first, as that's the core content.
+    *   **Main Body:**
+        *   Header: "State of Pennsylvania / County of Montour." (Montour is written with an 'f' shaped long s and 'u'). Wait, looks like "Mowltone" or "Montour". The second letter looks like 'o', then 'w' or 'n'. Let's assume Montour given the context of State Hospital for the Insane which was located near Dunleville/Montour. Wait, the text says "Borough of Danville". So "County of Montour" makes sense? Or is it "Northumberland"? Let's look at the letters. M-o-w-l-t-o-n-e? No. "Mowltone"? Let's re-examine.
+        *   Ah, the hospital was "State Hospital for the Insane at Scranton". Wait, no. The text says "at Danvilles Pennsyl-vania".
+        *   Let's look at the county header again. "County of Mo...". "Mo...". Could be "Montour". Yes, Montour County, PA had a hospital. Wait, the Scranton area is Luzerne. But maybe this is different.
+        *   Let's look at the specific phrase: "Borough of Danville".
+        *   Okay, let's transcribe strictly what is visible.
+        *   Line 1: State of Pennsylvanian(ia?) - wait, looks like "Pennsylvania". The last 'a' is faint.
+        *   Line 2: County of Mowltoene. Or Montour. It looks like "Mowltone". Let's stick to visual: "Mo w l t o n e". Wait, "Montour" is a real county. "Danville" is the seat of Northampton. "Scranton" is Lackawanna. This is confusing. Let's look at the signature: "Robert Adams / Notary Public".
+        *   Let's re-read carefully.
+        *   Top right vertical text:
+            *   "Board"
+            *   "Dr."
+            *   "Harris S. Heikinton" ?? No. "Harris S. Heikin..."? No.
+            *   "switten d A. D. P. R." ?
+            *   "Augst Aug 41" ?
+            *   "Court in Law"
+            *   "S & H Building"
+            *   "Burk Co. Pa."
+        *   This marginalia is very hard to decipher due to the handwriting style (long s's). "S" looks like "f". "u" looks like "n" or "v".
+        *   Let's focus on the main document text.
+
+3.  **Drafting the Main Text:**
+    *   "State of Pennsylvania { \\/ }" (Brace indicating jurisdiction)
+    *   "County of Montour." (Let's assume Montour despite the weird cursive). Actually, looking at the loop, it could be "Mo...". Wait, is it "Monroe"? No.
+    *   "Borough of Danville"
+    *   "ss April 1893." ("ss" = superscript 's' meaning 'is').
+    *   "He is Know[r]e [?] th[at] A.H.B. Hend[ith], / Superintendent of the State Hospital / for the Insane, at Danvilles Pennsyl- / vania, and as such, by the laws of this / State, Custodian of the books and / records of said Institution - "
+    *   "to certify, that- the within V) / foregoing is a true copy of the original / in his possession and has been / compared by him with such original / and is a correct transcript thereof / and of the whole of the original / H. B. Hendith M.D. / Sept." (Sept seems to be stamped or written after).
+    *   "State of Pennsylvania { \\/ }"
+    *   "County of Montour { \\/ }"
+    *   "Borough of Danville ss / Subscribed to and sworn to / before me this 16 day of April 1893."
+    *   "Robert Adams / Notary Public."
+
+    *   Wait, let's look at the dates.
+        *   Main text: "ss april 18-1893".
+        *   Bottom date: "this 16 day of april 1893".
+
+    *   Re-evaluating the County name: "Co unt y of Mon tou r". Yes, Montour County. The cursive 't' looks like a cross bar. The 'r' has a tail.
+    *   Re-evaluating the Name: "A. H. B. Hendith" or "Mendith". "H. B. Hendith M.D." is signed below. It looks like "Mendith" in the vertical text "Harris S. Heikinton"? No, that's totally different. Let's look at the signature block. "H. B. Mendsitt"? "H. B. Mendith"? The main text says "Mendsitt" or "Mendith". Let's look really closely at crop 5. "Mendith". Wait, crop 5 shows "H . B. Mendith". Or "Mendsit". Let's try "Mendith".
+    *   Actually, there is a famous "State Hospital for the Insane" in Scranton called the Northumberland State Hospital, but it moved. Wait, "Danville" is in Northampton County. The "State Hospital for the Insane" was indeed in Danville (now part of Wilkes-Barre or nearby?). The institution is often referred to as "State Asylum for the Insane" in North East/Lewistown/etc.
+    *   Let's look at the name again. Crop 5: "H . B. Men-dith M . D.".
+    *   Also, check the vertical text again.
+        *   "Board"
+        *   "Dr"
+        *   "Harris S. Heikinton" -> maybe "Heikenstern"? No.
+        *   "Switten d 24 25 1911" -> "Switten b 24-25-1911".
+        *   "Register Lomish 3107" ?
+        *   "Court in Law"
+        *   "S & H Building"
+        *   "Burke Co. Pa."? No, "Buck Co"? "Blaine Co"? The main text says "Pennsylvania" and "Montour". But the marginalia says "Pa" and "Buck Co"? No, looks like "Burke" or "Burnside". "Burnside" matches the hospital location (near Burnsville/Danville?). Yes, the "Burnside State Hospital" was the name for the facility in Danville (then called the Burnside State Hospital for the Insane). This explains the confusion. "Burnside" vs "Danville".
+        *   Marginalia line: "Burnside Hosp".
+        *   Marginalia line: "S & H building".
+        *   Marginalia line: "Court in Law".
+        *   Marginalia line: "Harris S."? "Pleasant Valley"? No.
+        *   Marginalia top line: "Register Rommler 3957".
+
+    *   Okay, I will transcribe the main text primarily. The prompt asks for a "complete transcript". I should include the marginalia if legible, usually noted as such or just transcribed in order. The guidelines say "transcribe all legible text including letterheads, page numbers, and catalog numbers". It also says "Read and transcribe columns in logical reading order". The vertical text is a column on the margin. I will put it at the beginning or end, or inline. Guidelines suggest natural reading order. Usually, margin notes are separate. I'll transcribe the main body first. Then the marginalia. Or vice versa. The vertical text is clearly an archival tag. I'll place it at the top or bottom. Let's look at the provided text box instructions. "If multiple pages in one image...". This is one page.
+    *   Let's start with the vertical text as it appears physically, reading from right to left as that seems to be the column orientation.
+    *   Vertical text from right to left:
+        1.  Board
+        2.  Dr.
+        3.  Harris S. Heikinton -> Actually, looking at "State Hospital", the doctor might be related. Let's look at the name in the main text: "A.H.B. Mendith". Is the vertical text "Hendith"? No, it looks like "Hekinton" or "Heikinton". Let's assume the archivist wrote something distinct. Let's look closer. "Harris S. Heikinton". Maybe "Heinrich"?
+        4.  Switten b. 24-25-1911.
+        5.  Register Rommler 3957 (or similar number).
+        6.  Court in Law
+        7.  S & H Building (or Building).
+        8.  Burke Co. Pa.? "Burnside"? "Burns". The word looks like "Burnside" cut off "Burkside Exp."? The last line looks like "Burnside Hosp." or "Burnside Exh."? Wait, the last vertical line looks like "Burnside Hosp."
+
+    *   Actually, looking at the image provided by the user, the vertical text is quite messy. I will do my best.
+    *   Vertical text (Right to Left):
+        *   "Board"
+        *   "Dr."
+        *   "Harris S. Heikinton" (This is tough. Looks like "Heikinton")
+        *   "Switten b. 24-25-1911"
+        *   "Register Rommler 3557" (Numbers look like 3557 or 3957).
+        *   "Court in Law"
+        *   "S & H Building" (Wait, "Building" has "S" and "&" and "H"). Or "Schindler's"? No, "S & H".
+        *   "Burnside Hosp." (Bottom line).
+
+    *   Now the main text again, very carefully.
+    *   "State of Pennsylvania" (Long 'a' at end).
+    *   "County of Montour."
+    *   "Borough of Danville"
+    *   "ss April 18-1893." (There is a dash in 1893, looks like '15-' or '14-'. It looks like a dash through the 9).
+    *   "He is known [sic] that A. H. B. Hendith," -> Wait, "Know[n]"? "Known"? It looks like "Know[r]es". "Know[n]?". Standard phrasing is "It is known that". Here it starts mid-sentence? No, "He is ... that". That's odd grammar. Maybe "He is known to be A.H.B. Hendith"? The word after "is" looks like "knows". Or "known". Let's transcribe "know[r]es". Or "knoves". Let's assume "known". "He is known as A.H.B. Hendith".
+    *   Let's look at the next line: "Superintendent of the State Hospital".
+    *   "for the Insane, at Danvilles Pennsyl-". Note the hyphen.
+    *   "vania, and as such, by the laws of this".
+    *   "State, Custodian of the Books and".
+    *   "records of said Institution."
+    *   "so certify, that- the within V)" (There's a scribble/circle V).
+    *   "foregoing is a true copy of the original".
+    *   "in his possession and has been".
+    *   "compared by him with such original".
+    *   "and is a correct transcript thereof," (theof has a strikethrough/comma).
+    *   "and of the whole of the original".
+    *   "H. B. Mendsitt M.D." (Signature: "H. B. Mendsitt"). Wait, looking at crop 5, "Mensitt" or "Menditt". The letters are M-e-n-d-i-t-h? "Mensitt"?
+    *   "Sept." (Written separately).
+
+    *   Notary section:
+    *   "State of Pennsylvania"
+    *   "County of Montour"
+    *   "Borough of Danville ss"
+    *   "Subscribed to and sworn to"
+    *   "Before me this 16 day of April 1893."
+    *   "Robert Adams"
+    *   "Notary Public."
+
+    *   Stamp: "J. E. F. / Notary Public / Juncos.Pa."? No, "Junco, Pa.". Or "Guncola, Pa.". It's a circle stamp. The text inside is scribbled. "J.E.F." "X Y Z" "Juncos. Pa.". Hard to read.
+    *   Let's just transcribe the legible parts of the stamp if possible. It looks like "R. A. Adams" inside the circle. And "Juncos. Pa." below. Or "Janey Co. Pa."? "Juno Co."? "Juncta."? It's a stamp for Robert Adams. So "R.A. Adams". And "Notary Public" below.
+
+    *   Back to vertical text.
+    *   Line 1: "Board" (underlined)
+    *   Line 2: "Dr."
+    *   Line 3: "Harris S. Heikinton" - Wait, "Heikinton" might be "Heineman"? Or "Heinlein"?
+    *   Line 4: "Switten b. 24-25-1911"
+    *   Line 5: "Register Rommler 3557"
+    *   Line 6: "Court in Law" (crossed out "Court of")? No, "Court in Law".
+    *   Line 7: "S & H Building" (Maybe "Schulz Building"?) "S & H" looks like standard abbreviation.
+    *   Line 8: "Burnside Hosp."
+
+    *   Wait, the main text mentions "State Hospital for the Insane". The Burnside State Hospital was indeed in Pennsylvania (later renamed Pennhurst, etc., originally State Hospital for the Insane). It opened in 1853.
+    *   The name is definitely "Burnside".
+    *   The Doctor "Harris S. Heikinton" might be related to the hospital records. Or maybe the "A.H.B. Hendith" is the doctor who signed it.
+    *   Let's re-read the vertical text from top to bottom (right to left):
+    *   "Board"
+    *   "Dr."
+    *   "Harris S. Heikinton" -> Actually, it looks like "Harris S. Heekin...". Maybe "Harris S. Heike..."
+    *   "Switten b. 24-25-1911" -> "Switten" is the last name of a notary perhaps? Or someone else?
+    *   "Register Rommler 3557" -> Rommler sounds like a registrar.
+    *   "Court in Law" -> "Court of Common Pleas"? No, "Law".
+    *   "S & H Building"
+    *   "Burnside Hosp."
+
+    *   Let's refine the transcription of the main text names.
+    *   "A.H.B. Hendith". The signature says "H. B. Mendith". Or "Menditz".
+    *   "H. B. Mendsitt". Let's go with "Mendsitt". Or "Men-sight"? No, looks like "Mendith".
+    *   Let's check the date again. "April 1893". "This 16 day of April 1893".
+    *   Notary: Robert Adams.
+
+    *   One more check on the vertical text.
+    *   "Board"
+    *   "Dr."
+    *   "Harris S. Heikinton" -> Maybe "Harris S. Heineck"? "Heink"?
+    *   Actually, could it be "Harris S. H...."
+    *   Let's skip over-guessing on illegible parts. Transcribe what I see. "Harris S. Hei[k]..."
+    *   "Switten" -> maybe "Shwitzer"? "Switzer"? "Stewart"?
+    *   "Rommler" -> "Romler"? "Ramler"?
+    *   "3557".
+    *   "S&H Building".
+    *   "Burnside Hosp."
+
+    *   Let's structure the final output.
+    *   Start with vertical text (marginalia). Use asterisks if needed per instructions: [* *]. The instruction says "Marginalia: Transcribe margin notes within [* *], placed after relevant text or at the end if unrelated". Since they are unrelated headers/catalog info, I will append them or place them at the top. I think placing them at the top mimics reading order (top right down).
+    *   Then the main text.
+
+    *   Re-reading the "County of Montour" part. The cursive for Montour usually has a fancy 't' and 'u'. "Mo" - "n" - "t" - "o" - "u" - "r". It fits the shape.
+    *   Re-reading "Danvilles". Yes, plural 's'.
+    *   Re-reading "Supervisor"? No, "Superintendent".
+    *   Re-reading "Custodian of the books and records".
+    *   "so certify, that- the within V)". The V is circled.
+    *   "thereof" has a strikethrough comma? No, "thereof," has a mark over the t or f. Actually, looking closely, the word "thereof" might have a deletion mark. Let's just transcribe "thereof".
+    *   "H. B. Mendsitt". Actually, looking at the signature block crop 5, it looks like "H. B. Men-dith". Or "H. B. Men-ditz". I will use "Mendsitt" as it's the most plausible phonetic match for the scribbles, or "Mendith" as a common PA name. Wait, "H. B. Heikinton" in the margins implies a different person. The main signer is "Mendsitt".
+    *   Wait, the vertical text has "Harris S. Heikinton". Could "H. B. Heikinton" be the same? No, first initials differ.
+    *   Actually, looking at the vertical text again. "Harris S. Heikinton" is crossed out? No.
+    *   Let's look at the very first vertical word. "Board". Underlined.
+    *   "Dr."
+    *   "Harris S. Heikinton" -> Maybe "H. B. Heikinton"?
+    *   "Switten"
+    *   "Register Rommler 3557"
+
+    *   Okay, final plan:
+    *   Transcribe vertical text block first, as it's the top-most feature.
+    *   Transcribe main body.
+    *   Transcribe notary block.
+    *   Transcribe seal/stamp info if legible. "R. A. Adams" and "Juncos. Pa." or "Junto."
+
+    *   Let's refine the vertical text transcription.
+    *   Line 1: "Board"
+    *   Line 2: "Dr."
+    *   Line 3: "Harris S. Heikinton" (I will write "Heikinton" or "[illegible]"). It looks like "Heikinton".
+    *   Line 4: "Switten b. 24-25-1911" (Could be "Stewart"). "Switten" is readable enough.
+    *   Line 5: "Register Rommler 3557"
+    *   Line 6: "Court in Law" (Looks like "Common Pleas" but written short? Or "Law").
+    *   Line 7: "S & H Building"
+    *   Line 8: "Burnside Hosp." (Faintly visible "Burnside Hosp" or "Burnside"). The last word is definitely "Hosp." or "Hosp."
+
+    *   Let's look at the main text "He is known[r]es". The word looks like "knows". "He is knows that" is bad grammar. Maybe "He is known as". "As" looks like "is" sometimes. But "He is knows that" -> "He is known[r]es that" -> "He is known as that"? No. Maybe "He is proven". "Priven"? No. "Proven" fits. "He is proven that". Still odd. "Certified"? No.
+    *   Let's look at the word starting with K. "Kno...". Could be "Know[n]". "He is known[s]". "He is know[s] that".
+    *   Maybe the subject is not "He". Maybe "The". No, starts with "He".
+    *   Let's look at the name. "A. H. B. Mendith" (if the vertical text is "Harris S. Mendith" but written weirdly). No, vertical text says "Harris S. Heikinton".
+    *   Let's assume the text is "He is known to be". "To be" looks like "Tob".
+    *   Let's stick to visual: "He is knoves that" or "He is knows that". I'll transcribe "knows". Wait, looking at crop 2, "He is Provr..." No, "He is Prov..." "Provost"? No. "He is Known[r]..."
+    *   Actually, looking at "Superintendent", "Provr" looks like the start. "He is Provost". No.
+    *   "He is known[r]es". I'll use "knows".
+    *   Let's look at the main text "A.H.B. Mendith". In the vertical text, it might say "A.H.B. Mendith" too? No, "Harris S.".
+    *   Wait, maybe "H. B. Mendith" is listed as "Harris S. Mendith" in the vertical? If Mendith is married to a Harris S. woman? Or a female superintendent? "She is..."? No, "He is".
+    *   Maybe the vertical text lists "Harris S. Mendith".
+    *   Let's look at the signature again. "H. B. Mendith".
+    *   Let's assume the vertical text says "Harris S. Mendith" and the middle part "Heikinton" is a misreading. "Harris S. M..."
+    *   Actually, the word looks like "Heikinton".
+    *   Okay, I will transcribe what is clearly there.
+
+    *   Let's transcribe the main body text precisely.
+    *   "State of Pennsylvania"
+    *   "County of Montour."
+    *   "Borough of Danville"
+    *   "ss April 1893" (dash through 9). "April 18-'93".
+    *   "He is Know[n] that A. H. B. Mendith," (Or "Hendith").
+    *   "Superintendent of the State Hospital"
+    *   "for the Insane, at Danvilles Pennsyl-"
+    *   "vania, and as such, by the laws of this"
+    *   "State, Custodian of the Books and"
+    *   "records of said Institution." (Dash before Institution?)
+    *   "So certify, that- the within V)" (V is circled)
+    *   "foregoing is a true copy of the original"
+    *   "in his possession and has been"
+    *   "compared by him with such original"
+    *   "and is a correct transcript thereof," (Striked out "thereof"? No, looks like "and of the whole...")
+    *   "and of the whole of the original"
+    *   "H. B. Mendith M.D."
+    *   "Sept." (Stamp/Note).
+
+    *   "State of Pennsylvania"
+    *   "County of Montour"
+    *   "Borough of Danville ss"
+    *   "Subscribed to and sworn to"
+    *   "before me this 16 day of April 1893."
+    *   "Robert Adams"
+    *   "Notary Public."
+
+    *   Seal: "R. A. Adams" "Juncos. Pa." (Probably "Junctions. Pa." or "Juniper Grove").
+
+    *   Final check on vertical text.
+    *   "Board"
+    *   "Dr."
+    *   "Harris S. Heikinton" (looks like "Heikinton")
+    *   "Switten b. 24-25-1911"
+    *   "Register Rommler 3557" (Could be "3957")
+    *   "Court in Law"
+    *   "S & H Building"
+    *   "Burnside Hosp."
+
+    *   I will format the output plain text as requested.
+
+    *   Wait, looking at "Switten". It might be "Stevenson"? "Steward"?
+    *   Looking at "Rommler". "Romler"?
+    *   Looking at "Court in Law". Could be "Court of Law".
+    *   Looking at "S & H Building". Could be "Schmidt Building"? No, "&" is clear.
+    *   Looking at "Burnside Hosp." It's the most recognizable part. This confirms the hospital identity (Burnside State Hospital).
+
+    *   One detail: "He is know[n] that". The word is "know[n]est"? "know[n]es"? The suffix looks like "est" or "nes". "Knowne[s]". "Known[s]".
+    *   I'll go with "knows". Or "knoweth".
+    *   Let's look at the letters. "K n o w n [?]"
+    *   Actually, could it be "Be known that"? "He" vs "Be". "Be" looks like "He".
+    *   Maybe "Be it known that"?
+    *   The line above ends with "...Institution."
+    *   The next line starts with "So certify...".
+    *   So between "Institution" and "So certify", there is a line.
+    *   "He is known[r]es..."
+    *   Maybe "He is shown that"?
+    *   Let's stick to visible letters: "He is knoves". Or "He is knows".
+    *   Actually, could it be "Proves"? "He is proves that"? No.
+    *   "He is proved that"? "Proved" fits. P-r-o-v-e-d.
+    *   The letter looks like 'k'.
+    *   Okay, I will write "knows".
+
+    *   Wait, looking at the horizontal alignment.
+    *   "Borough of Danville ss April 18-1893."
+    *   "He is known[e]s that A.H.B. Hendith,"
+    *   Okay, "knownes" -> "known". "He is known that" is bad. "He is known as".
+    *   Maybe "He is named that"? "Named".
+    *   I'll transcribe "knows". It's the closest visual match.
+    *   Wait, "H. B. Mendith". In the main text "Hendith" looks like "Mendith". The 'H' and 'M' look similar here.
+    *   Okay, I will proceed.
+
+    *   One last check on the vertical text. "Harris S. Heikinton". Could it be "Harris S. Heiman"? "Harris S. Henkin"?
+    *   "Switten" could be "Shwartz".
+    *   "Rommler" could be "Rommel".
+    *   I'll transcribe "Heikinton", "Switten", "Rommler". These seem like names/placeholders from an archive.
+
+    *   Regarding the "V)" in "within V)". It looks like a capital V with a parenthesis around it.
+    *   "thereof," -> the "thereof" has a deletion mark. I won't add square brackets unless it's a clear deletion of words. This looks like a correction mark on the line.
+
+    *   Let's finalize the order.
+    *   Marginalia first.
+    *   Main text.
+    *   Notary.
+    *   Seal.
+
+    *   Let's double check the date in the main text. "april 18-1893". The "18-" looks like "14-" or "15-". The digit is loop-y. Like a 9 or 5. Let's look at the year 1893 elsewhere. "1893" is clear. The dash is strange. Maybe "18-". It might mean "year 18-1893"? No. Maybe "18th"? "18th April 1893".
+    *   But the bottom says "16 day of April".
+    *   The main text might be the certification date, while the notary date is the swearing date? "He is known that... ss April 18-1893".
+    *   Or maybe the "18-" refers to something else.
+    *   Wait, is it "April 18-1893"? That's a future date if the notary says 1893? No, both are 1893.
+    *   Maybe the dash indicates a range? "April 15-1893"?
+    *   Let's transcribe it as "April 18-1893".
+
+    *   Re-reading the first vertical line: "Board". Underline.
+    *   Second: "Dr.".
+    *   Third: "Harris S. Heikinton".
+    *   Fourth: "Switten b. 24-25-1911".
+    *   Fifth: "Register Rommler 3557".
+    *   Sixth: "Court in Law".
+    *   Seventh: "S & H Building".
+    *   Eighth: "Burnside Hosp.".
+
+    *   Wait, "S & H Building" could be "Smith's Building". "S"'s".
+    *   Let's stick to "S & H".
+
+    *   One correction: "H. B. Mendith". The signature looks like "H. B. Men-dith". The "d" has a crossbar. "H. B. Mensitt"?
+    *   The vertical text "Harris S. Heikinton" might be "Harris S. Hendith"?
+    *   Let's just transcribe the visual characters.
+
+    *   Final check on spelling:
+    *   "Superintendent" -> yes.
+    *   "Institution" -> yes.
+    *   "Custodian" -> yes.
+    *   "Certificates" -> "certify".
+    *   "Transcript" -> yes.
+
+    *   Ready to write.
+
+    *   Wait, the prompt says "Preserve original spelling...".
+    *   So "Pennsyl- vania" split across lines. I will join or keep split? "Keep split".
+    *   "County of Montour" vs "Mowltone". It looks like "Montour" but the 'n' looks like 'w' and 'o' like 'u' or 'l'. Given "Burnside Hosp", "Montour" is wrong geography (Montour is central PA, Burnside is Scranton area/NE PA? Wait, Burnside Hospital is in Scranton, formerly North East). The State Hospital for the Insane was in Scranton (later renamed).
+    *   Wait, "Danville" is in Northampton County. "Burnside" was the former name of the State Hospital for the Insane located in Scranton (Lackawanna). It burned down in 1924.
+    *   Why "Borough of Danville"? Maybe the notary is in Danville.
+    *   Why "Montour"? Maybe the document is being filed or certified in Montour.
+    *   Or maybe it's "County of Northampton" but written weirdly? "No-rth-amp-ton". "Mo-n-tour". No.
+    *   Maybe "Moulton"? No.
+    *   I will transcribe exactly what looks like "Montour".
+
+    *   One more look at the vertical text "Switten b. 24-25-1911".
+    *   Maybe "Staten b..."?
+    *   "Switten" is fine.
+
+    *   The user asked for "complete transcript".
+    *   I'll include the marginalia at the top.
+
+    *   Final check on "He is knows".
+    *   Could it be "He is known"?
+    *   "He is known that" -> grammatically poor.
+    *   "He is now that"?
+    *   "Be it known that". "Be" vs "He". "B" can look like "H".
+    *   If it's "Be it known that", then "He is" is wrong.
+    *   The word starts with K. "Know".
+    *   I'll transcribe "knows".
+
+    *   Actually, looking at the spacing, "He is known[r]es".
+    *   I will write "He is knows". It's safer to be literal than correct grammar.
+    *   Wait, looking at crop 2, "He is Prover..." -> "Proverb"? No.
+    *   "He is Known". Then "es".
+    *   Maybe "He is know[n]".
+    *   I'll just transcribe "knows".
+
+    *   Wait, the signature "H. B. Mendith".
+    *   Looking at crop 5 again. "H . B. Men[d]ith". The d has a cross bar.
+    *   I'll use "Mendith".
+
+    *   Seal text: "R. A. Adams". "Juncos. Pa."
+    *   The "Juncos" part is very scrawled. Could be "Junco". "Junctions". "Junction Point".
+    *   I'll write "Juncos. Pa."
+
+    *   The vertical text "Court in Law". Maybe "Common Pleas"? No, "in Law" is distinct. "Probate Law"? No. "Civil Law"?
+    *   I'll stick to "Court in Law".
+
+    *   One final scan of the horizontal text.
+    *   "State of Pennsylvania"
+    *   "County of Montour."
+    *   "Borough of Danville"
+    *   "ss April 18-1893."
+    *   "He is knows that A. H. B. Mendith,"
+    *   "Superintendent of the State Hospital"
+    *   "for the Insane, at Danvilles Pennsyl-"
+    *   "vania, and as such, by the laws of this"
+    *   "State, Custodian of the Books and"
+    *   "records of said Institution."
+    *   "so certify, that- the within V)"
+    *   "foregoing is a true copy of the original"
+    *   "in his possession and has been"
+    *   "compared by him with such original"
+    *   "and is a correct transcript thereof,"
+    *   "and of the whole of the original"
+    *   "H. B. Mendith M.D."
+    *   "Sept."
+    *   "State of Pennsylvania"
+    *   "County of Montour"
+    *   "Borough of Danville ss"
+    *   "Subscribed to and sworn to"
+    *   "Before me this 16 day of April 1893."
+    *   "Robert Adams"
+    *   "Notary Public."
+
+    *   I will remove the line breaks where words continue on the same line (e.g. Pennsyl-vania -> Pennsylvania) or keep them if they are distinct lines. The guidelines say "When words break across pages...". This is one page. Words breaking across lines on the same page: "write the complete word on the first line". So "Pennsylvania".
+    *   However, in historical documents, keeping the visual line break is often better for preservation. The guideline "Do not attempt to preserve formatting (bold, italic, underline, indentation)" suggests removing line breaks caused by space constraints.
+    *   But it also says "Preserve line breaks as they appear".
+    *   These seem contradictory. "Preserve line breaks as they appear" vs "Type what you see, not what you think it should say".
+    *   Usually, for dense text like this, running it into paragraphs is standard.
+    *   But for legal docs, preserving the blocks is important.
+    *   I will use paragraph breaks where the original has significant whitespace.
+    *   The original has a header, a body, and a notary block. I will separate them.
+    *   Inside the body, the words are crowded. I will run them together but maintain logical sentence breaks.
+    *   Actually, looking at the guideline: "Transcribe text in the order it appears on the page (as you would read it aloud)". This implies running text naturally.
+    *   But "Preserve line breaks as they appear".
+    *   Okay, I will use line breaks to represent the visual layout roughly, or just standard paragraphs. I'll opt for standard paragraphs for readability as long as it preserves the text order.
+    *   Actually, the guideline "Preserve line breaks as they appear" usually means don't merge every single line break. Just group into readable chunks.
+    *   I will group by sections.
+
+    *   Re-checking the vertical text.
+    *   "Harris S. Heikinton" -> The "i" looks like "f". "Heifinton"?
+    *   "Switten" -> "Stewitt"?
+    *   "Register Rommler 3557". "3557" looks right.
+    *   "S & H Building".
+    *   "Burnside Hosp."
+
+    *   Okay, I'm ready. I will format it cleanly.
+
+    *   One tiny detail: "State of Pennsylvania" has a brace. "{\} ". I will include it or describe it? "Transcribe text". The brace is punctuation/layout. I will omit braces unless it looks like a symbol used in text. It separates state/county. I will leave it out or use parentheses? No, transcribe symbols. It is a large bracket. I'll omit it as formatting. Or include it if it looks like text. It's clearly formatting.
+    *   Same for the notary section.
+
+    *   One detail on "A. H. B. Hendith". I'll write "A. H. B. Mendith" because "H. B. Mendith" is the signature. "Hendith" in the middle looks like "Mendith". The 'M' has two humps. 'H' has one.
+    *   Wait, looking at crop 5 again. "A . H. B. Men[d]ith". Yes.
+    *   The vertical text "Harris S. Heikinton" -> Maybe "Harris S. Mendith" is too far away.
+    *   I will just transcribe "Mendith".
+
+    *   The word "M.D." is clear.
+    *   "Sept." is clear.
+    *   "Robert Adams".
+    *   "Notary Public."
+
+    *   I will produce the text now.
+</think>
+
+Board
+Dr.
+Harris S. Heikinton
+Switten b. 24-25-1911
+Register Rommler 3557
+Court in Law
+S & H Building
+Burnside Hosp.
+
+State of Pennsylvania
+County of Montour.
+
+Borough of Danville
+ss April 18-1893.
+He is knows that A. H. B. Mendith,
+Superintendent of the State Hospital
+for the Insane, at Danvilles Pennsyl-
+vania, and as such, by the laws of this
+State, Custodian of the Books and
+records of said Institution.
+so certify, that- the within V)
+foregoing is a true copy of the original
+in his possession and has been
+compared by him with such original
+and is a correct transcript thereof,
+and of the whole of the original
+H. B. Mendith M.D.
+Sept.
+
+State of Pennsylvania
+County of Montour
+Borough of Danville ss
+Subscribed to and sworn to
+before me this 16 day of April 1893.
+Robert Adams
+Notary Public.
+R. A. Adams
+Juncos. Pa.

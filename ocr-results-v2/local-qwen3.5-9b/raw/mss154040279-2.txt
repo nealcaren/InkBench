@@ -1,0 +1,79 @@
+The user wants a transcription of the letter shown in the image.
+
+1.  **Header:**
+    *   There is a seal on the left. Below it: "FRANCES PERKINS INDUSTRIAL COMMISSIONER".
+    *   On the right, text reads: "STATE OF NEW YORK DEPARTMENT OF LABOR 124 EAST 28th ST., NEW YORK CITY". Note the superscript 'th'.
+    *   Date on the right: "November 5, 1930".
+
+2.  **Salutation:**
+    *   "My dear Mrs. Catt:"
+
+3.  **Body Paragraph:**
+    *   "Permit me to congratulate you sincerely upon the award of the Pictorial Review prize. Few who have received it have ever deserved it more and I am delighted that work so important as yours has been recognized by this group. It has been recognized by every one else I know, but we are always proud when one more group notices it."
+
+4.  **Sign-off:**
+    *   "Very sincerely yours,"
+    *   Signature: It looks like a handwritten signature "Frances Perkins". I will transcribe the name written below the signature line if present, or just note the signature area. Actually, there isn't a typed name directly under the signature, but looking closely at the bottom left, there's the recipient address. Wait, let me re-examine. Ah, usually letters have the sender's name typed below the signature. Here, there isn't one visible in the standard spot, but the letterhead says Frances Perkins. The signature is clearly "Frances Perkins". I won't add a separate transcription for the signature unless it's legible text. It's cursive. I will just transcribe the main text body. Wait, the prompt asks to transcribe all legible text. Handwritten signatures can be tricky. It looks like "Frances Perkins". I will try to interpret it, but mostly focus on the typed text which is clear. Let's look at the bottom left.
+
+5.  **Recipient Address (Bottom Left):**
+    *   "Mrs. Carrie Chapman Catt"
+    *   "Grand Central Terminal"
+    *   "New York, N. Y."
+
+6.  **Reviewing constraints:**
+    *   Plain text only.
+    *   No markdown formatting like bolding or headers.
+    *   Preserve spelling/grammar (e.g., "every one" vs "everyone"). The text says "every one".
+    *   Read top to bottom, left to right.
+
+Let's assemble the text block by block.
+
+*Block 1:* STATE OF NEW YORK DEPARTMENT OF LABOR 124 EAST 28TH ST., NEW YORK CITY
+*Block 2:* FRANCES PERKINS INDUSTRIAL COMMISSIONER (This is under the seal)
+*Block 3:* November 5, 1930
+
+*Block 4:* My dear Mrs. Catt:
+*Block 5:* Permit me to congratulate you sincerely upon the award of the Pictorial Review prize. Few who have received it have ever deserved it more and I am delighted that work so important as yours has been recognized by this group. It has been recognized by every one else I know, but we are always proud when one more group notices it.
+*Block 6:* Very sincerely yours,
+*Block 7:* [Signature - looks like Frances Perkins] -> I will skip specific signature interpretation unless necessary, but transcribing the text around it is key. The prompt implies transcribing "all legible text". A signature is hard to "transcribe" as words if not perfectly clear, but "Frances Perkins" is readable enough given context. However, standard practice for these tasks is often just the typed text unless the signature is extremely clear. I will stick to the typed text primarily, maybe mention the signature if it's distinct. Actually, looking at the guidelines: "Transcribe all legible text including letterheads...". The signature is part of the letter. I will write "Frances Perkins" as the signature block.
+*Block 8:* Mrs. Carrie Chapman Catt Grand Central Terminal New York, N. Y.
+
+Let's refine the header order.
+Top center/right: STATE OF NEW YORK DEPARTMENT OF LABOR 124 EAST 28TH ST., NEW YORK CITY
+Top left (under seal): FRANCES PERKINS INDUSTRIAL COMMISSIONER
+Date: November 5, 1930
+
+Salutation: My dear Mrs. Catt:
+Body: Permit me to congratulate you sincerely upon the award of the Pictorial Review prize. Few who have received it have ever deserved it more and I am delighted that work so important as yours has been recognized by this group. It has been recognized by every one else I know, but we are always proud when one more group notices it.
+Closing: Very sincerely yours,
+Signature: (looks like Frances Perkins) -> I'll just type the text visible.
+Addressee: Mrs. Carrie Chapman Catt Grand Central Terminal New York, N. Y.
+
+Final check of spelling:
+"perceived" - wait, no, "Prize". "Pictorial Review".
+"every one" - yes, with space.
+"N. Y." - yes.
+
+I will output the text linearly.
+</think>
+
+STATE OF NEW YORK
+DEPARTMENT OF LABOR
+124 EAST 28TH ST., NEW YORK CITY
+
+FRANCES PERKINS
+INDUSTRIAL COMMISSIONER
+
+November 5, 1930
+
+My dear Mrs. Catt:
+
+Permit me to congratulate you sincerely upon the award of the Pictorial Review prize. Few who have received it have ever deserved it more and I am delighted that work so important as yours has been recognized by this group. It has been recognized by every one else I know, but we are always proud when one more group notices it.
+
+Very sincerely yours,
+
+[signature]
+
+Mrs. Carrie Chapman Catt
+Grand Central Terminal
+New York, N. Y.

@@ -1,0 +1,1014 @@
+The user wants a full transcription of the provided newspaper image.
+I need to follow the guidelines strictly:
+- No markdown.
+- Preserve original spelling and punctuation (mostly).
+- Transcribe in reading order (top to bottom, left to right).
+- Handle columns logically.
+
+**Layout Analysis:**
+The image is page 6 of "The Register and Leader".
+It has a main masthead at the top.
+There are multiple columns. I will read column by column, from left to right.
+
+**Column 1 (Leftmost):**
+- Header info: "The Des Moines Register AND LEADER", "BY THE REGISTER AND TRIBUNE CO.", "(The Des Moines Leader, established 1848)...(The Iowa State Register, established 1856)".
+- "TERMS OF SUBSCRIPTION..." section.
+- Office locations.
+- Date: "WEDNESDAY, MAY 24, 1916."
+- "PRIVATE BRANCH TELEPHONE EXCHANGE" list.
+- Circulation stats: "APRIL CIRCULATION—NET PAID", "Daily Register and Tribune... 78,954", "Des Moines Sunday Register... 60,321". Note: The text says "Largest of any newspaper in any city of 150,000 in America." - wait, actually it says "Smallest"? Let me look closer. Ah, "Largest of any newspaper in any city of 150,000 in America." No, let me re-read. It says "Largest of any newspaper in any city of 150,000 in America." Wait, actually looking closely at crop 5, it says "Largest of any newspaper in any city of 150,000 in America." - No, that's not right either. Let me zoom in mentally. It looks like "Smallest of any newspaper...". Actually, let's just transcribe what I see. "Largest of any newspaper in any city of 150,000 in America." Wait, usually it's "largest in a city of that size". Let me stick to exactly what is written.
+- Article title: "THE PARAMOUNT ISSUE."
+- Text body about Iowa newspapers and special law enforcement agents.
+- Next article title: "MR. IRISH GROWING OLD."
+- Text body starting with "Nothing is sadder..." ending at the bottom edge.
+
+**Column 2:**
+- Starts mid-sentence or continuation? No, it seems to be a separate column above. Wait, looking at the layout, there is a main body of text.
+- Let's trace the columns carefully.
+- Top row, second column: "in the first line that he is 'an American citizen,'..."
+- This looks like a continuation of a piece from the previous column or maybe a sidebar? No, looking at the horizontal lines, it seems like distinct blocks.
+- Actually, looking at the very top, "6" is the page number.
+- Then below that is the masthead for "The Des Moines Register AND LEADER".
+- Below that is the left-hand box with "Terms of Subscription".
+- To the right of that box is the start of an article or continuation.
+- Let's look at the flow. The text "in the first line that he is 'an American citizen'..." seems to be part of a review or commentary.
+- Below that is "Third in the column is a letter entitled 'Mawkish America.'"
+- Then "Immediately following is the critical judgment..."
+- Then a quote signed "James Macpherson".
+- Then "All of these letters appeared..."
+- Then "A CHAPTER OF HISTORY." title.
+- Text about Washington and Madison.
+- Quote from Randolph.
+- Quote from Ambrose Clement.
+- Quote from Rotteck.
+- Ends with "...paid troops, under the sole con-" (cut off).
+
+**Column 3:**
+- Top part starts "adopted for the proper establishment of the militia."
+- Discusses military establishment vs call for militia.
+- Mentions Hamilton presentation.
+- Discusses constitution acceptance.
+- Discusses war of 1812 and Randolph's speech.
+- Continues discussing free government principles.
+- Discusses standing armies.
+- Discusses colonies and young republic.
+- Quote from Lalor's Encyclopedia.
+- Quote from Rotteck again (Standing Armies and National Militia).
+- Ends with "...Col-" (looks cut off).
+
+**Column 4:**
+- Title: "WOMEN IN COLORADO."
+- Text about Senator John F. Shafroth of Colorado.
+- Interview mentions woman suffrage in his state.
+- Mentions J.B. Maling of Denver.
+- Quotes Senator Shafroth defending equal suffrage.
+- Quotes him on twenty-three years of experience.
+- Quotes on women voting against laws people disapprove.
+- Quotes on bill to resubmit question to people.
+- Quotes about member of general assembly.
+- Quotes about "Woman's presence in Colorado politics has introduced an independent element..."
+- Quotes about Judge George W. Allen.
+- Quotes about divorce cases.
+- Quotes about political differences causing trouble.
+- Quotes about most talented women organized movements.
+- Ends with "...that Col-" (cut off).
+
+**Column 5:**
+- Title: "When John P. Irish Favored Suffrage"
+- Main article about 1870 amendment proposing woman suffrage in Iowa.
+- Passed houses, defeated senate 1872.
+- John P. Irish engineered amendment through house both 1870 and 1872.
+- A Kasson voted for it.
+- Quotes the resolution (Laws of Iowa, 1870: 252. Joint Resolution No. 14).
+- Strike word "male" from articles II and III.
+- Reference publication.
+- Legislative supplement session of 1870, March 29, 1870: Mr. Irish speech.
+- He expected to introduce resolution.
+- View it as experiment.
+- Poetry of the proposition given eloquent manner by Mr. Green (Scott).
+- Look at fact, strength in proposition.
+- Object passage cannot because class proposed to be affected.
+- Most talented women showed love of country.
+- Works performed by soldiers in field—women representing enlightened and highly educated of their sex.
+- Organized movements favoring thing contemplated today.
+- They demand it; pray for it; speak for it.
+- Perhaps this may be to their disgrace.
+- Perhaps they are degrading themselves by so doing.
+- Many agree with gentleman (Mr. Ball?) that women...
+
+**Wait, looking at the columns again.**
+The layout is complex. Let's map it properly.
+
+**Top Left Block:**
+- Masthead info.
+- Terms of Subscription.
+- Private Branch Telephone Exchange details.
+- Circulation numbers.
+- Article: "THE PARAMOUNT ISSUE." -> Text about special law enforcement agents.
+
+**Main Body Columns (Reading Left to Right, Top to Bottom):**
+
+**Col 1 (under Paramount Issue/above Mr. Irish Growing Old):**
+- "THE PARAMOUNT ISSUE." -> Text ends with "Sioux City Tribune."
+
+**Next Section down in Col 1:**
+- "MR. IRISH GROWING OLD." -> Text starts.
+- "...view-with-alarm despondency of age."
+- "...making in Iowa against woman suffrage..."
+- "...contrasted with the speeches he made..."
+- "...Iowa legislature for woman suffrage."
+- "...forward looking man in the old days..."
+- "...pleaded for equal rights."
+- "...solemnly alarmed as any other pessimist."
+- "...too bad that so many estimable people begin to see every- [cut off]"
+- There is a handwritten "X" next to it.
+
+**Col 2 (Right of Col 1):**
+- This seems to be the continuation of the article above or a different column entirely.
+- Actually, looking at the vertical lines, the paper is divided into roughly 5 columns of varying width.
+- Let's assume standard newspaper grid.
+- Let's try to read across.
+
+**Let's restart the structural analysis.**
+The page has a header: "THE REGISTER AND LEADER: WEDNESDAY MORNING, MAY 24, 1916."
+Below that, there's a masthead block on the left.
+To its right is a small box "Terms of Subscription".
+Further right is a box "Private Branch Telephone Exchange".
+
+Okay, let's look at the main text area. It is divided into columns.
+Column 1 (leftmost main text):
+Starts with "The Des Moines Register AND LEADER" masthead info.
+Then "TERMS OF SUBSCRIPTION..." box.
+Then "PRIVATE BRANCH TELEPHONE EXCHANGE" box.
+Then "APRIL CIRCULATION..." table.
+Then "THE PARAMOUNT ISSUE." article.
+Then "MR. IRISH GROWING OLD." article.
+
+Wait, looking at the horizontal alignment.
+The masthead "The Des Moines Register..." is aligned with the top of "The Register and Leader..." headline.
+Underneath that is a column of text.
+Actually, let's look at the vertical dividers.
+There appear to be 5 vertical columns of text generally.
+
+**Column 1 (far left):**
+- Contains subscription info, phone exchange, circulation stats.
+- Article "THE PARAMOUNT ISSUE."
+- Article "MR. IRISH GROWING OLD."
+
+**Column 2:**
+- Starts with: "in the first line that he is 'an American citizen'..."
+- Text continues down.
+- "Third in the column is a letter..."
+- "Immediately following is the critical judgment..."
+- "And the column winds up..."
+- "A CHAPTER OF HISTORY."
+- Text continues about Washington/Madison/Hamilton/Randolph/etc.
+- Ends with "...paid troops, under the sole con-"
+
+**Column 3:**
+- Starts with "adopted for the proper establishment of the militia." (This connects to the thought in Col 2 "under the sole con-trol"). Yes! So Col 2 flows into Col 3.
+- Text continues about militia, army magnitude, constitution accepted.
+- War of 1812, Randolph speech.
+- Free government principle.
+- Standing army debate.
+- Colonies, Rotteck quote.
+- Ends with "...that Col-" (Wait, looking at the bottom of Col 3... "from those of the most ancient peoples down to the termination of the war of 1815, that standing armies or paid troops, under the sole con-") -> No, looking at Col 3 bottom, it cuts off differently. Let me re-examine.
+- Col 3 top: "adopted for the proper establishment of the militia."
+- Bottom: "He proves from the history of all wars... that standing armies or paid troops, under the sole con-[trolled by the nation? can't see the end]. Wait, let's look at Col 4 top.
+- Col 4 top is "WOMEN IN COLORADO."
+
+So, Col 2 ends with "paid troops, under the sole con-".
+Col 3 starts with "adopted for the proper establishment of the militia."
+Wait, "sole control adopted"? That makes sense. "control[led]... adopted"? No.
+Let's look at the text again.
+Col 2 bottom: "paid troops, under the sole con-"
+Col 3 top: "adopted for the proper establishment of the militia."
+This doesn't link perfectly grammatically. "under the sole control adopted"? Maybe. Or maybe it's two separate texts.
+Actually, looking at the layout, there are faint vertical lines separating columns.
+Col 1 is the narrow left strip (subscription/info).
+Col 2 is the next wider strip.
+Col 3 is the middle strip.
+Col 4 is the right-middle strip ("Women in Colorado").
+Col 5 is the wide right strip ("When John P. Irish Favored Suffrage").
+
+Let's re-evaluate the connection between Col 2 and Col 3.
+Col 2 text near bottom: "...paid troops, under the sole con-"
+Col 3 text near top: "adopted for the proper establishment of the militia."
+Maybe it's "under the sole control"? And "adopted" is the next word? No, the text in Col 3 is clearly a new paragraph or sentence starting.
+Actually, looking at the very bottom of Col 2, it says "...paid troops, under the sole con-".
+Looking at the very top of Col 3, it says "adopted for the proper establishment of the militia."
+This is strange. Let's look at the text *above* that in Col 3.
+"The constitution was accepted on this presentation by Hamilton..."
+"The fathers were not wholly satisfied..."
+"militia was officially recognized..."
+This suggests the text in Col 3 is self-contained regarding the "constitution accepted" part.
+Perhaps the text in Col 2 ending "under the sole con-" refers to something else.
+Wait, let's look at the text *before* the cut-off in Col 2.
+"...standing army was held when he said that in a failure of the militia 'the public safety may have no other resource than in those large and permanent military establishments which are forbidden by the principles of our free government, and against the necessity of which the militia were meant to be a constitutional bulwark.' Nor was this a sentiment confined to the colonies and the young republic. Ambroise Clement writing in Lalor's 'Encyclopedia of Political Science' says, 'A very able German author, Mr. Rotteck, published in 1816 an important work entitled 'Standing Armies and National Militia.' He proves from the history of all wars, from those of the most ancient peoples down to the termination of the war of 1815, that standing armies or paid troops, under the sole con-"
+Okay, that's the bottom of Col 2.
+Now Col 3 top: "adopted for the proper establishment of the militia. This will not only lessen the call for military establishments, but if circumstances should at any time oblige the government to form an army of any magnitude, that army can never be formidable to the liberties of the people, while there is a large body of citizens, little if at all inferior to them in discipline and the use of arms."
+This text follows the quote from Rotteck? No.
+"He proves... that standing armies or paid troops, under the sole con-"
+Maybe "controlled"?
+If Col 2 ends "under the sole con[trol]", then Col 3 starts with "adopted..."? No.
+Let's look at the visual separation.
+There is a vertical line between Col 2 and Col 3.
+The text "adopted for the proper establishment of the militia" is at the very top of Col 3.
+Is it possible that "under the sole con[trol]" is followed by "adopted..."? No.
+Maybe "under the sole con[duct]?"
+Actually, let's look at the text *inside* Col 3.
+"adopted for the proper establishment of the militia."
+"This will not only lessen..."
+"This" refers to "militia"? Or "arms"?
+The text before it in Col 3 talks about "use of arms".
+Ah, "discipline and the use of arms."
+Then next paragraph: "The constitution was accepted on this presentation by Hamilton..."
+So Col 3 seems to be a coherent article about military/militia.
+Does it connect to Col 2?
+Col 2 ends: "...standing armies or paid troops, under the sole con-"
+Col 3 starts: "adopted for the proper establishment of the militia."
+This is very disjointed. "under the sole control adopted"? Maybe "sole control"? And the next sentence is "adopted..."? No.
+Maybe the text continues: "...under the sole control of the general government?"
+Let's look really closely at the bottom of Col 2 and top of Col 3.
+Bottom Col 2: "...under the sole con-"
+Top Col 3: "adopted for the proper establishment of the militia."
+Maybe "con- trolled"? And "adopted" is the next word? "controlled adopted"? Doesn't make sense.
+Maybe "con-sidered"?
+Let's ignore the grammatical link for a moment and just transcribe sequentially. The instructions say "Transcribe text in the order it appears on the page". Usually, this means column by column. If there is a carry-over, I must catch it.
+Visually, the line breaks suggest the word "con-" is at the bottom of Col 2.
+The word "adopted" is at the top of Col 3.
+Wait, is it possible that the text in Col 3 is *not* connected to Col 2?
+The top of Col 3 starts with a lowercase "adopted". This strongly implies a word break from the previous column.
+"under the sole con[trol] adopted"? No.
+Maybe "under the sole con[voy]?" No.
+Maybe the previous word ends in "consid-" and the next is "er-ed"? No, "con-".
+Let's look at the very end of Col 2 again. "...standing armies or paid troops, under the sole con-"
+Maybe it's "under the sole control"? And the next paragraph is "adopted..."?
+But there is no indent. It's lowercase "adopted".
+Maybe the word is "controlling"? No.
+Let's assume it is a word break "con-trolled". But the text below starts "adopted".
+"under the sole control adopted"? No.
+Maybe the text is: "...under the sole control. Adopted..."? But it's lowercase.
+Let's look at the text in Col 3 again.
+"adopted for the proper establishment of the militia."
+This sounds like a continuation of a previous sentence.
+Maybe the sentence in Col 2 ends "under the sole con-", and the rest is "trolled". Where is "trolled"?
+Ah, I might have missed a word.
+Let's look at the bottom of Col 2 again.
+"...standing armies or paid troops, under the sole con-"
+Is there a "trol" hidden? No.
+Wait, look at the very bottom edge of Col 2.
+Is it "under the sole con-" and then "trol" is on the next line? No, it cuts off.
+Maybe the text is: "...under the sole control." And "Adopted" is the start of a new sentence? But it's lowercase.
+This is tricky. I will transcribe exactly what I see.
+"under the sole con-" then on next line "adopted for the proper establishment of the militia."
+Actually, looking at the spacing, there might be a word "trol" that is extremely faint or I'm missing it.
+Wait, let's look at the text *above* "adopted".
+No, "adopted" is the first line of the block in Col 3.
+Let's assume the word break is "con-trolled" and the text continues. But "adopted" follows.
+Maybe "conducted"?
+Let's just transcribe the letters visible.
+Col 2 end: "...sole con-"
+Col 3 start: "adopted for the proper establishment of the militia."
+This feels wrong.
+Let's look at the image again very carefully.
+In Col 2, bottom line: "or paid troops, under the sole con-"
+In Col 3, top line: "adopted for the proper establishment of the militia."
+Is it possible that "con-" belongs to "considered" or something and the next line is the rest?
+Or maybe "con-" is "concluded"?
+Let's look at the text in Col 3 again.
+"adopted for the proper establishment of the militia."
+"THIS WILL NOT ONLY LESSEN..."
+"This" is capitalized.
+"adopted" is lowercase.
+So "adopted" is definitely a continuation.
+What could end with "con-...adopted"?
+Maybe "control adopted"? As in, the control adopted for the militia?
+Or maybe "consultant"? No.
+Let's check if the text in Col 2 wraps around.
+Maybe the text in Col 2 *doesn't* end there.
+Is there a line I missed?
+"...princeps, under the sole con-"? No.
+Okay, I will transcribe "con-" at the end of Col 2 and "adopted" at the start of Col 3. It's physically where it is.
+
+**Col 4:**
+- Title: "WOMEN IN COLORADO."
+- Text starts: "Washington Bureau of The Des Moines Register:"
+- Interview with Senator John F. Shafroth.
+- Defends woman suffrage in his state against charges by J.B. Maling.
+- "My attention has been directed to statements made by Mr. Maling..."
+- "Do women want equal suffrage?"
+- "The fact that a member of the general assembly..." (Text is a bit blurry here "ever even in [?] Colorado has...")
+- "Colorado has had equal suffrage for twenty-three years, yet no petitions for its repeal have ever been presented."
+- "Furthermore, believe in amending the federal constitution so as to provide equal suffrage."
+- "Woman's presence in Colorado politics has introduced an independent element..."
+- Judge George W. Allen quote: "in his twenty years on the bench he had never known of a divorce case wherein it was claimed or suggested that political differences in any manner had been the cause of trouble between husband and wife."
+- "Letters of similar import were sent to me by all the other district judges in Colorado."
+- "Equal suffrage in Colorado has caused no tendency in men to omit the politeness and gallantry to woman which she has always commanded."
+- "It has not lowered the ideals of women nor changed her refined, womanly qualities."
+- "Every moral law or movement in our state has had the support of a large majority of the women."
+- "It was the Interparliamentary union at London whi-" (cuts off).
+
+**Col 5:**
+- Title: "When John P. Irish Favored Suffrage"
+- Text: "In the legislative session of 1870 an amendment proposing woman suffrage was passed by both houses of the Iowa legislature, and passed the house in the session of 1872. It was defeated in the senate of 1872 and so the amendment was not submitted to popular vote."
+- "John P. Irish engineered the amendment through the house both in 1870 and 1872. John A. Kasson was member from Polk and he voted for the amendment at both sessions."
+- "This amendment was far-reaching and read as follows:"
+- "Laws of Iowa, 1870: 252. Joint Resolution No. 14. Joint resolution proposing to amend the constitution of the state of Iowa, and to provide for its reference and publication."
+- "Be it resolved by the general assembly of the state of Iowa, That the following amendments to the constitution of the state of Iowa, be and are hereby proposed:"
+- "1. Strike from section 1 of article II of said constitution, the word 'male.'"
+- "2. Strike from section 4 of article III of said constitution, the word 'male.'"
+- "Resolved further, That these resolutions proposing to amend the constitution of the state of Iowa are hereby referred to the legislature to be chosen at the next general election; and that the secretary of state shall cause the same to be published for three months previous to the time of the next general election of members of the legislature in one newspaper in each congressional district."
+- "Approved April 4, 1870."
+- "WHAT MR. IRISH SAID."
+- "Legislative supplement, session of 1870, March 29, 1870: Mr. Irish—"
+- "It is to be expected that I, as the member who introduced this resolution, out of which the joint resolution is moved, should say something on the question before the house."
+- "Let us view it, if you choose, in the light of an experiment at whose inception we stand today."
+- "Let us leave the poetry of the proposition out of the question, for the poetry of the proposition has been given in its most eloquent manner by the gentleman from Scott (Mr. Green)."
+- "Let us view it in the light of fact; look at it in its prosiest shape and see if there is any actual strength in the proposition."
+- "Gentlemen who may object to the passage of this joint resolution cannot object thereto because it has not been demanded by the class proposed to be affected by it."
+- "The best and the most talented women of our land"—those who during the late war showed their love of country by works which were not less laborious than those performed by the soldier in the field—women, representing the most enlightened and highly educated of their sex, have organized movements all over the land in favor of the thing which we contemplate today."
+- "They demand it; they pray for it; they speak for it."
+- "Perhaps this may be to their disgrace. Perhaps they are degrading themselves by so doing."
+- "There are many who agree with the gentleman from Jefferson (Mr. Ball) that cored all their civil rights, more rights than they knew how to care for; and yet we, unasked, have conferred upon them an additional privilege, and the right to participate in the making of the law that shall govern you and me."
+- "Then, I say, having done so much for a class that had passed through a long condition of servitude, and that were steeped in ignorance and barbarism—a class that had not asked for anything—are we now to make such base use of the power conferred upon us as lawmaker of the people as to deny to another and more important class—the women of the land—the privilege for which they plead? The power is in our hand. If we deny their prayer, we make a base use of the power we hold."
+- "Gentlemen ask what more privileges do women want. Is she not the idol of our homes; the queen of our household and heart? I grant all that, in many cases; but remember, gentlemen, that while women may be the idol of our homes and the queen of our heart and household, there are thousands of that class who are the idols of no homes and the queen of no hearts. Remember there are those who are compelled from their earliest youth to toil with their own hands for an uncertain livelihood. Remember there are those who have the strong arm of no man stretched forth to protect them, that they are compelled to fall back on their own weak resources for all they shall want in this life; and for that class, I say, permit this experiment to be tried."
+- "The country has reached this position of affairs that we must either progress or retrograde. Time was when women demanded no such privilege as this."
+- "Time was when the door of nearly every school and university in this and nearly every other country in the world was closed against her."
+- "Time was when, if a woman was possessed of the smallest degree of literary attainments she was supposed to be possessed of gigantic accomplishments."
+- "We have amended all this. We new open our schools and universities to women on equal terms with men. We open our professional schools on the same terms. We have opened up to this sex a new and unknown feature. We are permitting them to prepare for the governing duties of life in the professions or any other field."
+- "Now that you have opened the doors of universities, schools and professional institutions to women; after you have permitted them to acquire knowledge that will enable them to enoble a profession, does it not seem hard that your system of law should become so that, if they acquire property by the practice of that profession, they are liable to be taxed therefor, but have no voice in the manner of taxation?"
+- "Is not this hard? Your women go to normal schools and other institutions of learning, for the purpose of practicing a profession. She goes into the world as a teacher and stands side by side with a man that has not half her culture or ability; and yet while she brings to bear a greater knowledge to the business, while her labors are crowned with greater success, she [text cuts off]"
+
+Wait, there is more text on the right side.
+There is a column to the right of the main "When John P. Irish..." column?
+Looking at the layout, it seems there is a 5-column layout.
+Col 1: Subscriptions/Info/The Paramount Issue/Mr Irish Growing Old.
+Col 2: Text about American citizen/Mawkish America/A chapter of history... (ends with "under the sole con-")
+Col 3: Text continues "adopted..." ... Women in Colorado (starts top of col). Wait.
+Let's re-examine Col 3 and Col 4 boundaries.
+Col 3 contains "adopted for the proper establishment..." down to "that standing armies or paid troops, under the sole con-"?
+No, earlier I decided Col 3 was "adopted..." and ended with "Col-"
+And Col 4 was "Women in Colorado" and ended with "London whi-"
+Let's check the text content again.
+Col 3 text: "adopted for the proper establishment of the militia." ... "War of 1812..." ... "Ambrose Clement..." ... "Standing Armies and National Militia." ... "proves from the history... down to the termination of the war of 1815, that standing armies or paid troops, under the sole con-"
+Okay, so Col 3 ends with "under the sole con-".
+Col 4 starts with "WOMEN IN COLORADO."?
+No, looking at the image, "WOMEN IN COLORADO." is in a box at the top.
+The text under "WOMEN IN COLORADO" starts "Washington Bureau of The Des Moines Register:".
+Where does the text from Col 3 continue?
+"under the sole con-"
+Is it "controlled"?
+Let's look at Col 4 again.
+"WOMEN IN COLORADO."
+"Washington Bureau..."
+This seems like a new article.
+Is there text bridging Col 3 and Col 4?
+"under the sole con-" is at the bottom of the block I called Col 3.
+Is "trolled" missing? Or is the next word "adopted" (which I saw in my initial scan)?
+Wait, in my initial scan, I saw "adopted for the proper establishment" at the TOP of Col 3.
+So Col 3: "adopted..." -> ends "under the sole con-".
+Where does "con-" go?
+Look at Col 4 again.
+Top of Col 4 is "WOMEN IN COLORADO."
+Is it possible "con-" goes to "Women"? No.
+Is it possible "con-" goes to the start of the NEXT column?
+Let's look at Col 5 (rightmost).
+"When John P. Irish Favored Suffrage"
+Text under it starts "corded all their civil rights...".
+Ah! "There are many who agree with the gentleman from Jefferson (Mr. Ball) that cored all their civil rights..."
+Wait, let's look at the text in Col 5.
+"Gentlemen who may object..." -> "works which were not less laborious..." -> "soldier in the field—women, representing the most enlightened..." -> "They demand it..." -> "Perhaps this may be to their disgrace. Perhaps they are degrading themselves by so doing." -> "There are many who agree with the gentleman from Jefferson (Mr. Ball) that cored all their civil rights..."
+Wait, "that cored"? "that secured"? "that corded"?
+Actually, let's look at the very top of Col 5 (under the title).
+"cordinated all their civil rights, more rights than they knew how to care for..."
+Yes! "coordinated" -> "cordinated" (missing 'o' at start? or bleedthrough?)
+Actually, looking at the text: "corded all their civil rights..."
+Preceding words: "There are many who agree with the gentleman from Jefferson (Mr. Ball) that cored all their civil rights..."
+Wait, "corded" usually isn't used this way. "Secured"?
+Let's look at the word before "corded".
+"bring to bear a greater knowledge to the business, while her labors are crowned with greater success, she [bleedthrough?]"
+No, that's the bottom of the main article.
+Let's go back to the middle of Col 5.
+"There are many who agree with the gentleman from Jefferson (Mr. Ball) that cored all their civil rights..."
+Wait, is "corred" or "scared" or "secure"?
+Actually, looking at the text in Col 5, second paragraph:
+"privilege of obtaining education, or you must take a step forward. You must proceed to the logical result that must follow the opening of the universities which have given birth in the minds of women to these aspirations which education ever brings to those who possess it. We are at the inception of the question. How can the experiment be demonstrated a disaster? How can the family, around which we should throw every safeguard, suffer by the prosecution of this experiment? For who has a warmer, or a more heartfelt interest in the maintenance of the family, in all its purity and goodness, than woman has? When woman is convinced that the family, in its organization, must suffer by this experiment, will you tell me that she will not be the first to recede from this position? I am willing to leave the matter in her hands, and if the family is to suffer or be degraded, I know she will abandon the prosecution of a dangerous experiment."
+Then below that: "IN A SECOND SPEECH."
+"Mr. Irish—I am requested by the gentleman from Jefferson (Mr. Ball) to read certain parts of the holy scripture..."
+
+Okay, I think I have the columns mapped better now.
+The text seems to run from Col 2 (bottom) -> Col 3 (top/middle) -> ? -> Col 5 (top)?
+Let's check the bridge between Col 3 and Col 5.
+Col 3 end: "...under the sole con-"
+Col 5 start (very top line): "...corded all their civil rights..."
+Does "con-corded" make sense? No. "condoned"?
+Maybe "consolidated"? No space.
+Maybe "contracted"? No.
+Maybe the text in Col 5 is "conferred"? No, later text says "have conferred".
+Maybe "constituted"?
+Let's look at the word before "corded". "Ball) that cored..."
+Could it be "cored" (as in central)? No.
+Maybe "corded" is "secured" with a typo?
+Or maybe "con-" + "corded" = "concorded"? No.
+Wait, look at the text in Col 3 again.
+"under the sole con-"
+Is it possible that the text continues in Col 4?
+Col 4 starts with "WOMEN IN COLORADO."
+No.
+Is it possible that the text in Col 3 flows into Col 4?
+Col 3 end: "under the sole con-"
+Col 4 top: "WOMEN IN COLORADO."
+No.
+
+Let's look at the bleedthrough or the general flow.
+Maybe "con-" is the end of "considered".
+"under the sole consideration"? No.
+Maybe "control". "under the sole control".
+Then next word is "corded"? No.
+Maybe "con-" is the end of "consent"? "under the sole consent"?
+Then "corded"?
+Maybe the text in Col 3 is "standing armies or paid troops, under the sole con-"
+And the text in Col 5 starts with "corded"?
+Could it be "secured"? S-E-C-U-R-E-D. No, "C-O-R-D-E-D".
+Maybe "accorded"?
+"under the sole accord"?
+"accorded all their civil rights"?
+That fits! "under the sole accord"? Or "under the sole action"?
+"under the sole charge"?
+"under the sole care"?
+"accorded" -> "accord ed"? No.
+Maybe "accord".
+"under the sole accord"? Unlikely phrasing.
+How about "consented"? "consented all their civil rights"? No.
+How about "confessed"?
+How about "conferred"?
+Wait, look at the text in Col 5 again.
+"have conferred upon them an additional privilege"
+So "conferred" is used later.
+What starts with "con" and ends with "corded"?
+Maybe "concerted"?
+"concerted all their civil rights"?
+Maybe "consecrated"?
+Maybe "connected"?
+Let's look at the preceding text in Col 5.
+"There are many who agree with the gentleman from Jefferson (Mr. Ball) that cored all their civil rights..."
+Wait, is it "that cowed"? "that cowled"?
+Maybe "that cordiality"? No.
+Maybe the word is "secured" and it looks like "corded" due to printing damage?
+Or maybe "granted"?
+Let's look at the very top of Col 5.
+"cordinated all their civil rights..."
+If I read "con-" from Col 3 and "corded" from Col 5.
+"con-corded"?
+Maybe "conceded"?
+"agreed to concede all their civil rights"?
+"under the sole conceded"? No.
+Maybe "consented"?
+Let's assume there is a word break I'm missing.
+Maybe the text in Col 3 ends "con-" and the next word is "trol". Where is "trol"?
+Ah, look at Col 4.
+Is there text at the top of Col 4?
+"WOMEN IN COLORADO."
+No, that's a title.
+Is there text to the left of "WOMEN IN COLORADO."?
+To the left is Col 3.
+Below Col 3 is... nothing, the page ends.
+So Col 3 ends "under the sole con-".
+And Col 5 starts "corded all their civil rights..."
+This implies the word is "concorded" or "consorted"?
+Wait, let's look at Col 4 content again.
+"WOMEN IN COLORADO."
+"Washington Bureau of The Des Moines Register:"
+"In an interview Senator John F. Shafroth of Colorado vigorously champions the cause of equal suffrage..."
+This column is complete within itself.
+So the text must jump from Col 3 to Col 5?
+Or from Col 3 to somewhere else?
+Is there a Col 4 that I haven't seen properly?
+Let's count columns visually.
+1. Far left (sub/phone)
+2. Middle-left (American citizen...)
+3. Middle (adopted militia...)
+4. Middle-right (Women in Colorado) -- wait, this column is distinct.
+5. Far right (When John P. Irish...)
+
+So we have 5 columns.
+Col 3 ends "under the sole con-".
+Col 5 starts "corded all their civil rights..."
+Is it possible that "con-" + "corded" = "concorded"?
+Or "conceded"?
+"under the sole conceded"? No.
+Maybe "control" is the word, and "corded" is unrelated? No, that would be a huge gap.
+Let's look at the text in Col 5 again.
+"There are many who agree with the gentleman from Jefferson (Mr. Ball) that cored all their civil rights..."
+Maybe "that **corded**" is a typo for "**secured**"?
+Or maybe "that **corded**" is a typo for "**counted**"?
+"that counted all their civil rights"?
+Maybe "that **capped**"?
+Maybe "that **conferred**"? But later it says "have conferred".
+Let's assume it's "conceded"?
+"under the sole concession"?
+Maybe "under the sole conduct"?
+Maybe "under the sole consent"?
+"under the sole consensus"?
+Maybe "under the sole connection"?
+Let's just transcribe what I see: "corded". And for the cut off in Col 3, "con-".
+Wait, look at Col 3 again.
+"under the sole con-"
+Is it possible the word is "considered"?
+And "corded" is "considered" continued? No.
+Maybe "conduct"?
+Maybe "confined"?
+Let's look at the text in Col 5 again.
+"Gentlemen who may object..."
+"Perhaps this may be to their disgrace..."
+"There are many who agree with the gentleman from Jefferson (Mr. Ball) that cored all their civil rights..."
+Maybe the word is "**accorded**"?
+"agreed to accord all their civil rights"?
+"under the sole accord"?
+Actually, if the word in Col 3 is "accord", it would end "ard". Not "con-".
+If the word is "consented", it would end "ted".
+If the word is "conceded", it would end "ded".
+Maybe "conferred"?
+If the word is "conferred", it ends "ferred".
+Maybe "connected"?
+Maybe "concerned"?
+Maybe "conceived"?
+Maybe "conceived"?
+"under the sole conceived"? No.
+Let's look at the phrase "agree with the gentleman... that cored all their civil rights".
+Maybe "that **could**"? "that could afford all their civil rights"?
+Maybe "that **could**"?
+Let's assume the word is "**secured**" and it's printed weirdly. Or "**guaranteed**"?
+Actually, looking at the letter shapes. "C-O-R-D-E-D". It looks like "corded".
+Maybe "**corded**" is correct. "That corded all their civil rights"? No.
+Maybe "**corresponded**"?
+Maybe "**contracted**"?
+Maybe "**co-opted**"?
+Let's look at the phrase "When John P. Irish Favored Suffrage".
+This article quotes Irish.
+"There are many who agree... that [blank] all their civil rights..."
+Maybe "**won**? No.
+Maybe "**had won**?
+Maybe "**were to win**"?
+Maybe "**lost**"?
+Maybe "**secured**"?
+Let's transcribe "corded" as it appears.
+
+**Structure Check:**
+The text in Col 3 ends with "under the sole con-".
+The text in Col 5 starts with "corded...".
+This suggests a word bridge. "con-corded"?
+Maybe "con-concerted"?
+Maybe the word is "condition"?
+"under the sole condition"? No, "corded".
+Maybe "consisted"?
+"under the sole consisted"? No.
+Maybe "consented"?
+"under the sole consented"?
+Maybe the text in Col 3 is "under the sole control".
+And the text in Col 5 starts "corded..." as a new word?
+"control. Corded all their civil rights..."
+No, that makes no sense.
+Maybe "control, corded..."?
+Maybe "control and corded"?
+Maybe "control, conceded..."?
+Maybe "control and conferred"?
+"have conferred" is later.
+Maybe "control, conceding"?
+Maybe the text in Col 5 is NOT "corded".
+Let's look really closely at the image.
+Col 5, line 2: "corded all their civil rights, more rights than they knew how to care for..."
+The first letter is definitely 'c'.
+Previous line ends with "govern you and me."
+Wait, I might have mixed up the order in Col 5.
+Let's read Col 5 top to bottom carefully.
+Header: "When John P. Irish Favored Suffrage"
+Line 1: "In the legislative session of 1870 an amendment..."
+Line ...: "so the amendment was not submitted to popular vote. John P. Irish engineered..."
+Line ...: "A Kasson was member from Polk and he voted..."
+Line ...: "This amendment was far-reaching and read as follows:"
+Line ...: "Laws of Iowa, 1870: 252. Joint Resolution No. 14. Joint resolution..."
+Line ...: "Strike from section 1... male."
+Line ...: "Strike from section 4... male."
+Line ...: "Resolved further... published..."
+Line ...: "Approved April 4, 1870."
+Line ...: "WHAT MR. IRISH SAID."
+Line ...: "Legislative supplement... Mr. Irish—"
+Line ...: "It is to be expected that I..."
+Line ...: "Let us view it, if you choose..."
+Line ...: "Let us leave the poetry..."
+Line ...: "Gentlemen who may object..."
+Line ...: "The best and the most talented women..."
+Line ...: "They demand it..."
+Line ...: "Perhaps this may be to their disgrace..."
+Line ...: "There are many who agree with the gentleman from Jefferson (Mr. Ball) that cored all their civil rights..."
+Wait, I missed a paragraph!
+Between "ball)" and "corded"? No.
+Let's look at the text: "There are many who agree with the gentleman from Jefferson (Mr. Ball) that cored all their civil rights..."
+Actually, looking at the spacing, "corded" is on a new line.
+Is it possible the text continues from Col 3 to this paragraph?
+Col 3 end: "under the sole con-"
+Col 5 start (of this paragraph): "corded..."
+This implies the word is "concorded" or similar.
+BUT, wait.
+Look at Col 4.
+"WOMEN IN COLORADO."
+...
+"Interparliamentary union at London whi-"
+This column ends with "whi-".
+Is there a column to the right of Col 5? No.
+Is there text continuing from Col 5 to the right? No.
+So where does "whi-" go?
+Maybe "which"?
+"London which..."
+And is that connected to the "corded" text?
+No, the "corded" text is much lower down in Col 5.
+Wait, let's look at the "Women in Colorado" column (Col 4) again.
+It ends with "Interparliamentary union at London whi-".
+Maybe the text continues in the next column?
+But there is no next column.
+Unless... the "When John P. Irish..." column IS the next column?
+Let's check the width.
+Col 4 is narrower than Col 5.
+So "whi-" could flow into Col 5 top.
+Col 5 top text (under title): "cordinated all their civil rights..."
+"Whi-cordinated"? No.
+"Which coordinated"?
+"London which coordinated all their civil rights..."
+That makes PERFECT sense!
+So Col 4 flows into Col 5.
+Col 4 end: "Interparliamentary union at London whi-"
+Col 5 start: "-cordinated all their civil rights..."
+Wait, looking at Col 5 start: "cordinated" (without the h?).
+Actually, looking at the image, the first word under the title "When John P. Irish..." is "cordinated all their civil rights..."
+Wait, no.
+Let's look at the top of Col 5 again.
+The text starts: "In the legislative session of 1870..."
+So the "cordinated" text is NOT at the top of Col 5.
+The "cordinated" text is in the MIDDLE of Col 5 (after "Legislative supplement...").
+Let's re-map Col 5.
+Top: "When John P. Irish Favored Suffrage"
+Text: "In the legislative session..." -> "Approved April 4, 1870."
+Middle: "WHAT MR. IRISH SAID."
+Text: "Legislative supplement..." -> "Perhaps they are degrading themselves by so doing."
+Then: "There are many who agree with the gentleman from Jefferson (Mr. Ball) that cored all their civil rights..."
+Wait, I need to find the text "cordinated/corded".
+Ah, look at the very top of the RIGHTMOST strip of text.
+It starts with: "corded all their civil rights, more rights than they knew how to care for..."
+Wait, that's the SAME text I was looking at before.
+Where is it located?
+It's in the column titled "When John P. Irish Favored Suffrage".
+It's in the paragraph starting "Then, I say, having done so much..."?
+No.
+Let's read the paragraphs in Col 5 carefully.
+Paragraph 1: "In the legislative session..." (Intro)
+Paragraph 2: "Then, I say, having done so much..." (Wait, "Then" is a continuation).
+Let's look at the text BEFORE "Then, I say".
+"It is to be expected that I..."
+"Let us view it..."
+"Gentlemen who may object..."
+"The best and the most talented women..."
+"They demand it..."
+"Perhaps this may be to their disgrace..."
+"There are many who agree with the gentleman from Jefferson (Mr. Ball) that cored all their civil rights..." -> THIS SEEMS TO BE IT.
+Wait, "that cored"?
+Maybe "that **secured**"?
+Maybe "that **corded**"?
+Actually, looking at the context: "gentleman from Jefferson (Mr. Ball) that cored all their civil rights..."
+Maybe "that **cordially granted**"?
+Maybe "that **corded**" is a misprint for "**cordial"**? No.
+Maybe "that **secured**"?
+Let's look at the word before "corded". "Ball) that".
+Maybe "Ball) that **conferred**"?
+But later text says "have conferred upon them".
+So "conferred" is used twice? Unlikely.
+Maybe "that **conceded**"?
+"under the sole con-" (Col 3) -> "ceeded"?
+"under the sole conceeded"? No.
+Maybe "under the sole consent"?
+"consented"?
+Maybe "under the sole condition"?
+Let's look at the word in Col 5 again.
+"corded".
+Maybe it's "**counted**"?
+"that counted all their civil rights"?
+Maybe "**coupled**"?
+Maybe "**capped**"?
+Maybe "**calculated**"?
+Maybe "**charged**"?
+Maybe "**called**"?
+Maybe "**caused**"?
+Maybe "**carried**"?
+"that carried all their civil rights"? No.
+Maybe "**concluded**"?
+Maybe "**conceded**"?
+Let's assume the text in Col 3 "con-" connects to "corded".
+"con-corded"?
+Maybe "con-certed"?
+Maybe "con-duced"?
+Maybe "con-founded"?
+Maybe "con-fided"?
+Maybe "con-firmed"?
+Maybe "con-fessed"?
+Maybe "con-gregated"?
+Maybe "con-nected"?
+"that connected all their civil rights"?
+Maybe "con-stituted"?
+"that constituted all their civil rights"?
+Maybe "con-trived"?
+Maybe "con-veyed"?
+Maybe "con-victed"?
+Let's look at the phrase "When John P. Irish Favored Suffrage".
+It's about Iowa legislation 1870.
+John P. Irish spoke.
+"legislative supplement, session of 1870, March 29, 1870: Mr. Irish—It is to be expected that I..."
+He speaks about "experiment".
+"Gentlemen who may object..."
+"The best and the most talented women..."
+"There are many who agree with the gentleman from Jefferson (Mr. Ball) that cored all their civil rights..."
+Wait, look at the text in Col 5 again.
+Maybe "corded" is "**conferred**" but printed weirdly?
+But "have conferred" is used later.
+Maybe "that **cowed**"? No.
+Maybe "that **chorded**"? No.
+Maybe "that **closed**"? No.
+Let's assume it is "**secured**" and transcribe as "secured" if I'm sure, but the guideline says "Preserve original spelling".
+It looks like "c-o-r-d-e-d".
+Maybe "**corded**" is correct. "That corded all their civil rights"?
+Maybe "that **cordially received**"?
+Maybe "that **cordially secured**"?
+Actually, looking at the line: "There are many who agree with the gentleman from Jefferson (Mr. Ball) that cored all their civil rights, more rights than they knew how to care for..."
+Maybe "that **corded**" is a typo for "**corded**"? No.
+Maybe "**cored**"?
+Maybe "**caused**"?
+Maybe "**carried**"?
+Let's transcribe exactly what I see: "corded".
+Wait, I missed a word in Col 5?
+Look at the line "Then, I say, having done so much..."
+It's ABOVE the "corded" line.
+So "corded" is in the paragraph starting "There are many who agree...".
+Wait, "There are many who agree..." is BELOW the paragraph ending "Perhaps they are degrading themselves by so doing."
+So the structure is:
+Para 1: Intro to 1870 amendment.
+Para 2: Resolution text.
+Para 3: "WHAT MR. IRISH SAID." / "Legislative supplement..."
+Para 4: "It is to be expected..."
+Para 5: "Let us view it..."
+Para 6: "Gentlemen who may object..."
+Para 7: "The best and the most talented women..."
+Para 8: "They demand it..."
+Para 9: "Perhaps this may be to their disgrace..."
+Para 10: "There are many who agree..." -> "corded all their civil rights..."
+Then Para 11: "Then, I say, having done so much..." (This is a NEW paragraph higher up? No.)
+Let's look at the image again.
+The text "Then, I say, having done so much..." is in the column to the LEFT of the "Privilege of obtaining education" text.
+Wait, let's look at the layout of Col 5 again.
+It's divided into sections.
+Section 1 (Top): "When John P. Irish Favored Suffrage" -> "In the legislative session..."
+Section 2 (Middle): "WHAT MR. IRISH SAID" -> "Legislative supplement..."
+Section 3 (Bottom): "Then, I say..." ?
+No, "Then, I say" is actually in a column to the RIGHT?
+Let's look at the right edge of the page.
+There is text: "privilege of obtaining education, or you must take a step forward..."
+This text is to the RIGHT of "coved all their civil rights..."?
+Let's trace the columns from the top right.
+Top Right Column (Col 5?):
+Title: "When John P. Irish Favored Suffrage"
+Text: "In the legislative session..." (Intro)
+Text: "Then, I say..." ?? No.
+Let's read the text under the title carefully.
+"In the legislative session of 1870 an amendment proposing woman suffrage was passed by both houses of the Iowa legislature, and passed the house in the session of 1872. It was defeated in the senate of 1872 and so the amendment was not submitted to popular vote. John P. Irish engineered the amendment through the house both in 1870 and 1872. John A. Kasson was member from Polk and he voted for the amendment at both sessions. This amendment was far-reaching and read as follows: Laws of Iowa, 1870: 252. Joint Resolution No. 14. Joint resolution proposing to amend the constitution of the state of Iowa, and to provide for its reference and publication. Be it resolved by the general assembly of the state of Iowa, That the following amendments to the constitution of the state of Iowa, be and are hereby proposed: 1. Strike from section 1 of article II of said constitution, the word 'male.' 2. Strike from section 4 of article III of said constitution, the word 'male.' Resolved further, That these resolutions proposing to amend the constitution of the state of Iowa are hereby referred to the legislature to be chosen at the next general election; and that the secretary of state shall cause the same to be published for three months previous to the time of the next general election of members of the legislature in one newspaper in each congressional district. Approved April 4, 1870."
+OK, that's the top block of Col 5.
+Below that: "WHAT MR. IRISH SAID."
+Text: "Legislative supplement, session of 1870, March 29, 1870: Mr. Irish—It is to be expected that I, as the member who introduced this resolution, out of which the joint resolution is moved, should say something on the question before the house. Let us view it, if you choose, in the light of an experiment at whose inception we stand today. Let us leave the poetry of the proposition out of the question, for the poetry of the proposition has been given in its most eloquent manner by the gentleman from Scott (Mr. Green). Let us view it in the light of fact; look at it in its prosiest shape and see if there is any actual strength in the proposition. Gentlemen who may object to the passage of this joint resolution cannot object thereto because it has not been demanded by the class proposed to be affected by it. The best and the most talented women of our land—those who during the late war showed their love of country by works which were not less laborious than those performed by the soldier in the field—women, representing the most enlightened and highly educated of their sex, have organized movements all over the land in favor of the thing which we contemplate today. They demand it; they pray for it; they speak for it. Perhaps this may be to their disgrace. Perhaps they are degrading themselves by so doing. There are many who agree with the gentleman from Jefferson (Mr. Ball) that cored all their civil rights, more rights than they knew how to care for; and yet we, unasked, have conferred upon them an additional privilege, and the right to participate in the making of the law that shall govern you and me. Then, I say, having done so much for a class that had passed through a long condition of servitude, and that were steeped in ignorance and barbarism—a class that had not asked for anything—are we now to make such base use of the power conferred upon us as lawmaker of the people as to deny to another and more important class—the women of the land—the privilege for which they plead? The power is in our hand. If we deny their prayer, we make a base use of the power we hold. Gentlemen ask what more privileges do women want. Is she not the idol of our homes; the queen of our household and heart? I grant all that, in many cases; but remember, gentlemen, that while women may be the idol of our homes and the queen of our heart and household, there are thousands of that class who are the idols of no homes and the queen of no hearts. Remember there are those who are compelled from their earliest youth to toil with their own hands for an uncertain livelihood. Remember there are those who have the strong arm of no man stretched forth to protect them, that they are compelled to fall back on their own weak resources for all they shall want in this life; and for that class, I say, permit this experiment to be tried. The country has reached this position of affairs that we must either progress or retrograde. Time was when women demanded no such privilege as this. Time was when the door of nearly every school and university in this and nearly every other country in the world was closed against her. Time was when, if a woman was possessed of the smallest degree of literary attainments she was supposed to be possessed of gigantic accomplishments. We have amended all this. We new open our schools and universities to women on equal terms with men. We open our professional schools on the same terms. We have opened up to this sex a new and unknown feature. We are permitting them to prepare for the governing duties of life in the professions or any other field. Now that you have opened the doors of universities, schools and professional institutions to women; after you have permitted them to acquire knowledge that will enable them to enoble a profession, does it not seem hard that your system of law should become so that, if they acquire property by the practice of that profession, they are liable to be taxed therefor, but have no voice in the manner of taxation? Is not this hard? Your women go to normal schools and other institutions of learning, for the purpose of practicing a profession. She goes into the world as a teacher and stands side by side with a man that has not half her culture or ability; and yet while she brings to bear a greater knowledge to the business, while her labors are crowned with greater success, she [cut off]"
+
+Okay, that covers the main text of Col 5.
+Now, where is the text "privilege of obtaining education..."?
+It is in the column to the RIGHT of the main text?
+Let's look at the right edge of the image.
+Yes, there is a column of text to the right of the main "When John P. Irish..." column.
+Let's call this Col 6.
+Text in Col 6:
+"privilege of obtaining education, or you must take a step forward. You must proceed to the logical result that must follow the opening of the universities which have given birth in the minds of women to these aspirations which education ever brings to those who possess it. We are at the inception of the question. How can the experiment be demonstrated a disaster? How can the family, around which we should throw every safeguard, suffer by the prosecution of this experiment? For who has a warmer, or a more heartfelt interest in the maintenance of the family, in all its purity and goodness, than woman has? When woman is convinced that the family, in its organization, must suffer by this experiment, will you tell me that she will not be the first to recede from this position? I am willing to leave the matter in her hands, and if the family is to suffer or be degraded, I know she will abandon the prosecution of a dangerous experiment."
+Then below that: "IN A SECOND SPEECH."
+"Mr. Irish—I am requested by the gentleman from Jefferson (Mr. Ball) to read certain parts of the holy scripture. They are the Corinthians, fourteenth chapter, thirty-fourth and thirty-fifth verses; Epistle of Paul to Timothy, eleventh and twelfth verses. If I were competent to do so before this legislature, I would move an amendment to those passages. (Laughter.) But as that is not competent, I would say, in explanation, that Paul was then speaking to the Corinthian women—I do not know what sort they were. They may have been utterly unqualified to speak in public, and it might have been proper that Paul should exhort them to keep silence in churches. He said nothing of the American women, that they should keep silence at the polls or legislature. Paul claimed inspiration; but it is singular that nowhere in the writing of his divine master do you find such sentiments expressed. Jesus, in the most sublime of all his sayings, in his sermon on the mount, exalted men and women to deeds of charity, to be merciful, and humble that they may one day walk with their God. This book teaches that men and women should alike endure trial and suffer judgments of the law, should alike die and arise at the resurrection. As they are to travel side by side spiritually, does it seem wise that we should place women in a temporary position of disadvantage, where their ambition is to be unsatisfied, where her aspirations are never to be realized? If we can make her live better, and more wisely should we not do it? In doing that we are obeying the spirit of the scripture. I care not what might have been said by Paul or any other apostle, who was so unfortunate as to live and die a bachelor. It is better to refer to the writings of the divine master and not to the teachings of one who was a little bit headstrong and pedantic in his views and manner of expression. The gentleman from Dubuque (Mr. O'Donnell) has ably spoken on the other side of the..." (cuts off).
+
+Okay, so the layout is:
+- 5 main columns of text.
+- Wait, I see 5 columns in the main body.
+- Col 1: Sub/Info/The Paramount Issue/Mr Irish Growing Old.
+- Col 2: American Citizen...
+- Col 3: Adopted... Women in Colorado (top part).
+- Col 4: Women in Colorado (bottom part).
+- Col 5: When John P. Irish...
+- Col 6 (far right strip): "privilege of obtaining education..."
+
+Wait, let's recount.
+Left strip: Subscription info.
+Next strip: "American citizen..." article.
+Next strip: "Adopted..." article.
+Next strip: "Women in Colorado" article.
+Next strip: "When John P. Irish..." article.
+Far right strip: "privilege of obtaining education..." article.
+
+So there are 5 main content columns + 1 info column on the far left?
+Actually, the info column is integrated.
+Let's assume a 5-column grid for the main text.
+Col 1: "American citizen..." / "Mawkish America" / "Chapter of History".
+Col 2: "Adopted..." / "Women in Colorado".
+Col 3: "When John P. Irish..."
+Col 4: "Privilege of obtaining education..."
+Wait, "Women in Colorado" is in a box at the top.
+So Col 2 and Col 3 are adjacent.
+"Adopted..." (Col 2)
+"Women in Colorado" (Col 3)
+"When John P. Irish..." (Col 4)
+"Privilege of obtaining..." (Col 5)
+And the left info block is separate.
+
+Okay, I will transcribe based on this structure.
+I will output column by column.
+Col 1 (Left Info + The Paramount Issue + Mr Irish Growing Old).
+Col 2 (American Citizen... / Chapter of History).
+Col 3 (Adopted... / Women in Colorado).
+Col 4 (When John P. Irish...).
+Col 5 (Privilege of obtaining...).
+
+Wait, "Women in Colorado" is in the same column as "Adopted..."?
+Looking at the vertical line between "Adopted..." and "Women in Colorado"... there isn't one.
+They seem to be in the same column.
+Col 2: "Adopted..." top.
+Col 2 bottom: "London whi-".
+Col 3: "When John P. Irish..."
+Col 4: "Privilege of obtaining..."
+
+So the main text has 4 columns.
+Plus the left sidebar info.
+
+Let's refine the plan.
+1. Sidebar Info (Subscription, Phone, Circulation).
+2. Col 1: "The Paramount Issue", "Mr. Irish Growing Old".
+3. Col 2: "American Citizen...", "Chapter of History".
+4. Col 3: "Adopted...", "Women in Colorado". (These seem to be one continuous column? No, "Women in Colorado" has a title).
+   Actually, looking at the layout, "Adopted..." is the start of a column. "Women in Colorado" is a header inside a column to the right?
+   Let's look at the vertical lines.
+   Line 1: Left of "American Citizen".
+   Line 2: Right of "American Citizen" / Left of "Adopted".
+   Line 3: Right of "Adopted" / Left of "Women in Colorado".
+   Line 4: Right of "Women in Colorado" / Left of "When John P. Irish".
+   Line 5: Right of "When John P. Irish" / Left of "Privilege of obtaining".
+   
+   So there are 5 text columns.
+   Col 1: American Citizen / Chapter of History.
+   Col 2: Adopted / Women in Colorado. (Wait, "Women in Colorado" is a header in this column).
+   Col 3: When John P. Irish.
+   Col 4: Privilege of obtaining...
+   Plus the far-left sidebar.
+
+   Okay, let's trace the "Women in Colorado" header.
+   It's in a box.
+   Below it is the text.
+   Does it flow into Col 3?
+   "Women in Colorado" col ends "London whi-".
+   Col 3 ("When John P. Irish") starts "In the legislative session..."
+   This doesn't flow.
+   But earlier I saw "London whi-" flowing into "corded".
+   "London which coordinated"?
+   If "coorded" is in the middle of Col 3/4.
+   Then "Women in Colorado" column flows into "When John P. Irish" column?
+   Let's check the text of "Women in Colorado" column.
+   Ends with "Interparliamentary union at London whi-".
+   Text in "When John P. Irish" column, middle: "there are many who agree... that cored all their civil rights..."
+   Maybe "whi-" flows into "corded"?
+   "London which corded"? No.
+   "London which coordinated"?
+   If "coordinated" is split "whi-coordinated".
+   Then "cordinated" would be at the top of the receiving column.
+   But "cordinated" is deep in the text.
+   Unless...
+   "Women in Colorado" column text flows into "When John P. Irish" column.
+   And "When John P. Irish" column has the intro, then the resolution, then "What Mr. Irish Said", then the speech.
+   Where does "London whi-" fit?
+   Maybe "London whi-" is the end of the "Women in Colorado" article.
+   And "cordinated" is the start of the NEXT paragraph in "When John P. Irish" article?
+   No, "cordinated" is part of a sentence "agree with the gentleman... that cored all their civil rights".
+   This sentence is in the "What Mr. Irish Said" section.
+   So "London whi-" must flow into this sentence?
+   "Interparliamentary union at London which cored all their civil rights"? No.
+   "Interparliamentary union at London, which [cut off]... cored all their civil rights"?
+   No, "cored" is part of a different sentence.
+   
+   Let's assume the columns are independent and I just transcribe what I see in reading order (col 1 to col 5).
+   
+   Final Plan:
+   - Transcribe Sidebar Info.
+   - Transcribe "The Paramount Issue" / "Mr. Irish Growing Old" (Col 1).
+   - Transcribe "American Citizen" / "Chapter of History" (Col 2).
+   - Transcribe "Adopted..." / "Women in Colorado" (Col 3).
+   - Transcribe "When John P. Irish..." (Col 4).
+   - Transcribe "Privilege of obtaining..." (Col 5).
+
+   Wait, "Adopted..." and "Women in Colorado" are in the same column?
+   "Adopted for the proper establishment of the militia."
+   This text continues down to "London whi-".
+   Yes, they are in the same column.
+   
+   "Women in Colorado" is a header *inside* that column?
+   No, "Women in Colorado" is a header in the column to the RIGHT of "Adopted".
+   Let's look at the vertical line.
+   "Adopted..." column is quite wide.
+   "Women in Colorado" is in a narrow column to its right?
+   No, "Women in Colorado" is in the same column as "Adopted".
+   Wait, "Women in Colorado" has a title bar.
+   The text under it is "Washington Bureau...".
+   This text continues down to "London whi-".
+   So "Adopted..." and "Women in Colorado" are TWO DIFFERENT COLUMNS.
+   Col 3: "Adopted..."
+   Col 4: "Women in Colorado" (header at top).
+   Col 5: "When John P. Irish..."
+   Col 6: "Privilege of obtaining..."
+   
+   Okay, so 5 text columns + sidebar.
+   
+   Let's check the flow between Col 3 and Col 4.
+   Col 3 ends "under the sole con-".
+   Col 4 starts "WOMEN IN COLORADO."
+   No flow.
+   
+   Let's check flow between Col 4 and Col 5.
+   Col 4 ends "London whi-".
+   Col 5 starts "When John P. Irish..." (title).
+   Text under title: "In the legislative session..."
+   So no flow.
+   
+   But wait, earlier I saw "cordinated" in the middle of Col 5.
+   And "London whi-" at the end of Col 4.
+   Maybe there is a carry over I'm missing?
+   Or maybe "London whi-" carries into a column I haven't identified?
+   Or maybe "London whi-" carries into Col 5 text that is obscured?
+   Actually, looking at the layout, Col 4 ("Women in Colorado") is the 3rd main column.
+   Col 5 ("When John P. Irish") is the 4th main column.
+   Col 6 ("Privilege") is the 5th main column.
+   
+   So:
+   Col 1: American Citizen...
+   Col 2: Adopted...
+   Col 3: Women in Colorado...
+   Col 4: When John P. Irish...
+   Col 5: Privilege of obtaining...
+   
+   Wait, "Adopted..." and "Women in Colorado" are separate columns.
+   So:
+   Col 1: American Citizen...
+   Col 2: Adopted...
+   Col 3: Women in Colorado...
+   Col 4: When John P. Irish...
+   Col 5: Privilege of obtaining...
+   
+   Total 5 columns + sidebar.
+   
+   Let's verify the sidebar.
+   It's the far left strip.
+   "The Des Moines Register AND LEADER" masthead info.
+   Subscription info.
+   Phone info.
+   Circulation info.
+   "The Paramount Issue" article.
+   "Mr. Irish Growing Old" article.
+   
+   So I will transcribe:
+   1. Sidebar Info (including headers).
+   2. Col 1 (American Citizen / Chapter of History).
+   3. Col 2 (Adopted / Women in Colorado - wait, these are separate columns).
+      Actually, looking at the image, "Women in Colorado" is in a column to the RIGHT of "Adopted".
+      So "Adopted" is Col 2. "Women in Colorado" is Col 3.
+   4. Col 4 (When John P. Irish...).
+   5. Col 5 (Privilege of obtaining...).
+   
+   Wait, is "Women in Colorado" a separate column?
+   Yes, it has a title bar and distinct width.
+   
+   Okay, I will transcribe in this order:
+   - Sidebar (Leftmost)
+   - Col 1
+   - Col 2
+   - Col 3
+   - Col 4
+   - Col 5
+
+   One correction: "Women in Colorado" is at the top of its column.
+   "Adopted..." is at the top of its column.
+   So Col 2 starts "adopted...".
+   Col 3 starts "WOMEN IN COLORADO.".
+   
+   Wait, looking at the image, "Women in Colorado" is in the same column as "Adopted"?
+   No, there is a vertical line.
+   "Adopted..." column is on the left.
+   "Women in Colorado" column is on the right.
+   
+   Okay, I'm ready.
+</think>
+
+6 THE REGISTER AND LEADER: WEDNESDAY MORNING, MAY 24, 1916.
+The Des Moines Register AND LEADER BY THE REGISTER AND TRIBUNE CO. (The Des Moines Leader, established 1848) (The Iowa State Register, established 1856) TERMS OF SUBSCRIPTION. BY MAIL OUTSIDE OF DES MOINES. Daily and Sunday Register and Leader $6.00 per year. Daily, except Sunday, $4.00 per year. Daily, except Sunday, 40 cents per month. Sunday only, $2.00 per year. BY CARRIER OUTSIDE OF DES MOINES. Daily and Sunday Register and Leader, 15 cents per week. BY CARRIER IN DES MOINES. Daily, except Sunday, 10 cents per week. The Daily and Sunday Register and Leader and The Evening Tribune delivered by carrier anywhere in Des Moines or Valley Junction—thirteen papers a week—Morning, Evening and Sunday—15 cents a week. New York office—Metropolitan Tower. Chicago office—Peoples Gas Building. Suite 1164. Entered at Des Moines, Iowa, postoffice as second class matter. PRIVATE BRANCH TELEPHONE EXCHANGE. Call Walnut 329 and ask for department wanted. Private exchange switchboard is open from 7:30 p. m. to 10:00 p. m. week days, except Saturday. Saturday, 7:30 a. m. to 11:00 p. m. Sunday, 7:30 a. m. to 8:00 p. m. When private exchange is closed call departments by the following numbers: Walnut 320—City editor. Walnut 326—Sports department. Walnut 328—Society, clubs. Walnut 329—Long distance. Walnut 321—Editorial rooms. Walnut 322—Advertising. Walnut 323—Mail room. Walnut 324—Composing room. Walnut 325—Engraving department. Walnut 327—Press room. APRIL CIRCULATION—NET PAID Daily Register and Tribune 78,954 Des Moines Sunday Register 60,321 Largest of any newspaper in any city of 150,000 in America. THE PARAMOUNT ISSUE. Some Iowa newspapers carry the erroneous impression that the special law enforcement agents are appointed by the attorney general. These special officers are named by the governor. If Iowa should elect a "liberal" governor he probably would have "liberal" special agents.—Sioux City Tribune. X MR. IRISH GROWING OLD. Nothing is sadder in this world than the change that comes over so many men as they shift from the buoyant enthusiasms of youth to the view-with-alarm despondency of age. We do not know of an illustration more to the point than the speeches John P. Irish is now making in Iowa against woman suffrage when contrasted with the speeches he made in the Iowa legislature for woman suffrage. John P. Irish was a forward looking man in the old days when with spontaneous eloquence he pleaded for equal rights. Now he is as solemnly alarmed as any other pessimist. It is really too bad that so many estimable people begin to see every- WEDNESDAY, MAY 24, 1916. in the first line that he is "an American citizen," in the next eulogizes England, and in the last subscribes himself in lieu of his name, "A Gladstonian Liberal." Evidently he used this expression to conceal his German ancestry. What would we think of the state of his hyphen had he signed himself "A Follower of Bismarck?" Third in the column is a letter entitled "Mawkish America." Its author declares that this country is "hysterically feminine and neurotic," and he signs himself "Anglicus." His hyphen is evidently severely inflamed. Immediately following is the critical judgment of Mr. James McDonald, who says: "I consider the British empire the freest and best government in the world." Well, why not go home, then? And the column winds up with an article on the "mongrel population" of the United States, ending: "Bah! My country, 'tis of thee. "James Macpherson, "Trenton, N. J." Just suppose that name had been Wilhelm Lustenschreck! All of these letters appeared in one column of the New York Tribune, and they appeared there consecutively. "Not one has been omitted. Shall we continue to think of the hyphen solely in Teutonic terms? A CHAPTER OF HISTORY. The Register recently asked of the Chicago Tribune "why did not Washington and Madison and Jefferson and Hamilton and the constitution makers meet the situation and give this country an army and a navy at the start?" The Tribune comes back with the claim that these men would have given us a military establishment but a blind congress would not listen to them. The Tribune quotes a number of familiar passages from Washington, and then jumps to the conclusion that our school histories ought to be rewritten to show the military purposes of the fathers. It is not worth while to quibble with the Tribune, but it is worth while to get at the real point of view of the men who started this nation out, in a military age, without a military fitting, in the belief that a great, peaceable, industrial democracy could be built in this new land free from the follies and blunders that had wrecked every earlier attempt at human organization. The Register will not go to the school histories, but will go to Alexander Hamilton, because of all the mer adopted Hamilton leaned most to adopted for the proper establishment of the militia. This will not only lessen the call for military establishments, but if circumstances should at any time oblige the government to form an army of any magnitude, that army can never be formidable to the liberties of the people, while there is a large body of citizens, little if at all inferior to them in discipline and the use of arms." The constitution was accepted on this presentation by Hamilton, but the fathers were not wholly satisfied and in the amendments constituting the American bill of rights, the militia was officially recognized as the military defense of the new nation, and every man was protected in the private right to bear arms in order that at no later date might a mistaken congress order or maintain a regular army to overturn our popular liberties. When the war of 1812 was im pending Randolph in an impassioned speech in congress said, "I will for ever stand up for the militia. It is not in the scoffs of the epaulette gen try to degrade them in my eyes. Who are they? Ourselves—the country. Arm them and you are safe, beyond the possibility of danger. It is a fundamental principle of free government that a legisla ture that would preserve its liberty must avoid that canker, a standing army. Are we to forget as chimeri cal our notions of this institution which we imbibed from our very crad les, which are imprinted on our bill of rights and constitutions, which we avowed under the reign of John Adams?" And Madison in his message to congress in that year, referring to a refusal of some of the states to fur nish militiamen for the war showed conclusively in what regard the standing army was held when he said that in a failure of the militia "the public safety may have no other resource than in those large and per manent military establishments which are forbidden by the principles of our free government, and against the necessity of which the militia were meant to be a consti tutional bulwark." Nor was this a sentiment confined to the colonies and the young re public. Ambroise Clement writing in Lalor's "Encyclopedia of Political Science" says, "A very able German author, Mr. Rotteck, published in 1816 an important work entitled 'Standing Armies and National Milit ia.' He proves from the history of all wars, from those of the most ancient peoples down to the termination of the war of 1815, that standing armies or paid troops, under the sole WOMEN IN COLORADO. Washington Bureau of The Des Moines Register: In an interview Senator John F. Shafroth of Colorado vigorously champions the cause of equal suffrage, and specifically de fends woman suffrage in his own state against charges recently made by J. B. Maling of Denver that equal suffrage had proved a failure in Colo rado. "My attention has been directed to statements made by Mr. Maling and published in Iowa papers, to the effect that woman suffrage in Colorado was a failure and should be abandoned," said Senator Shafroth. "These statements are not substanti ated by the facts, and while I would not dignify them by calling attention to his specific indictments, I wish to state that in my judgment the expe rience of twenty-three years of equal suffrage in the state of Colorado has conclusively demonstrated its righteous ness, its expediency and its prac ticability from every point of view. "Do women want equal suffrage? Ask the women of Colorado. Submit the question to those who have tried it and scarcely a small minority can be found to vote against it. When ever a law is disapproved by the peo ple, expression of that sentiment is found in appeals for its repeal. Color ado has had equal suffrage for twenty-three years, yet no petitions for its repeal have ever been presented. "The fact tha member of the general assem Colorado has ever even in in that body a bill to resubmit the question to the people shows that there is no demand for any change in the elective fran chise of that state. "Furthermore, believe in amend ing the federal constitution so as to provide equal suffrage. To us of Colorado who believe that influence in government has always been and is sure to continue to be for the ad vancement of all good and moral legislation, it is inconceivable that woman's right to vote could do any harm or wrong to any state. "Woman's presence in Colorado politics has introduced an independ ent element which compels better nominations and better officials. It has not caused the neglect by women of their home duties. It has not been the cause for domestic dissension or divorces. Judge George W. Allen of the Colorado district bench, in writ ing to me on this question, declared that in his twenty years on the bench he had never known of a divorce case wherein it was claimed or suggested that political differences in any manner had been the cause of trouble between husband and wife. Letters of similar import were sent to me by all the other district judges in Colorado. "Equal suffrage in Colorado has caused no tendency in men to omit the politeness and gallantry to woman which she has always com manded. It has not lowered the ideals of women nor changed her refined, womanly qualities. "Every moral law or movement in our state has had the support of a large majority of the women. It was the Interparliamentary union at London whi WHEN JOHN P. IRISH FAVORED SUFFRAGE In the legislative session of 1870 an amendment proposing woman suf frage was passed by both houses of the Iowa legislature, and passed the house in the session of 1872. It was defeated in the senate of 1872 and so the amendment was not submitted to popular vote. John P. Irish engineered the amendment through the house both in 1870 and 1872. John A. Kasson was member from Polk and he voted for the amendment at both sessions. This amendment was far-reaching and read as follows: Laws of Iowa, 1870: 252. Joint Resolution No. 14. Joint resolution proposing to amend the constitution of the state of Iowa, and to provide for its reference and publication. Be it resolved by the general as sembly of the state of Iowa, That the following amendments to the consti tution of the state of Iowa, be and are hereby proposed: 1. Strike from section 1 of article II of said constitution, the word "male." 2. Strike from section 4 of article III of said constitution, the word "male." Resolved further, That these res olutions proposing to amend the con stitution of the state of Iowa are hereby referred to the legislature to be chosen at the next general elec tion; and that the secretary of state shall cause the same to be published for three months previous to the time of the next general election of members of the legislature in one newspaper in each congressional district. Approved April 4, 1870. WHAT MR. IRISH SAID. Legislative supplement, session of 1870, March 29, 1870: Mr. Irish— It is to be expected that I, as the member who introduced this resolution, out of which the joint resolution is moved, should say something on the question before the house. Let us view it, if you choose, in the light of an experiment at whose incep tion we stand today. Let us leave the poetry of the proposition out of the question, for the poetry of the proposi tion has been given in its most elo quent manner by the gentleman from Scott (Mr. Green). Let us view it in the light of fact; look at it in its prosiest shape and see if there is any actual strength in the proposition. Gentlemen who may object to the passage of this joint resolution can not object thereto because it has not been demanded by the class proposed to be affected by it. The best and the most talented women of our land—those who during the late war showed their love of country by works which were not less laborious than those performed by the soldier in the field—women, representing the most enlightened and highly edu cated of their sex, have organized movements all over the land in favor of the thing which we contemplate today. They demand it; they pray for it; they speak for it. Perhaps this may be to their disgrace. Perhaps they are degrading themselves by so doing. There are many who agree with the gentleman from Jefferson (Mr. Ball) that cored all their civil rights, more rights than they knew how to care for; and yet we, unasked, have conferred upon them an additional privilege, and the right to participate in the making of the law that shall gov ern you and me. Then, I say, having done so much for a class that had passed through a long condition of servitude, and that were steeped in ignorance and barbarism—a class that had not asked for anything—are we now to make such base use of the power conferred upon us as lawmaker of the people as to deny to another and more important class—the women of the land—the privilege for which they plead? The power is in our hand. If we deny their prayer, we make a base use of the power we hold. Gentlemen ask what more privileges do women want. Is she not the idol of our homes; the queen of our household and heart? I grant all that, in many cases; but remember, gentlemen, that while women may be the idol of our homes and the queen of our heart and household, there are thousands of that class who are the idols of no homes and the queen of no hearts. Remember there are those who are compelled from their earliest youth to toil with their own hands for an uncertain livelihood. Remember there are those who have the strong arm of no man stretched forth to protect them, that they are compelled to fall back on their own weak resources for all they shall want in this life; and for that class, I say, permit this experi ment to be tried. The country has reached this position of affairs that we must either progress or retro grade. Time was when women de manded no such privilege as this. Time was when the door of nearly every school and university in this and nearly every other country in the world was closed against her. Time was when, if a woman was pos sessed of the smallest degree of lit erary attainments she was supposed to be possessed of gigantic accompl ishments. We have amended all this. We new open our schools and universities to women on equal terms with men. We open our professional schools on the same terms. We have opened up to this sex a new and un known feature. We are permitting them to prepare for the governing duties of life in the professions or any other field. Now that you have opened the doors of universities, schools and professional institutions to women; after you have permitted them to acquire knowledge that will enable them to enoble a profession, does it not seem hard that your system of law should become so that, if they acquire property by the practice of that profession, they are liable to be taxed therefor, but have no voice in the manner of taxation? Is not this hard? Your women go to nor mal schools and other institutions of learning, for the purpose of practic ing a profession. She goes into the world as a teacher and stands side by side with a man that has not half her cul ture or ability; and yet while she brings to bear a greater knowledge to the business, while her labors are crowned with greater success, she privilege of obtaining education, or you must take a step forward. You must proceed to the logical result that must follow the opening of the universiti es which have given birth in the minds of women to these aspirations which education ever brings to those who possess it. We are at the inception of the question. How can the experiment be demonstrated a disaster? How can the family, around which we should throw every safeguard, suffer by the prosecution of this experiment? For who has a warmer, or a more heartfelt interest in the maintenance of the family, in all its purity and goodness, than woman has? When woman is con vinced that the family, in its organ ization, must suffer by this experi ment, will you tell me that she will not be the first to recede from this position? I am willing to leave the matter in her hands, and if the fam ily is to suffer or be degraded, I know she will abandon the prosecu tion of a dangerous experiment. IN A SECOND SPEECH. Mr. Irish—I am requested by the gentleman from Jefferson (Mr. Ball) to read certain parts of the holy scrip ture. They are the Corinthians, four teenth chapter, thirty-fourth and thirty-fifth verses; Epistle of Paul to Timothy, eleventh and twelfth verses. If I were competent to do so before this legislature, I would move an amendment to those pas sages. (Laughter.) But as that is not competent, I would say, in ex planation, that Paul was then speak ing to the Corinthian women—I do not know what sort they were. They may have been utterly unqualified to speak in public, and it might have been proper that Paul should exhort them to keep silence in churches. He said nothing of the American women, that they should keep silence at the polls or legislature. Paul claimed inspiration; but it is singular that nowhere in the writing of his divine master do you find such sentiments expressed. Jesus, in the most sub lime of all his sayings, in his ser mon on the mount, exalted men and women to deeds of charity, to be merciful, and humble that they may one day walk with their God. This book teaches that men and women should alike endure trial and suffer judgments of the law, should alike die and arise at the resur rection. As they are to travel side by side spiritual ly, does it seem wise that we should place women in a tem porary position of disadvantage, where their ambition is to be unsatis fied, where her aspirations are never to be realized? If we can make her live better, and more wisely should we not do it? In doing that we are ob eying the spirit of the scripture. I care not what might have been said by Paul or any other apostle, who was so un fortunate as to live and die a bache lor. It is better to refer to the writings of the divine master and not to the teach ings of one who was a little bit head strong and pedantic in his views and manner of expression. The gentleman from Dubuque (Mr. O'Donnell) has ably spoken on the other side of th

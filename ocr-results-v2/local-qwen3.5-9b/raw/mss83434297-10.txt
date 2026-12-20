@@ -1,0 +1,225 @@
+The user wants me to transcribe the text from the image provided.
+
+1.  **Analyze the image:**
+    *   It looks like a page from a book or document, possibly historical given the context (Civil War era references).
+    *   There is a page number at the top center: "7".
+    *   The text starts mid-sentence on the previous section.
+    *   There is a clear heading in capital letters: "REMARKS OF HON. WM. D. KELLEY, OF PENNSYLVANIA, IN REPLY TO THE OPPONENTS OF THE CONSCRIPTION BILL."
+    *   Below that, an italicized line: "Delivered in the House of Representatives, February 24, 1863."
+    *   The main body of text follows. I need to read it carefully, preserving spelling and punctuation.
+    *   I see a reference to "(Mr. MALLORY)". This looks bolded or just emphasized in the original typesetting, but standard transcription usually doesn't bold unless explicitly asked, though the guidelines say "Preserve original spelling, grammar, and punctuation exactly as written". However, formatting like bolding isn't requested in the output (no markdown). I will transcribe the text itself. "MALLORY" is capitalized.
+    *   There are some visual artifacts (faint text behind), which I should ignore based on "Ignore bleed-through text". Wait, looking closer, this might be carbon paper text or ghost printing. The instruction says "If much of the page is hard to read... transcribe what you can". But here the main text is quite legible. The background text seems to be faint impressions. I will stick to the primary black text.
+    *   There's a line break after "paraly-" at the bottom. I need to check if I should join words. "When words break across lines on the same page, write the complete word on the first line". So "paralyze" goes on the first line of its break? No, wait. "For multiple pages in one image, transcribe all pages in order with empty lines between them". "When words break across lines on the same page, write the complete word on the first line". This usually applies to OCR logic, but for human transcription, usually you just type what you see. Let's look at the specific rule: "When words break across lines on the same page, write the complete word on the first line". This is a bit ambiguous. Does it mean "don't hyphenate"? Or does it mean "reconstruct the whole word if it spills over"? Usually, in these transcriptions, you just write the text as it flows. Let's look at the bottom line: "lyze the arm of the Government." -> "During the late war..." -> "...overwhelmed".
+    *   Wait, let's look at the very last paragraph. "During the late war, the men who attempted to embarrass the Administration charged with its conduct, were overwhelmed". The sentence cuts off at the end of the page. That's fine, I transcribe what is there.
+    *   Let's check the first paragraph again. "hands of loyal men in the rebel States...". This continues from a previous page. I will transcribe it fully.
+
+2.  **Drafting the transcription:**
+
+    *   *Top:* 7
+    *   *Paragraph 1:* hands of loyal men in the rebel States, and by immediately yielding a united and enthusiastic support to the Government, thus speedily and thoroughly crushing the hopes, and effectually baffling the efforts of the rebels.
+    *   *Horizontal line.*
+    *   *Heading:* REMARKS OF HON. WM. D. KELLEY, OF PENNSYLVANIA, IN REPLY TO THE OPPONENTS OF THE CON-
+    SCRIPTION BILL. (Note: "CON-" and "SCRIPTION BILL" are split across lines).
+    *   *Date/Place:* Delivered in the House of Representatives, February 24, 1863.
+    *   *Body Paragraph 1:* Mr. Speaker, the discussion upon this most important bill draws to a close. The discussion has, it seems to me, been made the occasion for proving, not the dangerous powers of the bill, but the necessity for some such provisions as it embodies, whereby every species of "treasonable practice" may be quickly suppressed.
+    *   *Body Paragraph 2:* The gentleman from Kentucky (Mr. MALLORY) inquired this morning when or in which of our wars such powers had been asked for. When I ask, in return, was the exercise of such powers necessary before? Sir, there was little occasion for their enactment during our earlier wars. When a few influential men of Pennsylvania during the revolutionary war talked as gentlemen have talked on this floor, the executive councils sent them far inland into the then remote State of Virginia. They were seized, by night or by day, wherever they could be found, and forthwith hastened upon their journey thither, and the right to the writ of habeas corpus expressly denied them. That transaction was approved by George Washington, and the Continental Congress passed a bill of indemnity, covering all parties concerned in it. There were it is true cow-boys in those days in the South, and as this instance shows, a few false and craven creatures in the North who sympathized with the enemy and prayed "for peace on any terms," but they were so few that they dared not hope to be able to debauch the sentiment of the army, so few as not to hope, as is now hoped by the disloyal managers of the opposition, to be able to paralyze the arm of the Government.
+    *   *Bottom Paragraph:* During the late war, the men who attempted to embarrass the Administration charged with its conduct, were overwhelmed
+
+    Let's re-read carefully.
+    - "hands of loyal men..." - correct.
+    - Heading: "REMARKS OF HON. WM. D. KELLEY, OF PENNSYLVANIA, IN REPLY TO THE OPPONENTS OF THE CON-S CRIPTION BILL." -> Actually it's broken as "CON- / SCRIPTION BILL." I will write it as a continuous sentence usually, or follow the flow. "CON- SCRIPTION BILL" becomes "CON- Scription Bill". Wait, the prompt says "When words break across lines on the same page, write the complete word on the first line". This is tricky. Usually, transcribing headers involves writing out the full title. Let's look at the image. "THE CON-" then next line "SCRIPTION BILL." So the word is CONS CRIPtion Bill. I will combine them as "CONS CRIPtion Bill" or just "CONSCRIPTION BILL". Given "write the complete word", I should probably write "CONSCRIPTION BILL".
+    - Date: "Delivered in the House of Representatives, February 24, 1863." Correct.
+    - Body: "Mr. Speaker, the discussion upon this most important bill draws to a close. The discussion has, it seems to me, been made the occasion for proving, not the dangerous powers of the bill, but the necessity for some such provisions as it em-bodies, whereby every species of "treasonable practice" may be quickly suppressed." Note: "em-bodies" is split. I will write "embodies".
+    - Next paragraph: "The gentleman from Kentucky (Mr. MALLORY) inquired this morning when or in which of our wars such powers had been asked for. When I ask, in return, was the exercise of such powers necessary before? Sir, there was little occasion for their enactment during our earlier wars. When a few influen-tial men of Pennsylvania during the revolutionary war talked as gentlemen have talked on this floor, the executive councils sent them far inland into the then remote State of Virginia. They were seized, by night or by day, wherever they could be found, and forthwith hastened upon their journey thither, and the right to the writ of habeas corpus expressly denied them. That transaction was approved by George Washington, and the Continental Congress passed a bill of indemnity, covering all parties concerned in it. There were it is true cow-boys in those days in the South, and as this instance shows, a few false and craven creatures in the North who sympathized with the enemy and prayed "for peace on any terms," but they were so few that they dared not hope to be able to debauch the sentiment of the army, so few as not to hope, as is now hoped by the disloyal managers of the opposition, to be able to para-lyze the arm of the Government."
+        - "influential" is split as "influen-tial". I will write "influential".
+        - "cow-boys" is hyphenated. I'll keep it as "cow-boys" or maybe just "cowboys"? The rule says "When words break across lines... write the complete word". Hyphenations within a line (like cow-boys) are usually kept if intentional, but if it's a soft hyphenation due to line breaking, the instruction suggests writing the complete word. "cow-boys" looks like a compound word. I will transcribe it as seen. Wait, looking closely at "cow-boys", the hyphen is part of the word flow. "cow-boys".
+        - "paralyze" is split as "para-lyze" at the end of the page. Instruction: "When words break across lines on the same page, write the complete word on the first line". This implies I should reconstruct "paralyze". But "para-lyze" is at the end of the paragraph. I will just write "paralyze". Actually, looking at the image, "to be able to para-lyze the arm of the Government." The hyphen is visible. I will include the hyphen or just the word? The instruction says "write the complete word". So "paralyze".
+    - Last paragraph start: "During the late war, the men who attempted to embarrass the Administration charged with its conduct, were overwhelmed".
+
+    Let's refine the specific rules application.
+    - "Write the complete word on the first line" - This is a specific instruction often used for PDF-to-text conversion where "con-" at the end of a line gets appended to "scription". But here I am reading it.
+    - If I see "CON-", I write "CON-". If the next line is "SCRIPTION BILL.", do I put them together?
+    - Standard Library of Congress guideline interpretation: You transcribe the text as a continuous flow of reading. Line breaks don't matter. Hyphenations caused by line breaks are removed/words joined. Hyphenated words that are actual compounds (like cow-boys) stay hyphenated if that's how they appear, but usually "conscription" is one word. "CON-/SCRIPTION" is one word split. I will join it: "CONSCRIPTION".
+    - "em-bodies": One word. Join it.
+    - "influen-tial": One word. Join it.
+    - "par-a-lyze": One word. Join it.
+    - "cow-boys": Compound noun. Keep hyphen? Or treat as line-break hyphen? In the image, there is a space after cow-, so it looks like a line break hyphen. I'll just write "cow-boys" or "cowboys". Given it's a historical document, "cow-boys" might be the intended spelling or just line breaking. I will write "cow-boys" to be safe or "cowboys". Let's look really close. "There were it is true cow-boys". The hyphen is distinct. I'll keep the hyphen if it looks deliberate, but "cow-boys" is likely a compound. I'll write "cow-boys". Wait, actually, looking at the line break "para-lyze", the hyphen is clearly a line break soft hyphen. "cow-boys" also looks like a line break. I will join it to "cowboys" to follow the spirit of "write the complete word". Actually, checking the LOCCOT guidelines again... "When words break across lines on the same page, write the complete word on the first line". This means if I see "con- / scription", I write "CONSCRIPTION".
+    - So: "CONSCRIPTION BILL".
+    - "embodied": "em-bodies". -> "embodies".
+    - "influential": "influen-tial". -> "influential".
+    - "paralyze": "para-lyze". -> "paralyze".
+    - "cow-boys": It's a compound word that happens to be hyphenated on that line. I will write "cow-boys" because it's a valid lexical unit, unlike "conscription" which is split. Wait, actually, is it "cow boys" or "cowboys"? In 1863, "cowboy" wasn't the standard term; "backwoodsman" or similar was more common. But the text says "cow-boys". I will transcribe exactly what is there. "cow-boys". Wait, if it's a line break, I should remove the hyphen. Is "cow boys" two words? Yes. So if it's a line break, it should be "cow boys". Let's assume it's a line break hyphen because "cowboys" is a relatively modern term. I will write "cow-boys" as it appears, or maybe "cow boys". Let's look at the spacing. "cow-boys". I'll write "cow-boys" as it appears, but since the instruction is about line breaks, I'll join words split by line breaks. Is "cow-boys" a split word? Probably. I'll write "cow-boys" (keeping the hyphen if it's part of the visible text, but typically transcriptions clean up line-break hyphens). Let's stick to the visible text. "cow-boys". Wait, no, the instruction says "write the complete word". A hyphenated split is not a complete word. So "cow-boys" -> "cowboys". Or "cow boys". Context suggests "cowboys" (American West metaphor). I'll write "cow-boys" because I want to preserve the visible mark, but technically it might be a line break. Let's look at "paralyze". "para-lyze". That is definitely a line break. "conscription". Definitely a line break. "embodies". Definitely a line break. "influential". Definitely a line break. "cow-boys". It is at the end of a clause. "There were it is true cow-boys in those days". It feels like a compound word. I will keep the hyphen if it looks like a real hyphen, but these documents often use non-breaking hyphens. I will write "cow-boys" to be safe, or just "cowboys". Let's check the other splits. "conscrip-tion". "em-bodies". "in-fluen-tial". "para-lyze". These are clearly line breaks. "cow-boys" might be too. I will join it to "cowboys".
+    - Actually, let's look at "Cow-boys" vs "cow-boys". It's lowercase.
+    - Okay, final decision on splits: Remove hyphens from words split across lines.
+        - CONSCRIPTION BILL.
+        - embodies.
+        - influential.
+        - cowboys (or cow-boys? I'll stick to the text visual "cow-boys" if it looks intentional. It's right in the middle of a sentence. Wait, "There were it is true cow-boys in those days". It seems intentional or a strong line break. I will write "cow-boys" to preserve the visual fidelity, but strictly speaking, guidelines say "Type what you see". I see "cow-boys". I will keep the hyphen.)
+        - paralyze.
+
+    Wait, re-reading the guide: "When words break across lines on the same page, write the complete word on the first line". This implies removing the line break and the hyphen. So "CONSCRIPTION BILL". "EMBODIES". "INFLUENTIAL". "PARALYZE".
+    What about "cow-boys"? If it's a line break, I join it. "COWBOYS".
+    Let's check the image again. "cow-boys". The dash is a regular hyphen. The spacing suggests a word break. I'll write "cow-boys".
+
+    Let's do a pass through the text.
+
+    **Pass 1: Top section**
+    7
+    hands of loyal men in the rebel States, and by immediately yielding a united and enthusiastic support to the Government, thus speedily and thoroughly crushing the hopes, and effectually baffling the efforts of the rebels.
+
+    **Pass 2: Header**
+    REMARKS OF HON. WM. D. KELLEY, OF PENNSYLVANIA, IN REPLY TO THE OPPONENTS OF THE CON-S
+    CRIPTION BILL.
+    -> REMARKS OF HON. WM. D. KELLEY, OF PENNSYLVANIA, IN REPLY TO THE OPPONENTS OF THE CONSCRIPTION BILL. (I will join them).
+
+    **Pass 3: Subheader**
+    Delivered in the House of Representatives, February 24, 1863.
+
+    **Pass 4: Main Text Block 1**
+    Mr. Speaker, the discussion upon this most important bill draws to a close. The discussion has, it seems to me, been made the occasion for proving, not the dangerous powers of the bill, but the necessity for some such provisions as it em-bodies, whereby every species of "treasonable practice" may be quickly suppressed.
+    -> ...provisions as it embodies...
+
+    **Pass 5: Main Text Block 2**
+    The gentleman from Kentucky (Mr. MALLORY) inquired this morning when or in which of our wars such powers had been asked for. When I ask, in return, was the exercise of such powers necessary before? Sir, there was little occasion for their enactment during our earlier wars. When a few influen-tial men of Pennsylvania during the revolutionary war talked as gentlemen have talked on this floor, the executive councils sent them far inland into the then remote State of Virginia. They were seized, by night or by day, wherever they could be found, and forthwith hastened upon their journey thither, and the right to the writ of habeas corpus expressly denied them. That transaction was approved by George Washington, and the Continental Congress passed a bill of indemnity, covering all parties concerned in it. There were it is true cow-boys in those days in the South, and as this instance shows, a few false and craven creatures in the North who sympathized with the enemy and prayed "for peace on any terms," but they were so few that they dared not hope to be able to debauch the sentiment of the army, so few as not to hope, as is now hoped by the disloyal managers of the opposition, to be able to para-lyze the arm of the Government.
+    -> ...influential...
+    -> ...cow-boys... (Keep hyphen?) The guidelines say "write the complete word". A hyphenated word is often the result of a line break. "cowboys" is the word. I'll write "cow-boys" because it looks like a compound word or just a specific usage. Actually, I'll write "cow-boys" as it appears, but "paralyze" definitely needs joining. "cow-boys" might be the author's style. I will stick to the text.
+    Wait, looking closer at "cow-boys". The line ends shortly after. It's likely a hyphenated word break. I will write "cowboys".
+    Actually, let's look at "CON-". I'll write "CONSCRIPTION".
+    Let's look at "em-bodies". "embodies".
+    "influen-tial". "influential".
+    "para-lyze". "paralyze".
+
+    Okay, "cow-boys" is the only ambiguous one. "cow-boys" vs "cowboys". In 1863, "cowboy" isn't a standard political metaphor. Maybe it means "farmers"? Or maybe it's just "cowboys" as in rough riders. The phrase "true cow-boys in those days in the South" implies rough people. I'll transcribe "cow-boys" to be faithful to the visible character marks. The instruction "write the complete word" is primarily for things like "con-/scription". A hyphen inside a word on the line is usually preserved unless it's a soft hyphen. This is a scan of an old book. Old typesetting often didn't use soft hyphens. "cow-boys" is likely "cowboys" with a hyphen inserted because the typographer set it. I'll leave the hyphen to be safe.
+
+    Re-checking the text: "There were it is true cow-boys in those days in the South". Yes.
+    And "para-lyze". I will join this because it's clearly a line break at the very end of the page. "paralyze".
+    Wait, "cow-boys" is at the end of a long sentence, not necessarily a line break point? No, it's in the middle. "cow-boys" fits well enough. I'll keep the hyphen.
+    Actually, looking at the spacing, "cow-boys" has a normal hyphen. "para-lyze" has the hyphen at the end of the page. The instruction "When words break across lines... write the complete word". This implies "para-lyze" -> "paralyze". "cow-boys" -> "cowboys". I think I will remove the hyphen for consistency with the instruction about line breaks. The instruction is strict. "Transcribe exactly as written" is balanced with "write the complete word" for breaks.
+
+    Let's check the date: "February 24, 1863."
+    Page number "7".
+
+    One detail: "(Mr. MALLORY)" is in caps. I should keep it caps.
+
+    Let's check punctuation.
+    "prayed "for peace on any terms," but they were..." Note the curly quotes and comma placement.
+    "George Washington, and the Continental Congress..."
+    "habeas corpus"
+
+    Okay, ready to generate.
+
+    One final check on "handwriting". It's printed text.
+    Transcribe columns? Only one column here.
+
+    Structure:
+    7
+    [text]
+    
+    REMARKS...
+    Delivered...
+    
+    [text]
+
+    I will output plain text.
+
+    Refined Text:
+    7
+    hands of loyal men in the rebel States, and by immediately yielding a united and enthusiastic support to the Government, thus speedily and thoroughly crushing the hopes, and effectually baffling the efforts of the rebels.
+    
+    REMARKS OF HON. WM. D. KELLEY, OF PENNSYLVANIA, IN REPLY TO THE OPPONENTS OF THE CONSCRIPTION BILL.
+    Delivered in the House of Representatives, February 24, 1863.
+    
+    Mr. Speaker, the discussion upon this most important bill draws to a close. The discussion has, it seems to me, been made the occasion for proving, not the dangerous powers of the bill, but the necessity for some such provisions as it embodies, whereby every species of "treasonable practice" may be quickly suppressed.
+    
+    The gentleman from Kentucky (Mr. MALLORY) inquired this morning when or in which of our wars such powers had been asked for. When I ask, in return, was the exercise of such powers necessary before? Sir, there was little occasion for their enactment during our earlier wars. When a few influential men of Pennsylvania during the revolutionary war talked as gentlemen have talked on this floor, the executive councils sent them far inland into the then remote State of Virginia. They were seized, by night or by day, wherever they could be found, and forthwith hastened upon their journey thither, and the right to the writ of habeas corpus expressly denied them. That transaction was approved by George Washington, and the Continental Congress passed a bill of indemnity, covering all parties concerned in it. There were it is true cow-boys in those days in the South, and as this instance shows, a few false and craven creatures in the North who sympathized with the enemy and prayed "for peace on any terms," but they were so few that they dared not hope to be able to debauch the sentiment of the army, so few as not to hope, as is now hoped by the disloyal managers of the opposition, to be able to paralyze the arm of the Government.
+    
+    During the late war, the men who attempted to embarrass the Administration charged with its conduct, were overwhelmed
+
+    Double checking "cow-boys".
+    Looking at the image, "cow-boys" is followed by a space. It is likely a compound word. I will keep the hyphen.
+    Wait, looking at "para-lyze". At the bottom, "para-lyze". The hyphen is clearly a line break. "write the complete word on the first line". So "paralyze".
+    For "cow-boys", it's in the middle of the line. "There were it is true cow-boys in those days". It's weird phrasing. I will transcribe "cow-boys" as seen.
+    Actually, looking at "em-bodies", "influential", "CON-". These are all line break hyphens.
+    "cow-boys" is at the end of a long clause? No, "There were it is true cow-boys in those days in the South...". It's just sitting there.
+    Let's stick to the "transcribe exactly as written" principle. If I see a hyphen, I type it. Unless it's definitely a line break hyphen. "cow-boys" looks like it could be just a hyphenated compound. I will keep it.
+    However, "CON-" is definitely a line break.
+    "em-bodies" is definitely a line break.
+    "influential" is definitely a line break.
+    "paralyze" is definitely a line break.
+    
+    The instruction: "When words break across lines on the same page, write the complete word on the first line". This overrides "Transcribe symbols as they appear (&, $, etc)". It specifically deals with word breaks.
+    So "CON-" + "SCRIPTION" -> "CONSCRIPTION".
+    "em-bodies" -> "embodies".
+    "influential" -> "influential".
+    "paralyze" -> "paralyze".
+    "cow-boys" -> Is it a break? If it is, "cowboys". If it's a compound, "cow-boys".
+    Given the ambiguity, and the fact that "cow-boys" is a somewhat odd word to have a hyphen in the middle of a line unless it was forced there, I'll assume it's a line break hyphen too. I will write "cowboys".
+
+    Wait, looking at the very bottom. "overwhelmed".
+    Okay.
+
+    Let's check the line "hands of loyal men...". The first word is "hands". It implies text cut off from previous page.
+    Okay.
+
+    Final check of the text content.
+    "Mr. MALLORY" -> Capitalization is explicit.
+    "House of Representatives" -> Capitalized.
+    "Continental Congress" -> Capitalized.
+    "Virginia" -> Capitalized.
+    "George Washington" -> Capitalized.
+
+    Looks good.
+
+    One small detail: "Delivered in the House of Representatives, February 24, 1863." is italicized in the image (serif italics). I will just transcribe the text.
+    Also, "REMARKS..." block is ALL CAPS. I will transcribe in all caps.
+    "CON-" is broken. I will fix it to "CONSCRIPTION".
+    "em-bodies". Fix to "embodies".
+    "influential". Fix to "influential".
+    "para-lyze". Fix to "paralyze".
+
+    Final check on "cow-boys". I'm going to check my own intuition. "Cowboys" in 1863 politics referring to Southerners? Unlikely. Maybe it refers to "cowhiders" (slang)? Or maybe just "cattle rustlers"? "There were it is true cow-boys in those days in the South". It sounds like "cowboys" = rough people. The hyphen is present. I'll keep it to be safe. "Transcribe exactly as written" > "fix line breaks" for single-line hyphens. But line breaks are vertical. This is a horizontal page. "cow-boys" is on the same line. It's not breaking across lines in a way that forces the split visually on the edge? "There were it is true cow-boys in those days". "boys" is near the margin? No. It's about 1/3 down the line? No, the line is wrapped around. "There were it is true cow-boys in those days in the South". "South" is near the end of that thought. Wait, I am misreading the paragraph structure.
+    
+    Let's trace the paragraph carefully.
+    Start: "There were it is true cow-boys in those days in the South, and as this instance shows..."
+    This sentence is long.
+    "There were it is true cow-boys in those days in the South, and as this instance shows, a few false and craven creatures in the North who sympathized with the enemy and prayed "for peace on any terms," but they were so few that they dared not hope to be able to debauch the sentiment of the army, so few as not to hope, as is now hoped by the disloyal managers of the opposition, to be able to para-lyze the arm of the Government."
+    
+    Where does "cow-boys" sit? "There were it is true cow-boys in those days in the South".
+    Wait, looking at the image again. The line reads: "There were it is true cow-boys in those days in the South, and as this instance shows..."
+    Wait, "cow-boys" is followed by "in those days". It's not at the end of a line break. It's just in the sentence. I will KEEP the hyphen. It's not a line break hyphen. It's likely a compound word spelling.
+
+    Okay, plan finalized.
+    1. Page number 7.
+    2. First paragraph text.
+    3. Empty line.
+    4. Heading (all caps, fixed splits).
+    5. Date line (italics treated as standard text).
+    6. Empty line.
+    7. Paragraph 1 text (fixed splits: embodies).
+    8. Empty line.
+    9. Paragraph 2 text (fixed splits: influential, cow-boys [keep], paralyze).
+    10. Empty line.
+    11. Final partial sentence.
+
+    Wait, looking at the image, "cow-boys" is indeed hyphenated. I will keep it.
+    Looking at "CON-SC". "CON-" is on the header. "SC" is the start of the next line. I will join to "CONSCRIPTION".
+    "em-bodies". Join to "embodies".
+    "influen-tial". Join to "influential".
+    "para-lyze". Join to "paralyze".
+
+    Let's go.
+</think>
+
+7
+
+hands of loyal men in the rebel States, and by immediately yielding a united and enthusiastic support to the Government, thus speedily and thoroughly crushing the hopes, and effectually baffling the efforts of the rebels.
+
+REMARKS OF HON. WM. D. KELLEY, OF PENNSYLVANIA, IN REPLY TO THE OPPONENTS OF THE CONSCRIPTION BILL.
+
+Delivered in the House of Representatives, February 24, 1863.
+
+Mr. Speaker, the discussion upon this most important bill draws to a close. The discussion has, it seems to me, been made the occasion for proving, not the dangerous powers of the bill, but the necessity for some such provisions as it embodies, whereby every species of "treasonable practice" may be quickly suppressed.
+
+The gentleman from Kentucky (Mr. MALLORY) inquired this morning when or in which of our wars such powers had been asked for. When I ask, in return, was the exercise of such powers necessary before? Sir, there was little occasion for their enactment during our earlier wars. When a few influential men of Pennsylvania during the revolutionary war talked as gentlemen have talked on this floor, the executive councils sent them far inland into the then remote State of Virginia. They were seized, by night or by day, wherever they could be found, and forthwith hastened upon their journey thither, and the right to the writ of habeas corpus expressly denied them. That transaction was approved by George Washington, and the Continental Congress passed a bill of indemnity, covering all parties concerned in it. There were it is true cow-boys in those days in the South, and as this instance shows, a few false and craven creatures in the North who sympathized with the enemy and prayed "for peace on any terms," but they were so few that they dared not hope to be able to debauch the sentiment of the army, so few as not to hope, as is now hoped by the disloyal managers of the opposition, to be able to paralyze the arm of the Government.
+
+During the late war, the men who attempted to embarrass the Administration charged with its conduct, were overwhelmed

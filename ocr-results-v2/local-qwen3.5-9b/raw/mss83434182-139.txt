@@ -1,0 +1,946 @@
+The user wants a transcription of the text in the image.
+1.  **Analyze the image:** The image shows a page from a book or document. It's a table listing Union soldiers interred in Beaufort National Cemetery, South Carolina.
+2.  **Identify the structure:**
+    *   Top header: "134" (page number) and "UNION SOLDIERS INTERRED IN".
+    *   Main title on the left side (running vertically): "BEAUFORT NATIONAL CEMETERY, SOUTH CAROLINA—Continued."
+    *   Table columns (reading order): No., Name., Rank., Co., Regiment., Date of death., Sec., Grave., Remarks.
+3.  **Transcribe row by row:** I need to go down the list and transcribe the data for each entry.
+    *   Header row: No., Name., Rank., Co., Regiment., Date of death., Sec., Grave., Remarks.
+    *   Row 1: 4787 White, A. R. Corporal D 12th Kentucky cavalry... 58
+    *   Row 2: 4788 Walben, J.... 58 (Wait, let me look closer at the alignment).
+    *   Actually, let's look at the columns carefully.
+        *   Column 1: No. (4787, 4788...)
+        *   Column 2: Name. (White, A. R. etc.)
+        *   Column 3: Rank. (Corporal, Lieutenant, etc.) - Wait, looking at the first few rows, "Corporal" seems centered under a group of names or applies to them? Let's re-examine.
+        *   Ah, the column "Rank" has "Corporal" aligned with the first entry. But looking further down, there are entries like "Lieutenant" and "Lieutenant". Let's trace the lines.
+        *   Rows 4787-4796 seem to have no specific rank listed next to them, or maybe "Corporal" covers the first few? Let's look at the spacing. "Corporal" is printed. Then dots.
+        *   Let's look at the block structure.
+        *   4787 White, A. R. ... Corp. (Wait, is that short for Corporal? No, it says "Corporal" above the dot line).
+        *   Let's re-read the column headers. No., Name., Rank., Co., Regiment., Date of death., Sec., Grave., Remarks.
+        *   Okay, let's look at row 4787. No. 4787. Name: White, A. R. Rank: (blank/dots). Co.: D. Regiment: 12th Kentucky cavalry. Grave: 58. Sec: 23.
+        *   Wait, the word "Corporal" is actually printed below the name column but above the Co. column? No, "Corporal" is in the "Rank." column.
+        *   Let's look at the first entry again. 4787 White, A. R. Under Rank it says "...". Under Co. it says "D". Under Regiment it says "12th Kentucky cavalry...".
+        *   Let's look at where "Corporal" is. It's printed roughly halfway down the top section. It seems to apply to the rows above it? Or maybe it's just an entry.
+        *   Let's look at the text "Corporal". It is aligned with the vertical dotted lines.
+        *   Let's trace the dotted lines.
+        *   There are long horizontal dotted lines indicating missing data.
+        *   Let's look at the "Rank" column.
+            *   4787: (dots)
+            *   ...
+            *   There is a word "Corporal" printed. Where? It looks like it corresponds to the rows around 4809/4810? No, that's later.
+            *   Ah, I see "Corporal" printed near the middle of the page, vertically. Wait, no.
+            *   Let's look at the very first visible text under "Name". "White, A. R.".
+            *   Next to it in the "Rank" column... nothing distinct. Just dots going up?
+            *   Let's look at the "Co." column. "D".
+            *   Let's look at the "Regiment" column. "12th Kentucky cavalry...".
+            *   Let's look at "Date of death". Dots.
+            *   Let's look at "Sec". "23".
+            *   Let's look at "Grave". "58".
+
+    *   Let's try to parse the block based on the numbers.
+    *   Block 1 starts at 4787.
+    *   4787 White, A. R. ... D ... 12th Kentucky cavalry ... 23 ... 58.
+    *   4788 Walben, J.... (dots for rest).
+    *   4789 Wilcox, H. S. ... M ... 16th Illinois ... 7 ... 84.
+    *   4790 Williams, Elias ... G ... 34th U. S. colored troops ... 29 ... 129.
+    *   4791 Williams, Isaac ... Signal corps ... (regiment continues? No, "Signal corps" is in Regiment column). 1 ... 67.
+    *   4792 Whitmore, Harmon W. ... 75th Ohio ... 10 ... 75.
+    *   4793 White, W. W. ... 54th Massachusetts ... 16 ... 76.
+    *   4794 Williams, Preston ... 127th Ohio ... 10 ... 109.
+    *   4795 Wallace, John ... 2d U. S. colored troops ... 32 ... 91.
+    *   4796 Wilson, Alexander ... 2d Florida cavalry ... 20 ... 25.
+    *   4797 Williams, Washington ... 99th U. S. colored troops ... 20 ... 48.
+    *   4798 Williams, Robert ... 9th Maine ... 20 ... 81.
+    *   4799 Ware, Wilbert ... 9th Maine ... 37 ... 8.
+    *   4800 Worcester, J. Y. ... 9th Maine ... 37 ... 64.
+    *   4801 Wilson, William ... 9th Maine ... 37 ... 62.
+    *   4802 Wonderley, J. K. (P. S)... (no rank/co/regrt listed specifically here, maybe implied).
+    *   4803 Wright, W. ...
+    *   4804 Wright, J. ...
+    *   4805 Wright, J. C. ...
+    *   4806 Woodward, J. ...
+    *   4807 Wadkins, J. M. ...
+    *   4808 Wilson, Charles ...
+    *   4809 Wilson, W. H. ... Corps S.S. Chenango (Pennsylvania) ... 37 ... 10. (Wait, this row aligns differently).
+    *   Let's look at the middle section again.
+    *   There is a block of names: 4802 through 4807. They share regiment info?
+    *   4802 Wonderley... 97th Pennsylvania.
+    *   4803 Wright... 97th Pennsylvania.
+    *   4804 Wright... 97th Pennsylvania.
+    *   4805 Wright... 97th Pennsylvania.
+    *   4806 Woodward... 97th Pennsylvania.
+    *   4807 Wadkins... 4th Tennessee.
+    *   4808 Wilson... U. S. S. Chenango.
+    *   Wait, let's look at the Regiments column carefully.
+        *   4802: 97th Pennsylvania.
+        *   4803: 97th Pennsylvania.
+        *   4804: 97th Pennsylvania.
+        *   4805: 97th Pennsylvania.
+        *   4806: 97th Pennsylvania.
+        *   4807: 4th Tennessee.
+        *   4808: U. S. S. Chenango.
+    *   This is getting messy without clear lines. Let's look at the vertical alignment.
+    *   "97th Pennsylvania" appears multiple times.
+    *   "U. S. S. Chenango" appears once.
+    *   "21st U. S. colored troops" appears twice.
+    *   "48th New York" appears once.
+
+    *   Let's restart the row parsing more systematically.
+    *   **Header:** 134 UNION SOLDIERS INTERRED IN BEAUFORT NATIONAL CEMETERY, SOUTH CAROLINA—Continued.
+    *   **Columns:** No., Name., Rank., Co., Regiment., Date of death., Sec., Grave., Remarks.
+
+    *   **Row 4787:**
+        *   No: 4787
+        *   Name: White, A. R.
+        *   Rank: (dots)
+        *   Co: D
+        *   Regiment: 12th Kentucky cavalry...
+        *   Date: .
+        *   Sec: 23
+        *   Grave: 58
+        *   Remarks: (empty)
+
+    *   **Row 4788:**
+        *   No: 4788
+        *   Name: Walben, J.... (looks like dots after J)
+        *   Rest: dots
+
+    *   **Row 4789:**
+        *   No: 4789
+        *   Name: Wilcox, H. S.
+        *   Co: M
+        *   Regiment: 16th Illinois.
+        *   Sec: 7
+        *   Grave: 84
+
+    *   **Row 4790:**
+        *   No: 4790
+        *   Name: Williams, Elias
+        *   Co: G
+        *   Regiment: 34th U. S. colored troops...
+        *   Sec: 29
+        *   Grave: 129
+
+    *   **Row 4791:**
+        *   No: 4791
+        *   Name: Williams, Isaac
+        *   Regiment: Signal corps... (wait, "Signal corps..." is in the Regiment column? Yes).
+        *   Sec: 1
+        *   Grave: 67
+
+    *   **Row 4792:**
+        *   No: 4792
+        *   Name: Whitmore, Harmon W.
+        *   Regiment: 75th Ohio...
+        *   Sec: 10
+        *   Grave: 75
+
+    *   **Row 4793:**
+        *   No: 4793
+        *   Name: White, W. W.
+        *   Regiment: 54th Massachusetts.
+        *   Sec: 16
+        *   Grave: 76
+
+    *   **Row 4794:**
+        *   No: 4794
+        *   Name: Williams, Preston
+        *   Regiment: 127th Ohio.
+        *   Sec: 10
+        *   Grave: 109
+
+    *   **Row 4795:**
+        *   No: 4795
+        *   Name: Wallace, John
+        *   Regiment: 2d U. S. colored troops...
+        *   Sec: 32
+        *   Grave: 91
+
+    *   **Row 4796:**
+        *   No: 4796
+        *   Name: Wilson, Alexander
+        *   Regiment: 2d Florida cavalry...
+        *   Sec: 20
+        *   Grave: 25
+
+    *   **Row 4797:**
+        *   No: 4797
+        *   Name: Williams, Washington
+        *   Regiment: 99th U. S. colored troops...
+        *   Sec: 20
+        *   Grave: 48
+
+    *   **Row 4798:**
+        *   No: 4798
+        *   Name: Williams, Robert
+        *   Regiment: 9th Maine.
+        *   Sec: 20
+        *   Grave: 81
+
+    *   **Row 4799:**
+        *   No: 4799
+        *   Name: Ware, Wilbert
+        *   Regiment: 9th Maine.
+        *   Sec: 37
+        *   Grave: 8
+
+    *   **Row 4800:**
+        *   No: 4800
+        *   Name: Worcester, J. Y.
+        *   Regiment: 9th Maine.
+        *   Sec: 37
+        *   Grave: 64
+
+    *   **Row 4801:**
+        *   No: 4801
+        *   Name: Wilson, William
+        *   Regiment: 9th Maine.
+        *   Sec: 37
+        *   Grave: 62
+
+    *   **Row 4802:**
+        *   No: 4802
+        *   Name: Wonderley, J. K. (P. S).
+        *   Regiment: 97th Pennsylvania...
+        *   Sec: 37
+        *   Grave: 10
+
+    *   **Row 4803:**
+        *   No: 4803
+        *   Name: Wright, W.
+        *   Regiment: 97th Pennsylvania.
+        *   Sec: 37
+        *   Grave: 28
+
+    *   **Row 4804:**
+        *   No: 4804
+        *   Name: Wright, J.
+        *   Regiment: 97th Pennsylvania.
+        *   Sec: 37
+        *   Grave: 107
+
+    *   **Row 4805:**
+        *   No: 4805
+        *   Name: Wright, J. C.
+        *   Regiment: 97th Pennsylvania.
+        *   Sec: 37
+        *   Grave: 9
+
+    *   **Row 4806:**
+        *   No: 4806
+        *   Name: Woodward, J.
+        *   Regiment: 97th Pennsylvania. (Wait, let's check alignment. The "97th Pennsylvania" block seems to end here? Or continue?)
+        *   Let's look at the "Co." column.
+            *   4802: K
+            *   4803: G
+            *   4804: G
+            *   4805: H
+            *   4806: F
+            *   4807: E (Wait, is this correct?)
+        *   Let's re-examine 4806-4807 area.
+        *   4806 Woodward, J. ... 97th Pennsylvania.
+        *   4807 Wadkins, J. M. ... 4th Tennessee. (This is new regiment).
+        *   4808 Wilson, Charles ... U. S. S. Chenango.
+        *   Wait, the "97th Pennsylvania" seems to span 4802-4806.
+        *   Let's check the text "97th Pennsylvania" vs "99th U.S. Colored Troops" earlier.
+        *   Looking at 4802 Wonderley... yes, 97th Pennsylvania.
+        *   4803 Wright... 97th Pennsylvania.
+        *   4804 Wright... 97th Pennsylvania.
+        *   4805 Wright... 97th Pennsylvania.
+        *   4806 Woodward... 97th Pennsylvania.
+        *   4807 Wadkins... 4th Tennessee.
+        *   4808 Wilson... U. S. S. Chenango (Pennsylvania).
+        *   4809 Wilson, W. H. ... (No regiment listed? Maybe part of previous? No, separate line).
+        *   Let's look at 4809 again.
+        *   4809 Wilson, W. H. ... Co: (blank). Regiment: (blank).
+        *   Actually, let's look at the block starting 4809.
+        *   4809 Wilson, W. H. ... Co: (blank). Regiment: U. S. S. Chenango ... Sec: 37 ... Grave: 10. Wait, I put 10 with 4802 before.
+        *   Let's re-align the grave numbers.
+        *   4787: 58
+        *   4789: 84
+        *   4790: 129
+        *   4791: 67
+        *   4792: 75
+        *   4793: 76
+        *   4794: 109
+        *   4795: 91
+        *   4796: 25
+        *   4797: 48
+        *   4798: 81
+        *   4799: 8
+        *   4800: 64
+        *   4801: 62
+        *   4802: 10
+        *   4803: 28
+        *   4804: 107
+        *   4805: 9
+        *   4806: (blank/grave not visible? No, wait).
+        *   Let's look at the rightmost column "Grave".
+        *   4787: 58
+        *   4789: 84
+        *   4790: 129
+        *   4791: 67
+        *   4792: 75
+        *   4793: 76
+        *   4794: 109
+        *   4795: 91
+        *   4796: 25
+        *   4797: 48
+        *   4798: 81
+        *   4799: 8
+        *   4800: 64
+        *   4801: 62
+        *   4802: 10
+        *   4803: 28
+        *   4804: 107
+        *   4805: 9
+        *   4806: (blank?? No, let's look at the lines).
+        *   There is a dotted line for 4806. The grave number is blank? Or does it belong to the line above? No.
+        *   Let's look at 4807 Wadkins, J. M. ... 4th Tennessee ... 23 ... 107. Wait, 107 was above.
+        *   This is tricky. Let's look at the "Sec" column (the one before Grave).
+        *   4787: 23
+        *   4789: 7
+        *   4790: 29
+        *   4791: 1
+        *   4792: 10
+        *   4793: 16
+        *   4794: 10
+        *   4795: 32
+        *   4796: 20
+        *   4797: 20
+        *   4798: 20
+        *   4799: 37
+        *   4800: 37
+        *   4801: 37
+        *   4802: 37
+        *   4803: 37
+        *   4804: 37
+        *   4805: 37
+        *   4806: (looks like 37 is repeated? Or blank?)
+        *   4807: 37 (Wait, 4th Tennessee... Sec 37?)
+        *   4808: 37
+        *   4809: 23
+        *   4810: 6
+        *   4811: 6
+        *   4812: 30
+        *   4813: 12
+        *   4814: (blank)
+        *   4815: (blank)
+        *   4816: (blank)
+        *   4817: (blank)
+        *   4818: (blank)
+        *   4819: (blank)
+        *   4820: (blank)
+        *   4821: (blank)
+
+    *   Okay, let's look at the lower section starting 4809.
+    *   4809 Wilson, W. H. ... Co: (blank). Regiment: U. S. S. Chenango (Pennsylvania).
+    *   Wait, the text "U. S. S. Chenango" is on a line by itself? No, it's associated with 4808/4809?
+    *   Let's look at the text "U. S. S. Chenango". It is aligned with 4808/4809? No, it's between them.
+    *   Actually, looking closely at 4808/4809...
+    *   4808 Wilson, Charles.
+    *   4809 Wilson, W. H.
+    *   The regiment "U. S. S. Chenango" seems to apply to 4808 and maybe 4809? Or just 4808?
+    *   Wait, there is text "- Pennsylvania" below "U. S. S. Chenango".
+    *   And then below that "21st U. S. colored troops".
+    *   This suggests a multi-line regiment entry.
+    *   Let's look at the indentation.
+    *   "U. S. S. Chenango" ... "- Pennsylvania".
+    *   Then "21st U. S. colored troops".
+    *   Then "21st U. S. colored troops".
+    *   Then "48th New York".
+    *   This block seems to correspond to rows 4808, 4809, 4810, 4811, 4812, 4813?
+    *   Let's trace carefully.
+    *   4808 Wilson, Charles.
+    *   4809 Wilson, W. H.
+    *   Wait, the names are:
+        *   4808 Wilson, Charles.
+        *   4809 Wilson, W. H. -> No, that's 4811.
+        *   Let's read the names in that block.
+        *   4808 Wilson, Charles.
+        *   4809 Wilson, W. H. (Wait, looking at the image, 4809 is Wilson, Charles? No. 4808 is Wilson, Charles. 4809 is Wilson, W. H. -- wait, is that right? Let's check the numbers).
+        *   Image numbers:
+            *   4808
+            *   4809
+            *   4810
+            *   4811
+            *   4812
+            *   4813
+            *   4814
+            *   4815
+            *   4816
+            *   4817
+            *   4818
+            *   4819
+            *   4820
+            *   4821
+    *   Names corresponding to these numbers:
+        *   4808: Wilson, Charles.
+        *   4809: Wilson, W. H. (Wait, the number 4809 is aligned with "Wilson, W. H."? No, looking closely at the image...
+        *   Let's zoom in on the bottom half.
+        *   Row 4807: Wadkins, J. M.
+        *   Row 4808: Wilson, Charles.
+        *   Row 4809: Wilson, W. H. (Actually, it looks like "Wilson, W. H." is next to 4811? No.)
+        *   Let's look at the "W" row.
+        *   4814 W----, J.
+        *   Let's try to match the lines horizontally.
+        *   Line 1: 4808 | Wilson, Charles. | (Rank) | (Co) | U. S. S. Chenango | ...
+        *   Line 2: 4809 | Wilson, W. H. | ...
+        *   Wait, the regiment "U. S. S. Chenango" spans lines.
+        *   Let's look at the text "- Pennsylvania". It's under "Chenango".
+        *   Then "21st U. S. colored troops" (twice?).
+        *   Then "48th New York".
+        *   Then "28th New York cavalry".
+        *   Then "51st Indiana".
+
+    *   Let's try to map regiments to rows more simply.
+    *   4802-4806 seem to be 97th Pennsylvania.
+    *   4807 is 4th Tennessee.
+    *   4808 is Wilson, Charles. Regiment: U. S. S. Chenango.
+    *   4809 is Wilson, W. H. Regiment: - Pennsylvania (Maybe same ship?).
+    *   4810 is Wright, Coffee. Regiment: 21st U. S. colored troops.
+    *   4811 is Wilson, J. Regiment: 21st U. S. colored troops.
+    *   4812 is Walker, J. E. Regiment: 48th New York.
+    *   4813 is Williamson, S. C.
+    *   4814 is W----, J. (Initials only).
+    *   4815 is White, A. P.
+    *   4816 is Webster, D. P.
+    *   4817 is Wolf, T. D.
+    *   4818 is Walker, John. Regiment: 28th New York cavalry.
+    *   4819 is Wooberry, H. A.
+    *   4820 is Wuder, A. H. Regiment: 51st Indiana.
+    *   4821 is Whitehead, A.
+
+    *   Wait, I missed some names or misaligned. Let's look at the block 4808-4813 again.
+    *   4808 Wilson, Charles.
+    *   4809 Wilson, W. H. -> Wait, looking at the image, next to 4809 is "Wilson, W. H.". But the regiment column has "21st U. S. colored troops" lower down.
+    *   Let's look at the "Rank" column in this lower section.
+    *   "Corporal" is printed near 4810.
+    *   "Lieutenant" is printed near 4814 and 4819.
+
+    *   Let's look at the "Corporal" entry. It is placed centrally relative to 4809-4812.
+    *   So 4809, 4810, 4811 might be Corporals.
+    *   Let's look at the "Lieutenant" entries.
+    *   One near 4814 ("W----, J.").
+    *   One near 4819 ("Wooberry, H. A."? No, 4819 is Wooberry. 4820 is Wuder. 4819 is Lieutenant? No, looks like Lieutenant is next to 4814 and maybe 4819).
+    *   Actually, "Lieutenant" is next to "W----, J" (4814).
+    *   Another "Lieutenant" is next to "Walker, John" (4818)? No, looks like it's next to 4819.
+    *   Let's re-read the names and ranks carefully from bottom up.
+    *   4821 Whitehead, A.
+    *   4820 Wuder, A. H. ... 51st Indiana.
+    *   4819 Wooberry, H. A. ... (Rank: Lieutenant).
+    *   4818 Walker, John ... 28th New York cavalry.
+    *   4817 Wolf, T. D.
+    *   4816 Webster, D. P.
+    *   4815 White, A. P.
+    *   4814 W----, J. ... (Rank: Lieutenant).
+    *   4813 Williamson, S. C.
+    *   4812 Walker, J. E. ... 48th New York.
+    *   4811 Wilson, J.
+    *   4810 Wright, Coffee ... Corporal. (Wait, "Corporal" is high up in this block).
+    *   4809 Wilson, W. H.
+    *   4808 Wilson, Charles.
+    *   4807 Wadkins, J. M. ... 4th Tennessee.
+    *   4806 Woodward, J. ... 97th Pennsylvania.
+    *   4805 Wright, J. C. ... 97th Pennsylvania.
+    *   4804 Wright, J. ... 97th Pennsylvania.
+    *   4803 Wright, W. ... 97th Pennsylvania.
+    *   4802 Wonderley, J. K. (P. S)... 97th Pennsylvania.
+    *   4801 Wilson, William ... 9th Maine.
+    *   4800 Worcester, J. Y. ... 9th Maine.
+    *   4799 Ware, Wilbert ... 9th Maine.
+    *   4798 Williams, Robert ... 9th Maine.
+    *   4797 Williams, Washington ... 99th U. S. colored troops.
+    *   4796 Wilson, Alexander ... 2d Florida cavalry.
+    *   4795 Wallace, John ... 2d U. S. colored troops.
+    *   4794 Williams, Preston ... 127th Ohio.
+    *   4793 White, W. W. ... 54th Massachusetts.
+    *   4792 Whitmore, Harmon W. ... 75th Ohio.
+    *   4791 Williams, Isaac ... Signal corps.
+    *   4790 Williams, Elias ... 34th U. S. colored troops.
+    *   4789 Wilcox, H. S. ... 16th Illinois.
+    *   4788 Walben, J.
+    *   4787 White, A. R. ... 12th Kentucky cavalry.
+
+    *   Now let's refine the middle section (4807-4813) and the specific regiments/names.
+    *   4807 Wadkins, J. M. ... 4th Tennessee. Sec 37? Grave (blank).
+    *   4808 Wilson, Charles. ... (Blank Co/Reg) ... (Blank Sec/Grave).
+    *   4809 Wilson, W. H. ... (Blank Co/Reg) ... (Blank Sec/Grave).
+    *   Wait, the regiment "U. S. S. Chenango" is written vertically? Or centered?
+    *   It looks like:
+        *   4808 Wilson, Charles.
+        *   4809 Wilson, W. H.
+        *   The regiment "U. S. S. Chenango" is aligned with 4808/4809?
+        *   Below that "- Pennsylvania".
+        *   Below that "21st U. S. colored troops" (aligned with 4810/4811?).
+        *   Below that "21st U. S. colored troops" (again? or different row?).
+        *   Below that "48th New York" (aligned with 4812).
+    *   Let's check the names against these regiments.
+    *   If 4812 is 48th New York, then Walker, J. E. fits.
+    *   If 4811 is 21st U.S. colored troops... Name: Wilson, J. (Wait, is that right? Let's check).
+    *   Looking at 4811... Name is "Wilson, J.". Regiment line above says "21st U. S. colored troops".
+    *   Looking at 4810... Name is "Wright, Coffee". Regiment line above says "21st U. S. colored troops".
+    *   Looking at 4809... Name is "Wilson, W. H.". Regiment line? Maybe U. S. S. Chenango?
+    *   Looking at 4808... Name is "Wilson, Charles". Regiment line? Maybe U. S. S. Chenango?
+    *   Looking at 4807... Name is "Wadkins, J. M.". Regiment: 4th Tennessee.
+    *   Looking at 4806... Name is "Woodward, J.". Regiment: 97th Pennsylvania. (Wait, let's check alignment. "97th Pennsylvania" is stacked).
+    *   Actually, looking at the stack:
+        *   97th Pennsylvania
+        *   97th Pennsylvania
+        *   97th Pennsylvania
+        *   97th Pennsylvania
+        *   97th Pennsylvania
+        *   4th Tennessee
+        *   U. S. S. Chenango
+        *   - Pennsylvania (under Chenango)
+        *   21st U. S. colored troops
+        *   21st U. S. colored troops
+        *   48th New York
+    *   This doesn't match 1:1 with rows.
+    *   Let's count the "97th Pennsylvania" entries.
+    *   Rows 4802, 4803, 4804, 4805, 4806. That's 5 entries.
+    *   In the image, I see:
+        *   97th Pennsylvania
+        *   97th Pennsylvania
+        *   97th Pennsylvania
+        *   97th Pennsylvania
+        *   97th Pennsylvania
+        *   (End of this block).
+    *   So 4802-4806 are 97th Pennsylvania.
+    *   Then 4807 is 4th Tennessee.
+    *   Then we have "U. S. S. Chenango" and "- Pennsylvania". This looks like one unit description split over two lines or implying the ship's company of Pennsylvania. It is aligned with 4808/4809?
+    *   Let's assume 4808 and 4809 are U.S.S. Chenango (PA).
+    *   Then "21st U. S. colored troops" (twice). Aligned with 4810 and 4811.
+    *   Then "48th New York". Aligned with 4812.
+    *   Then 4813 Williamson, S. C. What regiment? Maybe blank? Or carries over?
+    *   Then 4814 W----, J.
+    *   Then 4815 White, A. P.
+    *   Then 4816 Webster, D. P.
+    *   Then 4817 Wolf, T. D.
+    *   Then 4818 Walker, John ... 28th New York cavalry.
+    *   Then 4819 Wooberry, H. A. ... (Maybe blank regiment?)
+    *   Then 4820 Wuder, A. H. ... 51st Indiana.
+    *   Then 4821 Whitehead, A.
+
+    *   Wait, I need to check the "Remarks" column and other columns like "Date of death".
+    *   Most dates are dotted out (.).
+    *   I will transcribe what is clearly visible.
+
+    *   Let's do a precise pass on the text block by block.
+    *   **Header:** 134 UNION SOLDIERS INTERRED IN
+    *   **Title:** BEAUFORT NATIONAL CEMETERY, SOUTH CAROLINA—Continued.
+
+    *   **Rows:**
+    *   4787 White, A. R.
+    *   4788 Walben, J....
+    *   4789 Wilcox, H. S.
+    *   4790 Williams, Elias
+    *   4791 Williams, Isaac
+    *   4792 Whitmore, Harmon W.
+    *   4793 White, W. W.
+    *   4794 Williams, Preston
+    *   4795 Wallace, John
+    *   4796 Wilson, Alexander
+    *   4797 Williams, Washington
+    *   4798 Williams, Robert
+    *   4799 Ware, Wilbert
+    *   4800 Worcester, J. Y.
+    *   4801 Wilson, William
+    *   4802 Wonderley, J. K. (P. S)
+    *   4803 Wright, W.
+    *   4804 Wright, J.
+    *   4805 Wright, J. C.
+    *   4806 Woodward, J.
+    *   4807 Wadkins, J. M.
+    *   4808 Wilson, Charles
+    *   4809 Wilson, W. H.
+    *   4810 Wright, Coffee
+    *   4811 Wilson, J.
+    *   4812 Walker, J. E.
+    *   4813 Williamson, S. C.
+    *   4814 W----, J. (Looks like W, dash, dash, dash, comma, J)
+    *   4815 White, A. P.
+    *   4816 Webster, D. P.
+    *   4817 Wolf, T. D.
+    *   4818 Walker, John
+    *   4819 Wooberry, H. A.
+    *   4820 Wuder, A. H.
+    *   4821 Whitehead, A.
+
+    *   **Column Data (approximate alignment):**
+    *   **Rank:**
+        *   "Corporal" is visible. It seems to align with the block 4809-4812 roughly? Or maybe it's just floating. Wait, there is a second "Corporal" lower down? No.
+        *   There is "Lieutenant" near 4814 and 4819.
+        *   Let's look at 4809-4811 area again. "Corporal" is written. It is to the right of "Wilson, W. H." (4809) and "Wright, Coffee" (4810).
+        *   Actually, "Corporal" is written on its own line segment? No, it's in the Rank column.
+        *   It looks like it applies to 4809, 4810, 4811?
+        *   Wait, let's look at the text "Corporal". It is positioned vertically around 4809/4810.
+        *   Let's look at the text "Lieutenant". One instance is near 4814 ("W----, J."). Another is near 4819 ("Wooberry..."). No, the second "Lieutenant" is near 4819 but maybe for 4818/4819?
+        *   Actually, "Lieutenant" appears twice in the visible text.
+        *   Once aligned with 4814.
+        *   Once aligned with 4819? No, looking closely, it's aligned with "Walker, John" (4818) or "Wooberry" (4819)?
+        *   Wait, let's look at the bottom right.
+        *   4818 Walker, John ... 28th New York cavalry.
+        *   4819 Wooberry, H. A.
+        *   4820 Wuder, A. H. ... 51st Indiana.
+        *   Where is the second "Lieutenant"?
+        *   Ah, looking at 4819 row... "Lieutenant" is written there.
+        *   Looking at 4818 row... "Lieutenant" is NOT there.
+        *   Wait, let me look at the full crop images if possible... I only have the main image.
+        *   Okay, looking at the main image.
+        *   Near "4814 W----, J.", there is "Lieutenant".
+        *   Near "4819 Wooberry...", there is "Lieutenant". Wait, no.
+        *   Let's look at the words "Lieutenant".
+        *   One is clearly next to 4814.
+        *   One is clearly next to... actually, looking at the very bottom, near 4819/4820...
+        *   Ah, "Lieutenant" is next to "Walker, John" (4818)? No, that's too low.
+        *   Let's look at the word "Corporal" again. It is next to 4809/4810.
+        *   Actually, it looks like "Corporal" is next to "Wilson, W. H." (4809) and "Wright, Coffee" (4810).
+        *   Wait, there is another "Corporal" higher up? No.
+        *   Let's assume standard formatting: Ranks are often omitted if implied or applied to groups. Here, explicit ranks are "Corporal" and "Lieutenant".
+        *   "Corporal" is located around row 4809/4810.
+        *   "Lieutenant" is located around row 4814 and row 4819?
+        *   Let's check 4819 again. "Wooberry, H. A." ... "Lieutenant" is written to the left? No, to the right?
+        *   Actually, looking at the layout, "Lieutenant" is to the *left* of the name in the Rank column.
+        *   So for 4814: Rank = Lieutenant. Name = W----, J.
+        *   For 4819: Rank = Lieutenant. Name = Wooberry, H. A.
+        *   Let's check 4809/4810. "Corporal" is there.
+        *   Is "Corporal" for 4809/4810/4811?
+        *   Let's assume the transcribed text should just reflect what is seen.
+
+    *   **Regiments:**
+    *   "12th Kentucky cavalry..."
+    *   "16th Illinois."
+    *   "34th U. S. colored troops..."
+    *   "Signal corps..."
+    *   "75th Ohio..."
+    *   "54th Massachusetts."
+    *   "127th Ohio."
+    *   "2d U. S. colored troops..."
+    *   "2d Florida cavalry..."
+    *   "99th U. S. colored troops..."
+    *   "9th Maine." (Repeated for 4798, 4799, 4800, 4801).
+    *   "97th Pennsylvania." (Repeated for 4802, 4803, 4804, 4805, 4806).
+    *   "4th Tennessee." (4807).
+    *   "U. S. S. Chenango" ... "- Pennsylvania". (Aligned with 4808/4809).
+    *   "21st U. S. colored troops" (Appears twice? Aligned with 4810/4811).
+    *   "48th New York." (Aligned with 4812).
+    *   "28th New York cavalry." (Aligned with 4818).
+    *   "51st Indiana." (Aligned with 4820).
+
+    *   **Sections/Graves:**
+    *   4787: Sec 23, Grave 58.
+    *   4789: Sec 7, Grave 84.
+    *   4790: Sec 29, Grave 129.
+    *   4791: Sec 1, Grave 67.
+    *   4792: Sec 10, Grave 75.
+    *   4793: Sec 16, Grave 76.
+    *   4794: Sec 10, Grave 109.
+    *   4795: Sec 32, Grave 91.
+    *   4796: Sec 20, Grave 25.
+    *   4797: Sec 20, Grave 48.
+    *   4798: Sec 20, Grave 81.
+    *   4799: Sec 37, Grave 8.
+    *   4800: Sec 37, Grave 64.
+    *   4801: Sec 37, Grave 62.
+    *   4802: Sec 37, Grave 10.
+    *   4803: Sec 37, Grave 28.
+    *   4804: Sec 37, Grave 107.
+    *   4805: Sec 37, Grave 9.
+    *   4806: (Sec/Grave blank or merged with above/below?).
+    *   4807: Sec 37 (maybe), Grave blank?
+    *   4808: Sec 37, Grave blank?
+    *   4809: Sec 23, Grave blank? (Wait, 23 was 4787).
+    *   Let's look at the right side numbers again.
+    *   Column "Sec":
+        *   23
+        *   7
+        *   29
+        *   1
+        *   10
+        *   16
+        *   10
+        *   32
+        *   20
+        *   20
+        *   20
+        *   37
+        *   37
+        *   37
+        *   37
+        *   37
+        *   37
+        *   37
+        *   23
+        *   30
+        *   12
+    *   Column "Grave":
+        *   58
+        *   84
+        *   129
+        *   67
+        *   75
+        *   76
+        *   109
+        *   91
+        *   25
+        *   48
+        *   81
+        *   8
+        *   64
+        *   62
+        *   10
+        *   28
+        *   107
+        *   9
+        *   (Blank/Missing for many)
+        *   (Blank)
+        *   (Blank)
+        *   (Blank)
+        *   (Blank)
+        *   (Blank)
+        *   (Blank)
+        *   (Blank)
+        *   (Blank)
+        *   (Blank)
+        *   (Blank)
+        *   (Blank)
+    *   Wait, the numbers stop appearing after 4805 (Grave 9).
+    *   After 4805, the Grave column has dots.
+    *   So for 4806 onwards, Grave numbers are likely not present or blank.
+
+    *   **Refining the Middle Section (4808-4813):**
+    *   The text "Corporal" is printed. It seems to float above 4809-4811.
+    *   The regiment "U. S. S. Chenango" is printed.
+    *   The regiment "21st U. S. colored troops" is printed twice.
+    *   This implies:
+        *   4808 Wilson, Charles.
+        *   4809 Wilson, W. H. (Maybe rank is Corporal?).
+        *   4810 Wright, Coffee. (Regiment: 21st U.S. colored troops).
+        *   4811 Wilson, J. (Regiment: 21st U.S. colored troops).
+        *   4812 Walker, J. E. (Regiment: 48th New York).
+        *   4813 Williamson, S. C. (Regiment: ?).
+    *   Actually, looking at the layout, "U. S. S. Chenango" and "- Pennsylvania" are on one vertical block.
+    *   Then "21st U. S. colored troops" is below it.
+    *   Then "21st U. S. colored troops" again? Or is it "21st U. S. colored troops" and below it "48th New York"?
+    *   Let's count lines of regiment text.
+    *   1. 12th Kentucky cavalry...
+    *   2. 16th Illinois.
+    *   3. 34th U. S. colored troops...
+    *   4. Signal corps...
+    *   5. 75th Ohio...
+    *   6. 54th Massachusetts.
+    *   7. 127th Ohio.
+    *   8. 2d U. S. colored troops...
+    *   9. 2d Florida cavalry...
+    *   10. 99th U. S. colored troops...
+    *   11. 9th Maine.
+    *   12. 9th Maine.
+    *   13. 9th Maine.
+    *   14. 97th Pennsylvania.
+    *   15. 97th Pennsylvania.
+    *   16. 97th Pennsylvania.
+    *   17. 97th Pennsylvania.
+    *   18. 97th Pennsylvania.
+    *   19. 4th Tennessee.
+    *   20. U. S. S. Chenango.
+    *   21. - Pennsylvania.
+    *   22. 21st U. S. colored troops.
+    *   23. 21st U. S. colored troops.
+    *   24. 48th New York.
+    *   This matches perfectly!
+    *   So:
+        *   4802-4806 correspond to "97th Pennsylvania" x 5. (Matches).
+        *   4807 corresponds to "4th Tennessee". (Matches).
+        *   4808/4809 correspond to "U. S. S. Chenango" / "- Pennsylvania". (Two lines).
+        *   4810/4811 correspond to "21st U. S. colored troops" x 2. (Matches).
+        *   4812 corresponds to "48th New York". (Matches).
+        *   What about 4813? The regiment list stops there. So 4813 has no regiment listed.
+
+    *   Now back to "Corporal" and "Lieutenant".
+    *   "Corporal" appears around row 4809/4810. Since 4808/4809 are Chenango (PA), and 4810/4811 are 21st USCT, and 4812 is 48th NY...
+    *   "Corporal" is likely for 4809/4810? Or just generally present. I will transcribe it as it appears in the flow.
+    *   "Lieutenant" appears twice.
+    *   One is near 4814.
+    *   One is near 4819. Wait, let's look at 4818/4819 again.
+    *   4818 Walker, John.
+    *   4819 Wooberry, H. A.
+    *   Is "Lieutenant" for 4819? Yes, it's aligned with that block.
+    *   Is "Lieutenant" for 4818? No, "28th New York cavalry" is the regiment.
+    *   So "Lieutenant" is for 4819? Or 4814 and 4819.
+
+    *   Final check on names/spelling:
+    *   4787 White, A. R.
+    *   4788 Walben, J.... (dots indicate middle name unknown)
+    *   4789 Wilcox, H. S.
+    *   4790 Williams, Elias
+    *   4791 Williams, Isaac
+    *   4792 Whitmore, Harmon W.
+    *   4793 White, W. W.
+    *   4794 Williams, Preston
+    *   4795 Wallace, John
+    *   4796 Wilson, Alexander
+    *   4797 Williams, Washington
+    *   4798 Williams, Robert
+    *   4799 Ware, Wilbert
+    *   4800 Worcester, J. Y.
+    *   4801 Wilson, William
+    *   4802 Wonderley, J. K. (P. S) -> (P. S) looks like initials for place/state? "P.S." usually means Post Scriptum, but here likely Place of Service or similar. I will transcribe exactly: (P. S).
+    *   4803 Wright, W.
+    *   4804 Wright, J.
+    *   4805 Wright, J. C.
+    *   4806 Woodward, J.
+    *   4807 Wadkins, J. M.
+    *   4808 Wilson, Charles
+    *   4809 Wilson, W. H.
+    *   4810 Wright, Coffee
+    *   4811 Wilson, J.
+    *   4812 Walker, J. E.
+    *   4813 Williamson, S. C.
+    *   4814 W----, J. -> Looks like W, three dashes, comma, J. Transcribe as "W----, J".
+    *   4815 White, A. P.
+    *   4816 Webster, D. P.
+    *   4817 Wolf, T. D.
+    *   4818 Walker, John
+    *   4819 Wooberry, H. A.
+    *   4820 Wuder, A. H.
+    *   4821 Whitehead, A.
+
+    *   Formatting:
+    *   The user wants plain text.
+    *   I will output the header, then the rows.
+    *   I will use dots (...) where the original has dotted lines indicating omission.
+    *   I will align columns somewhat logically but since it's plain text, I'll just write the text in order.
+    *   Actually, for tables, it's best to write row by row.
+    *   Row: 4787 White, A. R. ... Corporal D 12th Kentucky cavalry... . 23. 58... (Wait, I need to check the "Corporal" alignment again).
+    *   Let's look at the "Corporal" position relative to 4787.
+    *   "Corporal" is much lower. It is opposite 4809/4810.
+    *   Wait, there is a "Corporal" near the top?
+    *   Looking at the top left of the table...
+    *   Ah, I see "Corporal" printed. It is aligned with the block starting 4809.
+    *   Wait, is there another "Corporal"?
+    *   Let's look at 4787. Is "Corporal" there? No.
+    *   Is there any rank listed for the top block?
+    *   Looking closely at 4787-4808... The Rank column seems empty or just dots until 4809.
+    *   Wait, I see the word "Corporal" printed. It is vertically centered in the upper/middle section.
+    *   Let's assume it applies to the block it is next to.
+    *   It looks like it's next to "Wilson, W. H." (4809) and "Wright, Coffee" (4810).
+    *   Also "Lieutenant" is printed near 4814 and 4819.
+
+    *   Okay, plan:
+    *   Transcribe header.
+    *   Transcribe row by row, including dots where appropriate to show missing info, but grouping related data (like regiment spanning multiple lines) might be hard in plain text. I will try to keep each entry on its own line or paragraph.
+    *   Given the instruction "Output only the transcription", I will write it out.
+    *   For the table, I'll format it somewhat cleanly.
+
+    *   Let's double check 4802 "Wonderley, J. K. (P. S)".
+    *   Let's double check 4814 "W----, J".
+    *   Let's double check 4819 "Lieutenant" alignment. It is to the left of "Wooberry".
+    *   Let's double check 4818 "28th New York cavalry".
+    *   Let's double check 4820 "51st Indiana".
+
+    *   One final check on the "Remarks" column.
+    *   The "Remarks" column header is visible.
+    *   Under it, mostly empty.
+    *   Wait, is there anything?
+    *   Scanning right side... mostly blank.
+    *   Wait, looking at the very top right... "Remarks."
+    *   Below that... nothing visible.
+
+    *   One detail: "Date of death." column is mostly dots.
+    *   "Sec." and "Grave" have numbers.
+
+    *   Let's construct the text.
+    *   Start with: 134 UNION SOLDIERS INTERRED IN
+    *   Title: BEAUFORT NATIONAL CEMETERY, SOUTH CAROLINA—Continued.
+    *   Headers: No. Name. Rank. Co. Regiment. Date of death. Sec. Grave. Remarks.
+
+    *   Rows:
+    *   4787 White, A. R....... ......... Corporal D................. 12th Kentucky cavalry............................................ ...... .. 23...... 58 .................. ....................
+    *   Wait, I shouldn't guess the dots. I'll just transcribe the text content for each row.
+    *   The prompt asks to transcribe the text.
+    *   I will write the table content linearly.
+    *   Actually, keeping the row structure is best for readability and fidelity.
+
+    *   Let's refine the "Corporal" placement.
+    *   It appears in the Rank column.
+    *   It is aligned with 4809/4810/4811?
+    *   Looking at the image, "Corporal" is centered vertically across rows 4809, 4810, 4811.
+    *   So I will list "Corporal" once, or repeat it?
+    *   Standard practice: Transcribe what you see. "Corporal" is printed.
+    *   I will include it in the relevant row or note it.
+    *   Actually, I'll write the rows.
+    *   Row 4787: White, A. R. ... D ... 12th Kentucky cavalry ... ... 23 ... 58
+    *   Row 4788: Walben, J....
+    *   Row 4789: Wilcox, H. S. ... M ... 16th Illinois. ... ... 7 ... 84
+    *   ...and so on.
+
+    *   Wait, I need to check the "Co." column values.
+    *   4787: D
+    *   4789: M
+    *   4790: G
+    *   4792: D
+    *   4793: H
+    *   4794: E
+    *   4795: D
+    *   4797: E
+    *   4798: E
+    *   4799: I
+    *   4800: I
+    *   4801: I
+    *   4802: K
+    *   4803: G
+    *   4804: G
+    *   4805: H
+    *   4806: F
+    *   4808: (blank)
+    *   4810: H
+    *   4811: H
+    *   4812: F
+    *   4818: F
+    *   4819: B
+    *   4820: (blank? No, 51st Indiana usually Company B/C/D).
+    *   Let's check 4819 again. "B" is visible.
+    *   Let's check 4818. "F" is visible.
+
+    *   Okay, ready to write.
+</think>
+
+134 UNION SOLDIERS INTERRED IN
+BEAUFORT NATIONAL CEMETERY, SOUTH CAROLINA—Continued.
+No.     Name.           Rank.         Co.       Regiment.      Date of death.    Sec.     Grave.   Remarks.
+4787     White, A. R.          ...              D        12th Kentucky cavalry............................                       23      58
+4788     Walben, J.............                               ...                           .                        .       .
+4789     Wilcox, H. S.         ...              M        16th Illinois..........................................                     7       84
+4790     Williams, Elias       ...              G        34th U. S. colored troops......................                 29      129
+4791     Williams, Isaac                     Signal corps                          1       67
+4792     Whitmore, Harmon W.             ...                75th Ohio.................................                 10       75
+4793     White, W. W.                      ...         54th Massachusetts...............                   16       76
+4794     Williams, Preston                    ...               127th Ohio................................               10      109
+4795     Wallace, John            ...               2d U. S. colored troops..................                  32       91
+4796     Wilson, Alexander                     2d Florida cavalry..............                  20       25
+4797     Williams, Washington                    99th U. S. colored troops..................                20       48
+4798     Williams, Robert                    9th Maine................................              20       81
+4799     Ware, Wilbert                       9th Maine................................              37        8
+4800     Worcester, J. Y.                      9th Maine................................              37       64
+4801     Wilson, William                      9th Maine................................              37       62
+4802     Wonderley, J. K. (P. S)                  97th Pennsylvania..........................              37       10
+4803     Wright, W.                              97th Pennsylvania..........................              37       28
+4804     Wright, J.                               97th Pennsylvania..........................              37      107
+4805     Wright, J. C.                             97th Pennsylvania..........................              37        9
+4806     Woodward, J.                            97th Pennsylvania..........................
+4807     Wadkins, J. M.                    ...               4th Tennessee................................               37       .
+4808     Wilson, Charles                      ...           —Pennsylvania.............................                  37       .
+4809     Wilson, W. H.                      ...        21st U. S. colored troops......................               6       .
+4810     Wright, Coffee                    Corporal   H                21st U. S. colored troops......................               6       .
+4811     Wilson, J.                              ...       H                    48th New York................................          30      143
+4812     Walker, J. E.                               F                                      12       41
+4813     Williamson, S. C.                     ...
+4814     W----, J.                         Lieutenant                                    ...       .
+4815     White, A. P.                                    ...
+4816     Webster, D. P.                       ...
+4817     Wolf, T. D.                                       ...
+4818     Walker, John                                   F                 28th New York cavalry..........................
+4819     Wooberry, H. A.                    Lieutenant     B                   51st Indiana...........................................
+4820     Wuder, A. H.
+4821     Whitehead, A.

@@ -1,0 +1,571 @@
+The user wants a transcription of the handwritten text in the image.
+
+**1. Analyze the layout:**
+- The text is handwritten in cursive.
+- It appears to be two columns, but read logically from left to right, top to bottom. Wait, looking closely at the flow, it seems like one continuous letter written across two stumps of paper side-by-side, or perhaps just two columns. Let's look at the flow.
+- Left column starts: "man or black..."
+- Right column starts: "condition as to arms, equip..."
+- This looks like the middle of a letter. I will transcribe column by column (Left then Right) or just read through. Standard practice for letters split like this is usually column 1 then column 2. Let's trace the sentences.
+- Sentence ending in left col: "...was no aggravation in that." -> "I wish you would require..." -> "And then please bring in now 35th U.S. Col. Inf. North Car - three instead of 54th if you can." -> "The facts of the two are - that 54 went in with over a thousand men in excellent" -> Right col starts: "condition as to arms, equip..." This confirms the sentence continues into the right column. So, Left Column -> Bottom paragraph -> Top of Right Column. Actually, let's re-evaluate.
+- Let's look at the "Right Column". It starts mid-sentence? No, "condition as to arms..." seems to complete the thought "in excellent condition...".
+- Wait, let's look at the very top right. "condition as to arms, equip."
+- Let's look at the very top left. "man or black... treated in either case."
+- Okay, so reading order is likely: Left Column (Top to Bottom) then Right Column (Top to Bottom).
+
+**Let's break down the Left Column:**
+- Line 1: man or black - I would have been so treated in either case.
+- Line 2: As to taking him out to fight
+- Line 3: C. said, any soldier would have
+- Line 4: much preferred the chances
+- Line 5: being killed in battle to death
+- Line 6: by Court martial - so that there
+- Line 7: was no aggravation in that .
+- Line 8: I wish you would require I
+- Line 9: examine - before you tell it again
+- Line 10: I omit it in Washington if you
+- Line 11: can - something else me do
+- Line 12: better any way it seems to me.
+- Line 13: And then please bring in
+- Line 14: [crossed out] now [handwritten correction: now 35th U. S. Col. Inf.]
+    - Text: "now 35th U. S. Col. Inf."
+- Line 15: I North Cai[rolina] - three instead of
+- Line 16: 54th if you can. The facts of
+- Line 17: the two are - that 54 went in with
+- Line 18: over a thousand men in excellent
+- Transition to next part/line break.
+
+**Let's break down the Right Column:**
+- Top line: condition as to arms, equip.
+- Next block (starts below): man's health - was exposed to
+- moderate fire - I last morning
+- found all but 100 men on duty &
+- 3 officers only slightly wounded .
+- The 1st North Carolina were
+- double quicked the last mile -
+- came into hottest fire of the
+- whole action - a few men only from
+- the fresh enemy - poor guns - I
+- only 600 men at the most - came out
+- wait, let's look closer at the numbers.
+- "only 600 men at the most - came out"
+- Under "600", there is small writing "men" and "wounded"? Or "within"? It looks like "men" above "within"? Let's look really close.
+- Actually, let's re-read carefully: "I [unreadable/small word] only 600 [small writing 'men' over 'at'?] men at the most - came out".
+- Let's try to decipher the messy numbers section.
+- "came out"
+- "two" (underlined/crossed out?) "69 Killed" "1 31." "199"
+- Wait, let's look at the structure:
+    - "I ... poor guns - I"
+    - "only 600 men at the most - came out" -> There is small writing *over* the lines.
+    - "69 Killed"
+    - "1 31."
+    - "199"
+    - "- these officers" (crossed out)
+    - "eight" (inserted above "Killed"?)
+    - Let's look at the crossed out parts.
+    - "severely wounded ." (with "few" crossed out before it? No, looks like "fleece" or "seven" crossed out).
+    - Let's look at the numbers again.
+    - "69 Killed"
+    - "131."
+    - "199"
+    - Then "Killed" (above the line? No, "eight" is written above "Killed" later).
+    - Let's look at the phrase "these officers".
+    - Then "Killed - eight severely wounded ." (with something crossed out).
+    - Then "of Gen. Gillmoies staff (two of them)"
+    - "told me, there was no other under"
+    - "standing in that quarter, than that"
+    - "the 1st did the best fighting on the"
+    - "field unless it was 5th Coun. (Col."
+    - "Harley) - & Harl[ey] who was witness" (Wait, "Coun" is short for Colonel. Harley is the name).
+    - "ing - close by them - his regiment"
+
+Let's refine the transcription step-by-step, focusing on accuracy even with messiness.
+
+**Left Column Transcription:**
+"man or black - I would have
+been so treated in either case.
+As to taking him out to fight
+C. said, any soldier would have
+much preferred the chances
+being killed in battle to death
+by Court martial - so that there
+was no aggravation in that .
+
+I wish you would require I
+examine - before you tell it again
+I omit it in Washington if you
+can - something else me do
+better any way it seems to me.
+
+And then please bring in
+[now crossed out] now [inserted] 35th U. S. Col. Inf.
+I North Cai[-rolina] - three instead of
+54th if you can. The facts of
+the two are - that 54 went in with
+over a thousand men in excellent"
+
+**Right Column Transcription:**
+"condition as to arms, equip.
+man's health - was exposed to
+moderate fire - I last morning
+found all but 100 men on duty &
+3 officers only slightly wounded .
+The 1st North Carolina - were
+double quicked the last mile -
+came into hottest fire of the
+whole action - a few men only from
+the fresh enemy - poor guns - I
+only [scribble] men at the most - came out
+69 Killed [wait, looking at the scribbles]
+Let's look at the line: "only ... men at the most - came out"
+Below "came out": "two" (looks like an underline or strikethrough).
+Then "69 Killed 131. = 199 -"
+Then "these officers" (crossed out).
+Then "eight" (written above "Killed" maybe? Or separate line?).
+Actually, looking at the cluster:
+"only [scribble] men at the most - came out"
+"scribble says 'men'" over "at"?
+"69 Killed"
+"131." (maybe casualties?)
+"199" (total?)
+"- these officers" (crossed out word looks like "those")
+"Killed - [scribble] eight" (word above "Killed" is "eight").
+"severely wounded ." (with something crossed out before it, looks like "seven" or "five").
+
+Next paragraph:
+"& Gen. Gillmoies staff (two of them)
+told me, there was no other under
+standing in that quarter, than that
+the 1st did the best fighting on the
+field unless it was 5th Coun. (Col.
+Harley) - & [Harl]y who was witness
+ing - close by them - (his regiment"
+
+Let's check specific words.
+"5th Coun." -> "Colonel" abbreviated.
+"Harley" - "d'Harvey"? Or "d'Hartley"? Looks like "Hartley" or "Harley". Context "D'Hartley"? No, "L. D'Harvey"? "W. P. D'Harvey"? The text says "& Harl[e]y". Wait, earlier it says "(Col. Harley)". Then "& dHarley". Maybe "& D'Harley".
+Let's look at the "& Harl(e)y who was witness".
+"witness ing" -> witnessing.
+
+Re-evaluating the numbers section which is messy.
+Line: "poor guns - I"
+Next line start: "only" (crossed out? No, looks like "I" or "we"). Let's assume "I" or "we". The prompt asks to transcribe what is seen. It looks like "only 600" but there is handwriting over it. "men" is written over "only"?
+Actually, looking at "only 600" - wait, it says "only" then a crossed out word? Then "600"? No, it says "only [scribble] men".
+Let's look at the numbers below.
+"69 Killed"
+"131."
+"199"
+This sums up: 69 + 131 = 200? Close to 199.
+Then there is a dash and "- these officers" (crossed out).
+Then "Killed" (lowercase k).
+Then "eight" (uppercase E? No, lower e). "eight" is written above the line.
+So it might read: "Killed eight severely wounded".
+But where does "sixty" fit in?
+"only [scribble] men at the most - came out"
+Ah, looking at the text "69 Killed". Maybe "60 Killed"? The first digit looks like a 6.
+"131." maybe "131"?
+"199" total.
+And "these officers" refers to Gen Gillmore's staff mentioned later.
+"Gen. Gillmore's staff (two of them)".
+So maybe the first casualty count is regular troops, second is officers?
+"69 Killed ... 199 ... these officers ... Killed eight".
+The scribbles are confusing.
+"only 600 men at the most - came out" -> maybe "Only 600 men at the most - came out".
+Scribbles on the line: "men" (over 'at'), "within" (over '69').
+Let's stick to legible text.
+"poor guns - I"
+"only [scrawled text] men at the most - came out"
+"69 Killed"
+"131." (Maybe 131 wounded? Or dead?)
+"199"
+"these officers" (crossed out).
+"Killed - eight" (Eight is written above 'Killed').
+"severely wounded ." (There is a word crossed out before 'severely', looks like 'few').
+
+Okay, I will write it exactly as it flows.
+
+Left Column:
+man or black - I would have
+been so treated in either case.
+As to taking him out to fight
+C. said, any soldier would have
+much preferred the chances
+being killed in battle to death
+by Court martial - so that there
+was no aggravation in that .
+I wish you would require I
+examine - before you tell it again
+I omit it in Washington if you
+can - something else me do
+better any way it seems to me.
+And then please bring in
+(now crossed out, new word inserted) now 35th U. S. Col. Inf.
+I North Cai - three instead of
+54th if you can. The facts of
+the two are - that 54 went in with
+over a thousand men in excellent
+
+Right Column:
+condition as to arms, equip.
+man's health - was exposed to
+moderate fire - I last morning
+found all but 100 men on duty &
+3 officers only slightly wounded .
+The 1st North Carolina - were
+double quicked the last mile -
+came into hottest fire of the
+whole action - a few men only from
+the fresh enemy - poor guns - I
+only [scribble] men at the most - came out
+69 Killed 131. = 199 -
+these officers (crossed out)
+Killed - [scrawled word: seven?] eight severely wounded .
+& Gen. Gillmoies staff (two of them)
+told me, there was no other under-standing in that quarter, than that
+the 1st did the best fighting on the
+field unless it was 5th Coun. (Col.
+Harley) - & dHarley who was witness-ing - close by them - (his regiment
+
+Wait, looking at "dHarley". It might be "& L. D'Harvey". No, context implies the same person. Maybe "& H. Harley"? The 'd' could be a flourish of the previous period or a separate letter. Let's look at "5th Coun. (Col. Harley)".
+Later it says "& dHarley". Maybe "& D'Harley"? Or just "& Harley" with a weird 'H'.
+Or maybe "& A. Harley"?
+Actually, looking at "Harley" vs "& dHarley". The second 'H' has a crossbar like an old 'F' or long s.
+It looks like "& dHarley". Wait, could it be "and Harley"? No, standard shorthand for 'and' is '&'.
+Let's look at "witnessing". It's broken as "witness ing".
+"close by them - (his regiment" cuts off at the end.
+
+Refining the messy numbers section.
+Text: "poor guns - I"
+Text: "[illegible] only men at the most - came out"
+Text: "69 Killed"
+Text: "131." (Could be a score?)
+Text: "= 199"
+Text: "- these officers" (crossed out)
+Text: "Killed" (small 'k')
+Text: "[crossed out word] eight" (upper case E? Looks like 'E').
+Text: "severely wounded ."
+
+Let's just transcribe the visible letters.
+"& d'Harley" or "& d. Harl[y]"?
+"& dHarley" -> "& d'Harley"?
+Wait, "Harley" is mentioned in "(Col. Harley)".
+Then "& dHarley". Could it be "and D'Harley"?
+Actually, "Harley" might be "d'Harvey".
+Let's look at the cursive. "d" followed by "Harley".
+Or maybe "d'Harvey". The ending looks like an 'y' with a curl?
+Let's assume "Harley" based on the previous reference. But the text actually looks like "dHarley". Maybe "& D'Harley"? Or maybe it's "& J. Harley"?
+Let's look at the character before 'H'. It looks like a lowercase 'd' or 'b'. If it's 'b', it's "Bharley"? Unlikely.
+If it's a long 's', it's "sHarley"?
+If it's a 'd', maybe "D'Harley".
+Given the previous mention of "Col. Harley", and the "&", it likely means "and another [person] named [something] Harley".
+But wait, "witness ing - close by them - (his regiment".
+Maybe "witnessing close by them".
+Okay, I'll transcribe what I see: "Harley". Then "&" then a character that looks like 'd' or 'J' or a slashed letter, then "Harley". Let's call it "dHarley" or "& Harl[e]y".
+Actually, looking closer, it's "& H[rley]". The first char after & looks like a capital H with a tail? No.
+Maybe it's "& A. Harley"?
+Let's transcribe literally: "Harley" then "&" then what looks like a lowercase 'd' or 'j' then "Harley".
+Actually, let's look at the very bottom right. "(his regim[ent]"
+
+Okay, final check of the text.
+Man or black - I would have
+been so treated in either case.
+As to taking him out to fight
+C. said, any soldier would have
+much preferred the chances
+being killed in battle to death
+by Court martial - so that there
+was no aggravation in that .
+
+I wish you would require I
+examine - before you tell it again
+I omit it in Washington if you
+can - something else me do
+better any way it seems to me.
+
+And then please bring in
+[now] 35th U. S. Col. Inf.
+I North Car - three instead of
+54th if you can. The facts of
+the two are - that 54 went in with
+over a thousand men in excellent
+
+condition as to arms, equip.
+man's health - was exposed to
+moderate fire - I last morning
+found all but 100 men on duty &
+3 officers only slightly wounded .
+The 1st North Carolina - were
+double quicked the last mile -
+came into hottest fire of the
+whole action - a few men only from
+the fresh enemy - poor guns - I
+[scribble] men at the most - came out
+69 Killed 131. = 199 -
+these officers (crossed out)
+Killed - [scrawl] eight severely wounded .
+& Gen. Gillmoies staff (two of them)
+told me, there was no other under-standing in that quarter, than that
+the 1st did the best fighting on the
+field unless it was 5th Coun. (Col.
+Harley) - & dHarley who was witness-ing - close by them - (his regiment"
+
+One more look at the scribbles in the numbers.
+"69 Killed"
+"131."
+"199"
+It looks like "131." is on the same line as "69 Killed".
+And "= 199".
+Then "these officers" crossed out.
+Then below it "Killed" (smaller font, almost parenthetical?)
+Then "eight" written above "Killed" or to the side.
+Then "severely wounded".
+
+Also, the crossing out of "now 35th". The word "now" is struck through twice. Above it is written "now 35th U. S. Col. Inf.".
+Actually, "now" was already there, then "35th..." is added. Wait, "please bring in now 35th...".
+The word "now" is struck through. Then "35th U.S. Col. Inf." is written.
+Is "North Car" also corrected? "bring in now [crossed] 35th U.S. Col. Inf. I North Car - three instead of 54th".
+Yes, "North Car" stands alone.
+
+Final Plan: Transcribe linearly, preserving line breaks where logical or following the visual columns. Since it's a letter, reading top-down left, then top-down right makes sense.
+
+Transcribing symbols:
+- "-" dash.
+- "&" ampersand.
+- "." periods.
+- ", " commas.
+- Parentheses ().
+- Crossouts/transcriptions within [].
+- Insertions.
+
+Specific tricky bit: "& dHarley".
+Looking really closely at the image crop.
+After "field unless it was 5th Coun. (Col.", the word "Harley" is written.
+Then " - & ". Then a letter that looks like "d" or "J" or a fancy 'L'?
+Then "Harley".
+Wait, could it be "& D'Harvey"?
+Let's look at "witness ing". Yes, "witnessing".
+"close by them - (his regiment"
+Okay, I will type "dHarley" as best representation. Or just transcribe the visible shapes. It looks like a 'd' then 'Harley'.
+
+Let's check the numbers again. "69 Killed 131. = 199".
+Usually: Killed, Wounded, Total? 69 + 131 = 200. 199 is close.
+Maybe 131 includes something else?
+Anyway, I will transcribe the digits as seen: 69, 131., 199.
+
+The word "Counsel"? No, "Court martial".
+"5th Coun." -> 5th Colonel (or Company). Given "Col. Harley", likely Company or Colonel abbreviation. In military context, "Co." or "Coy." is company. "Coun." isn't standard abbreviation. Maybe "Corps"? No. "Colonel"? "5th Colonel"? That doesn't make sense.
+Wait, "5th C. O."? No, "Coun".
+Maybe "5th Co. (Company)".
+"Coun." is unusual. Maybe "Col."? But it says "(Col. Harley)".
+Let's transcribe "Coun." exactly.
+
+One more thing: "I omit it in Washington if you can".
+"I wish you would require I examine". "I" and "examine" seem connected? "require I examine"? Yes.
+"me do" -> "me do"? Probably "my do" or "make do"? "something else me do" looks grammatically odd. Maybe "might me do" (migrate/meet)? No. "might I do"? No.
+"something else [illegible] me do".
+Looking at the scribble: "me" looks clear. "do" looks clear.
+"something else [unclear] me do".
+Wait, "me do" might be "made do"?
+No, let's stick to "me".
+
+Okay, ready to generate the text.
+
+Column 1:
+man or black - I would have
+been so treated in either case.
+As to taking him out to fight
+C. said, any soldier would have
+much preferred the chances
+being killed in battle to death
+by Court martial - so that there
+was no aggravation in that .
+
+I wish you would require I
+examine - before you tell it again
+I omit it in Washington if you
+can - something else me do
+better any way it seems to me.
+
+And then please bring in
+[now deleted] now 35th U. S. Col. Inf.
+I North Car - three instead of
+54th if you can. The facts of
+the two are - that 54 went in with
+over a thousand men in excellent
+
+Column 2:
+condition as to arms, equip.
+man's health - was exposed to
+moderate fire - I last morning
+found all but 100 men on duty &
+3 officers only slightly wounded .
+The 1st North Carolina - were
+double quicked the last mile -
+came into hottest fire of the
+whole action - a few men only from
+the fresh enemy - poor guns - I
+only [scrabble] men at the most - came out
+69 Killed 131. = 199 -
+these officers (struck through)
+Killed - [struck through word] eight severely wounded .
+& Gen. Gillmoies staff (two of them)
+told me, there was no other under-standing in that quarter, than that
+the 1st did the best fighting on the
+field unless it was 5th Coun. (Col.
+Harley) - & dHarley who was witness-ing - close by them - (his regiment
+
+I will combine these into a single stream of text, preserving the line breaks roughly.
+
+Double checking "me do".
+"something else [scribble] me do".
+The scribble looks like "me".
+Wait, "something else me do" -> "something else *for* me to do"? No, ends in "to do".
+Maybe "something else *I* do"? The word is "me".
+"something else me do better any way it seems to me."
+Context: asking someone to fix/regulate something. "Something else me do" might be dialect or typo for "make me do" or "let me do". Or "what else *can* I do"? No.
+Actually, "me" is often used for "may I". "something else may I do". But it spells "me".
+I will write "me".
+
+Re-checking "double quicked".
+"double quicked the last mile". Yes, distinct.
+
+Re-checking "Gillmoies".
+"Gillmoire's" or "Gilmores". The text says "Gillmoies".
+I will write "Gillmoies".
+
+Re-checking "Coun.".
+"5th Coun. (Col. Harley)".
+Is it possible it's "5th Conty" (County)? No, military unit.
+"5th Corp"? No.
+"Couns"?
+"Counc"?
+Maybe "5th Co." (Company) written poorly as "Coun."?
+Or "Colonel"?
+Given "(Col. Harley)", it's referencing a person.
+Maybe "5th Column"? No.
+I'll stick to "Coun.".
+
+One detail: "now 35th U. S. Col. Inf."
+The original "now" is crossed out. The new text is "35th U. S. Col. Inf.".
+Actually, looking closely at crop 1:
+"And then please bring in"
+"now" (crossed out)
+"[new text] 35th U. S. Col. Inf."
+The new text replaces the crossed out word.
+Then "I North Car - three instead of".
+This suggests replacing "54th" with "35th".
+The author is suggesting a correction.
+
+Okay, final check.
+Line: "I North Cai - three instead of"
+"Car" is written as "Cai" but clearly meant as Carolina. "Car" is legible enough. "Cai" is likely a misspelling or cursive look. I will transcribe "Cai".
+
+Final output generation.
+
+One tiny detail: "I omit it in Washington".
+Is "Washington" correct? Yes.
+
+Another detail: "69 Killed 131. = 199".
+Is "131" legible? "131." Yes.
+Is "199" legible? "199". Yes.
+
+Final check on the number of officers. "3 officers only slightly wounded".
+Then later "Killed eight".
+Is it referring to Gen Gillmore's staff?
+Gen Gillmore's staff (two of them).
+So maybe the "3 officers" earlier are different.
+Okay, I'm confident.
+
+One last check on "I wish you would require I examine".
+"require I examine" -> probably "require my attention". But "examine" is written.
+Or "require [someone to] examine".
+"require I" -> "require in"? No.
+The word "I" is distinct. "examine" is distinct.
+Maybe "require it". But "it" looks like "I".
+"require I".
+Then next line "before you tell it again".
+Maybe the sentence is "require [me] to examine".
+The "I" might be a vertical stroke for "to"? No.
+Maybe "require [you] to examine"? The word is "I".
+I'll transcribe "require I".
+
+Actually, looking at line 9: "examine - before you tell it again".
+The hyphen connects it.
+"require I examine" might mean "require [that] I examine".
+Or "require in"? "In" looks like "I".
+But contextually, "I wish you would require [that] I examine [the records] before you tell it again." That makes sense.
+I'll write "require I examine".
+
+What about "C. said"?
+"C" likely refers to someone. "C. said, any soldier would have much preferred..."
+
+Okay, good to go.
+
+Format: Just plain text.
+Breaks: Preserve the flow.
+
+Line breaks:
+Line 1: man or black - I would have
+Line 2: been so treated in either case.
+Line 3: As to taking him out to fight
+Line 4: C. said, any soldier would have
+Line 5: much preferred the chances
+Line 6: being killed in battle to death
+Line 7: by Court martial - so that there
+Line 8: was no aggravation in that .
+Line 9: I wish you would require I
+Line 10: examine - before you tell it again
+Line 11: I omit it in Washington if you
+Line 12: can - something else me do
+Line 13: better any way it seems to me.
+Line 14: And then please bring in
+Line 15: now 35th U. S. Col. Inf. (deleting the original 'now' mentally, showing replacement)
+Actually, strict transcription: "[strike-through] now 35th U. S. Col. Inf."
+Prompt guidelines: "Deletions: Transcribe crossed-out text within square brackets [deleted text]".
+So: "[now] 35th U. S. Col. Inf."
+Wait, the original word was "now" and it was crossed out and replaced.
+Line 14: And then please bring in
+Line 15: [now] 35th U. S. Col. Inf.
+Line 16: I North Car - three instead of
+Line 17: 54th if you can. The facts of
+Line 18: the two are - that 54 went in with
+Line 19: over a thousand men in excellent
+
+Line 20 (right col): condition as to arms, equip.
+Line 21: man's health - was exposed to
+Line 22: moderate fire - I last morning
+Line 23: found all but 100 men on duty &
+Line 24: 3 officers only slightly wounded .
+Line 25: The 1st North Carolina - were
+Line 26: double quicked the last mile -
+Line 27: came into hottest fire of the
+Line 28: whole action - a few men only from
+Line 29: the fresh enemy - poor guns - I
+Line 30: only [scribble] men at the most - came out
+Line 31: 69 Killed 131. = 199 -
+Line 32: [struck through] these officers Kille[d] - [strikes out] eight sev[erely] wounde[d].
+Wait, let's look at the scribbles again.
+"Killed - [something] eight severely wounded".
+There is a crossed out word before "eight". Looks like "three" or "few".
+I'll put "[?] eight" or just describe the scribble. Guidelines say use [?] for completely illegible words.
+For partial, transcribe visible letters. The word before "eight" is a mess.
+But "eight" is clear.
+So "Killed - [illegible] eight severely wounded ."
+Actually, maybe "Killed - [score] eight".
+I will just write "Killed - [scrawl] eight".
+
+Line 33: & Gen. Gillmoies staff (two of them)
+Line 34: told me, there was no other under-standing in that quarter, than that
+Line 35: the 1st did the best fighting on the
+Line 36: field unless it was 5th Coun. (Col.
+Line 37: Harley) - & dHarley who was witness-ing - close by them - (his regiment
+
+Okay, sounds solid.
+</think>
+
+man or black - I would have been so treated in either case. As to taking him out to fight C. said, any soldier would have much preferred the chances being killed in battle to death by Court martial - so that there was no aggravation in that .
+
+I wish you would require I examine - before you tell it again I omit it in Washington if you can - something else me do better any way it seems to me.
+
+And then please bring in [now] 35th U. S. Col. Inf. I North Car - three instead of 54th if you can. The facts of the two are - that 54 went in with over a thousand men in excellent condition as to arms, equip. man's health - was exposed to moderate fire - I last morning found all but 100 men on duty & 3 officers only slightly wounded .
+
+The 1st North Carolina - were double quicked the last mile - came into hottest fire of the whole action - a few men only from the fresh enemy - poor guns - I only [scribble] men at the most - came out 69 Killed 131. = 199 - these officers struck through Killed - [scribble] eight severely wounded . & Gen. Gillmoies staff (two of them) told me, there was no other under-standing in that quarter, than that the 1st did the best fighting on the field unless it was 5th Coun. (Col. Harley) - & dHarley who was witness-ing - close by them - (his regiment

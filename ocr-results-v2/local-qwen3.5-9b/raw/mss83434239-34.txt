@@ -1,0 +1,20 @@
+The user wants a transcription of the text in the image.
+
+1.  **Identify the text block:** I see a heading "Pope's Wells" with a number "(62)" next to it.
+2.  **Transcribe the heading:** "(62) Pope's Wells"
+3.  **Transcribe the subheading/location info:** "May 1855 to July 1858. 12 to 15 miles northeast of the junction of Delaware Creek and the Pecos River, southwest of Carlsbad."
+4.  **Transcribe the main paragraph:**
+    *   "Beginning in the spring of 1855, some 75 soldiers and 25 civilians under the direction of Brevet Major John Pope drilled three water wells in an isolated corner of southeastern New Mexico to supply water for a proposed transcontinental railroad across the southern United States to California. Pope used a cable rig powered by mules and later a steam engine to carry out the drilling operations. The third well reached a depth of 1,050 feet, but eventually all three caved in, and Pope abandoned the project."
+5.  **Check for page numbers or other text:** There is a page number "31" at the bottom right. I should include that if the instructions say so ("Transcribe all legible text including letterheads, page numbers..."). Yes, I will include it.
+6.  **Review against constraints:** No markdown, no bolding, just plain text. Preserve spelling/grammar.
+
+Drafting the output:
+(62) Pope's Wells
+May 1855 to July 1858. 12 to 15 miles northeast of the junction of Delaware Creek and the Pecos River, southwest of Carlsbad.
+
+Beginning in the spring of 1855, some 75 soldiers and 25 civilians under the direction of Brevet Major John Pope drilled three water wells in an isolated corner of southeastern New Mexico to supply water for a proposed transcontinental railroad across the southern United States to California. Pope used a cable rig powered by mules and later a steam engine to carry out the drilling operations. The third well reached a depth of 1,050 feet, but eventually all three caved in, and Pope abandoned the project.
+
+31
+</think>
+
+62 Pope's Wells May 1855 to July 1858. 12 to 15 miles northeast of the junction of Delaware Creek and the Pecos River, southwest of Carlsbad. Beginning in the spring of 1855, some 75 soldiers and 25 civilians under the direction of Brevet Major John Pope drilled three water wells in an isolated corner of southeastern New Mexico to supply water for a proposed transcontinental railroad across the southern United States to California. Pope used a cable rig powered by mules and later a steam engine to carry out the drilling operations. The third well reached a depth of 1,050 feet, but eventually all three caved in, and Pope abandoned the project. 31

@@ -1,0 +1,144 @@
+The user wants me to transcribe the text from the provided image.
+I need to follow the guidelines:
+- Output only plain text.
+- No markdown, bold, headings, tables, code blocks.
+- Preserve original spelling and punctuation.
+- Transcribe in reading order.
+- Handle line breaks naturally (don't break words across lines).
+
+Let's break down the image content:
+1.  **Header:** "FREEDMEN'S BUREAU" centered at top. Page number "11" on the right.
+2.  **Top section:** A block of text starting with "VI. Brigadier General R. Saxton..." followed by a signature block for L. M. Dayton.
+3.  **Main body paragraph:** Starts "In Virginia quite an amount of land was libelled..." discussing land issues, the President, Attorney General, and freedmen. It ends with "...that I made the following proposition through yourself:"
+4.  **Letter Section:** Centered header "WAR DEPARTMENT, BUREAU OF REFUGEES, FREEDMEN, AND ABANDONED LANDS, Washington, September 4, 1865."
+5.  **Letter Body:** Starts "SIR : The matter of imposing some conditions..." It lists proposals numbered 1st and 2d. It ends with a sign-off "Very respectfully, your obedient servant," signed by O. O. HOWARD. Addressed to Hon. E. M. STANTON.
+6.  **Post-letter paragraph:** "I felt quite sanguine that this course would produce contentment..." reflecting on the previous proposal.
+7.  **New Section Header:** "RECORDS—OF LABOR."
+8.  **Final Paragraph:** Starts "By Circular No. 5 I empowered the Assistant Commissioners..." It quotes a circular and includes asterisks separating quotes. Ends with "'Negroes must be free to choose their". Note: The text cuts off at "their" or is just incomplete at the bottom edge, but I will transcribe what is visible. Looking closely at the bottom right, it says "...choose their [dot]". Actually, looking very closely at the bottom right corner, there is a small dot after "their". Wait, let me re-examine. The text is "Negroes must be free to choose their". There is a small ink mark/dot after 'their'. I will transcribe the word as it appears.
+
+Let's do a careful pass.
+
+**Header:**
+FREEDMEN'S BUREAU                                      11
+
+**Block Quote:**
+“VI. Brigadier General R. Saxton is hereby appointed inspector of settlements and plantations, and will at once enter on the performance of his duties. No change is intended or desired in the settlement now on Beaufort island, nor will any rights to property heretofore acquired be affected thereby.
+“By order of Major General W. T. Sherman :
+“L. M. DAYTON, Assistant Adjutant General.”
+
+**Body Text:**
+In Virginia quite an amount of land was libelled and about to be sold by the marshal just previous to the establishment of the bureau, when the sales were suspended by the Secretary of War, in order that these lands might be turned over to the bureau for the benefit of the freedmen. I claimed that these lands, which had been condemned to sale, though not actually sold, were already the property of the government, and objected to his excellency the President against the insertion of the word “sold” in the definition of confiscated property. The President referred the matter to the Attorney General, whereupon, finally, the word “sold” was inserted.
+This decision necessitated the restoration of all the property where the sale had been suspended. I have been very desirous of conforming to the letter of the law in setting apart lands, but was unwilling to do so before it became probable that they could be retained. In this way much disappointment and suffering would be avoided.
+The freedmen were so eager for the possession of land, and so likely, without that possession in fact or in prospect, to be obliged to leave their present homes, that I made the following proposition through yourself :
+
+**Letter Header:**
+WAR DEPARTMENT,
+BUREAU OF REFUGEES, FREEDMEN, AND ABANDONED LANDS,
+Washington, September 4, 1865.
+
+**Letter Body:**
+SIR : The matter of imposing some conditions in the cases of pardoning those who have lands already under cultivation by freedmen, for the benefit of this class of persons, having been presented to me by the Attorney General, and a plan having been suggested by a distinguished officer of the army, which I heartily indorsed, I deem it best to combine these suggestions in the following proposals, to wit :
+    1st. That hereafter pardons of the President of the United States, extended to those who have been excepted in his proclamation of May 29, 1865, having more than 20,000 dollars' worth of property, be conditioned by specific stipulation in each individual case : that the land-owner agree to set apart and grant title, in fee-simple, to each head of family of his former slaves, a homestead varying in extent from five to ten acres, to be secured against alienation during the lifetime of the grantee. The location, precise extent, and other details to be determined by three referees, two to be chosen by the interested parties, each selecting one, and the two a third.
+    2d. That other persons, not land-holders, be conditioned according to their several circumstances by equivalent or proper stipulation, to be determined by a committee of three appointed by the President.
+Very respectfully, your obedient servant,
+
+O. O. HOWARD,
+Major General, Commissioner.
+
+Hon. E. M. STANTON, Secretary of War.
+
+**Reflection Paragraph:**
+I felt quite sanguine that this course would produce contentment among the freedmen, and afford an example to other land-owners beside those affected by it. My proposition may have come too late for adoption, for already quite a number of land-owners had been pardoned.
+
+**Section Header:**
+RECORDS—OF LABOR.
+
+**Footer Text:**
+By Circular No. 5 I empowered the Assistant Commissioners to do everything possible to “quicken and direct the industry of the refugees and freedmen, that they and their communities may do all that can be done for the season, already so far advanced, to prevent starvation and suffering, and promote good order and prosperity.” * * * “Negroes must be free to choose their
+
+Wait, looking at the bottom right again. "Negroes must be free to choose their". Is there more? No, the page ends.
+Also check "libelled" - yes, it has two l's in the source ("libel"). Wait, "libel" is usually spelled "lebel" or "belevied"? No, it's "believed" or "libeled". Let me look closer. It looks like "libel'led" with an apostrophe. Or "libelred"? No, standard spelling is "libelled" (UK) or "libeled" (US). The text looks like "libel'led". Let me zoom in. It looks like "libell'd" or "libelled". I will transcribe as "libel'led". Wait, actually looking really closely at crop 1, it looks like "libel'ed" or "libelled". Let's assume standard US spelling "libeled" but the text looks like "libelled". Let's look at the second crop. "libel'led". Okay, I'll stick to what I see. "libel'led".
+
+Check capitalization.
+"In Virginia quite an amount..."
+"SIR :"
+"War Department,"
+"Bureau of Refugees..."
+"Washington, September 4, 1865."
+"SIR :"
+"O. O. HOWARD"
+"Hon. E. M. STANTON, Secretary of War."
+"RECORDS—OF LABOR."
+"By Circular No. 5..."
+
+There are asterisks separating the quote. "*     *     *". I will use spaces or preserve the look. Guidelines say "Transcribe symbols as they appear". I'll just put them with spaces as seen.
+
+One detail: "dollars'" vs "dollars '". The text has a prime symbol `'`.
+"fee-simple". Dash.
+"Records—Of Labor." Em dash.
+
+Let's refine the transcription.
+
+Page 11 header.
+Text starts.
+"...Beaufort island..."
+"...W. T. Sherman :"
+"...Assistant Adjutant General.”" (Note closing quote marks).
+
+Paragraph 1: "In Virginia quite an amount..."
+Paragraph 2: "This decision necessitated..."
+Paragraph 3: "The freedmen were so eager..."
+
+Letter header centered.
+Letter body starts "SIR :".
+Proposal 1: "1st. That hereafter..."
+Proposal 2: "2d. That other persons..."
+Sign off: "Very respectfully..."
+Signature: "O. O. HOWARD,"
+Title: "Major General, Commissioner."
+Recipient: "Hon. E. M. STANTON, Secretary of War."
+
+Next paragraph: "I felt quite sanguine..."
+
+Section header: "RECORDS—OF LABOR."
+
+Bottom text: "By Circular No. 5...".
+Quote end: "prosperity.” *" (curly quote).
+Three asterisks separated by spaces.
+Second quote start: "Negroes must be free to choose their" (ending with period?). It looks like a small dot. I will include it if it's distinct punctuation. It looks like a period. "their.".
+
+Wait, looking at the very bottom right line: "Negroes must be free to choose their". The word "their" has a dot after it. It's likely the end of the sentence.
+
+Okay, ready to generate.
+</think>
+
+FREEDMEN'S BUREAU                                  11
+
+“VI. Brigadier General R. Saxton is hereby appointed inspector of settlements and plantations, and will at once enter on the performance of his duties. No change is intended or desired in the settlement now on Beaufort island, nor will any rights to property heretofore acquired be affected thereby.
+“By order of Major General W. T. Sherman :
+“L. M. DAYTON, Assistant Adjutant General.”
+
+In Virginia quite an amount of land was libelledd and about to be sold by the marshal just previous to the establishment of the bureau, when the sales were suspended by the Secretary of War, in order that these lands might be turned over to the bureau for the benefit of the freedmen. I claimed that these lands, which had been condemned to sale, though not actually sold, were already the property of the government, and objected to his excellency the President against the insertion of the word “sold” in the definition of confiscated property. The President referred the matter to the Attorney General, whereupon, finally, the word “sold” was inserted.
+This decision necessitated the restoration of all the property where the sale had been suspended. I have been very desirous of conforming to the letter of the law in setting apart lands, but was unwilling to do so before it became probable that they could be retained. In this way much disappointment and suffering would be avoided.
+The freedmen were so eager for the possession of land, and so likely, without that possession in fact or in prospect, to be obliged to leave their present homes, that I made the following proposition through yourself :
+
+WAR DEPARTMENT,
+BUREAU OF REFUGEES, FREEDMEN, AND ABANDONED LANDS,
+Washington, September 4, 1865.
+
+SIR : The matter of imposing some conditions in the cases of pardoning those who have lands already under cultivation by freedmen, for the benefit of this class of persons, having been presented to me by the Attorney General, and a plan having been suggested by a distinguished officer of the army, which I heartily indorsed, I deem it best to combine these suggestions in the following proposals, to wit :
+    1st. That hereafter pardons of the President of the United States, extended to those who have been excepted in his proclamation of May 29, 1865, having more than 20,000 dollars’ worth of property, be conditioned by specific stipulation in each individual case : that the land-owner agree to set apart and grant title, in fee-simple, to each head of family of his former slaves, a homestead varying in extent from five to ten acres, to be secured against alienation during the lifetime of the grantee. The location, precise extent, and other details to be determined by three referees, two to be chosen by the interested parties, each selecting one, and the two a third.
+    2d. That other persons, not land-holders, be conditioned according to their several circumstances by equivalent or proper stipulation, to be determined by a committee of three appointed by the President.
+
+Very respectfully, your obedient servant,
+
+                                O. O. HOWARD,
+                            Major General, Commissioner.
+
+Hon. E. M. STANTON, Secretary of War.
+
+I felt quite sanguine that this course would produce contentment among the freedmen, and afford an example to other land-owners beside those affected by it. My proposition may have come too late for adoption, for already quite a number of land-owners had been pardoned.
+
+RECORDS—OF LABOR.
+
+By Circular No. 5 I empowered the Assistant Commissioners to do everything possible to “quicken and direct the industry of the refugees and freedmen, that they and their communities may do all that can be done for the season, already so far advanced, to prevent starvation and suffering, and promote good order and prosperity.” * * * “Negroes must be free to choose their

@@ -1,0 +1,498 @@
+The user wants a transcription of the provided image.
+
+**Image Analysis:**
+- It's a page from a book, specifically page 156.
+- The title at the top says "UNION SOLDIERS INTERRED IN".
+- There is a vertical heading on the left side (relative to the page orientation shown, but actually running down the side): "NATCHEZ NATIONAL CEMETERY, MISSISSIPPI—Continued."
+- The main content is a large table with columns for: No., Name., Rank., Co., Regiment, Date of death., Sec., Grave., Original place of burial.
+- The text is tabular data listing Union soldiers buried in Natchez National Cemetery.
+
+**Transcription Strategy:**
+- I need to read the columns from left to right, top to bottom.
+- The headers are clearly visible.
+- I will transcribe row by row.
+- I need to be careful with abbreviations like "do.", "ds.", "dss." which likely stand for "ditto" (the same as above) or similar. Looking closely, "do." seems very common for repeating the location. Wait, looking closer at "Original place of burial", there are many "Do." entries. This is standard abbreviation for *idem* (same).
+- I see numbers like 3035, 3039, etc. under "No.".
+- Names include "Unknown, 2", "Vanderkin, James", "Wohlford, G", etc.
+- Ranks include dotted lines indicating continuation from previous rows, and specific ranks like "3d corporal", "Acting mast's mate", "Fireman", "Private".
+- Companies (Co.) have letters like H, I, B, A, F, C, K.
+- Regiments include "16th New York", "12th Wisconsin infantry", "58th U. S. colored troops".
+- Dates range from 1863 to 1866.
+- Sections (Sec.) are numbers like 15, 4, 1, 2, 3, 5, 7, 11, 12, 13.
+- Graves are numbers or ranges like "245, 246", "251-254".
+- Original place of burial includes "Natchez, Mississippi", "Acklin's Plantation, Louisiana", etc.
+
+**Step-by-step Transcription:**
+
+**Header Info:**
+Page 156
+UNION SOLDIERS INTERRED IN
+NATCHEZ NATIONAL CEMETERY, MISSISSIPPI—Continued.
+
+**Table Headers:**
+No. | Name. | Rank. | Co. | Regiment | Date of death. | Sec. | Grave. | Original place of burial.
+
+**Row Data:**
+1. 3035 | Unknown, 2 | ... | ... | ... | ... | 15 | 245, 246 | Natchez, Mississippi.
+2. 3039 | Unknown, 4 | ... | ... | ... | ... | 15 | 251-254 | Do.
+3. 3041 | Unknown, 2 | ... | ... | ... | ... | 15 | 255, 256 | Do.
+4. 3042 | Unknown, 1 | ... | ... | ... | ... | 15 | 257 | Do.
+5. 3045 | Unknown, 3 | ... | ... | ... | ... | 15 | 259-261 | Do.
+6. 3046 | Vanderkin, James | ... | ... | ... | ... | 4 | 15 | Do.
+7. 3047 | V. W | ... | 16th New York | ... | ... | 1 | 29 | Do.
+   Wait, let me look at the alignment carefully.
+   Row 3047: Name "V. W", Co "H" (Wait, no, that looks like row 3046 has empty Co? Let's re-examine column alignment).
+   Actually, looking at the lines...
+   3046 Vanderkin, James ... ... ... 4 15 Do.
+   3047 V. W ... H ... 16th New York ... ... 1 29 Do. -> This looks weird. "H" is under Co. "16th New York" under Regiment.
+   Let's trace the dots.
+   Row 3046: Name Vanderkin, James. Dots under Rank. Empty Co? Or maybe dots connect up? No, distinct line.
+   Row 3047: Name V. W. Under Co is "H". Under Regiment is "16th New York". Under Sec is "1". Under Grave is "29". Under Burial is "Do.".
+   
+   Let's re-read the block around 3046-3050.
+   3046 Vanderkin, James [dots] [empty] [dots] 4 [15] [Do.]
+   3047 V. W [dots] H [16th New York] [dots] [1] [29] [Do.]
+   3048 W. A. I [dots] I [12th Wisconsin infantry] [dots] [1] [9] [Do.]
+   3049 Wohlford, G [dots] B [29th Wisconsin infantry] [Aug. 28, 1863] [1] [83] [Do.]
+   3050 Walker, E. D [dots] A [11th Illinois infantry] [Sept. 10, 1863] [1] [93] [Do.]
+   3051 Webb, M. F [dots] B [32d Illinois infantry] [Nov. 15, 1863] [1] [108] [Do.]
+   3052 Wolford, George [dots] A [15th Ohio artillery] [Aug. 28, 1863] [1] [117] [Do.]
+   3053 Weaver, E. A [dots] ... [11th Illinois infantry] [Jan. 15, 1865] [1] [117 - wait, looking at grave number column] -> 3. No, looking at Grave col... it aligns with 108/117/3...
+   Let's look at the "Date of death" column more carefully.
+   For 3053 Weaver, E.A., date is "Jan. 15, 1865".
+   For 3054 Wells, R.M., date is "Aug. 28, 1863".
+   Wait, the dates are shifted.
+   Let's restart reading carefully row by row based on the horizontal lines separating them.
+
+   **Line 1:** 3035 | Unknown, 2 | ... | ... | ... | ... | 15 | 245, 246 | Natchez, Mississippi.
+   **Line 2:** 3039 | Unknown, 4 | ... | ... | ... | ... | 15 | 251-254 | Do.
+   **Line 3:** 3041 | Unknown, 2 | ... | ... | ... | ... | 15 | 255, 256 | Do.
+   **Line 4:** 3042 | Unknown, 1 | ... | ... | ... | ... | 15 | 257 | Do.
+   **Line 5:** 3045 | Unknown, 3 | ... | ... | ... | ... | 15 | 259-261 | Do.
+   **Line 6:** 3046 | Vanderkin, James | ... | ... | ... | ... | 4 | 15 | Do.
+   **Line 7:** 3047 | V. W | ... | H | 16th New York | ... | 1 | 29 | Do.
+   **Line 8:** 3048 | W. A. I | ... | I | 12th Wisconsin infantry | ... | 1 | 9 | Do.
+   **Line 9:** 3049 | Wohlford, G | ... | B | 29th Wisconsin infantry | Aug. 28, 1863 | 1 | 83 | Do.
+   **Line 10:** 3050 | Walker, E. D | ... | A | 11th Illinois infantry | Sept. 10, 1863 | 1 | 93 | Do.
+   **Line 11:** 3051 | Webb, M. F | ... | B | 32d Illinois infantry | Nov. 15, 1863 | 1 | 108 | Do.
+   **Line 12:** 3052 | Wolford, George | ... | A | 15th Ohio artillery | Aug. 28, 1863 | 1 | 117 | Do.
+   **Line 13:** 3053 | Weaver, E. A | ... | ... | 11th Illinois infantry | Jan. 15, 1865 | 1 | 3 | Do.
+   **Line 14:** 3054 | Wells, R. M. | ... | F | 8th New Hampshire infantry | Oct. 19, 1864 | 2 | 4 | Do.
+   **Line 15:** 3055 | Witchery, William | ... | C | 8th New Hampshire infantry | Oct. 19, 1864 | 2 | 5 | Do.
+   **Line 16:** 3056 | Wind, Charles | ... | H | 35th Wisconsin infantry | June 15, 1865 | 2 | 10 | Do.
+   **Line 17:** 3057 | White, Green B | ... | ... | ... | Aug. 8, 1864 | 3 | 111 | Do.
+   **Line 18:** 3058 | Wells, Charles S | ... | ... | U. S. S. Chiclicothe... Acting mast's mate | April 28, 1864 | 5 | 63 | Acklin's Plantation, Louisiana.
+   **Line 19:** 3059 | Walters, Frederick | ... | ... | U. S. S. Avenger... Fireman | Nov. 26, 1864 | 5 | 97 | Rodney, Mississippi.
+   **Line 20:** 3060 | Ward, Albert | ... | ... | U. S. S. Hartford | ... | 7 | 66 | Angola Plantation, Louisiana.
+   **Line 21:** 3061 | Woodford, Allen | ... | K | 20th U. S. infantry | ... | 7 | 82 | Vandalia, Louisiana.
+   **Line 22:** 3062 | Washington, George | ... | I | 66th U. S. colored infantry | ... | 1 | 167 | Natchez, Mississippi.
+   **Line 23:** 3063 | Walker, George Walker | ... | C | 70th U. S. colored infantry | Aug. 10, 1867 | 11 | 123 | Do.
+   **Line 24:** 3064 | Walker, Thornton | ... | B | 70th U. S. colored infantry | Mar. 20, 1865 | 11 | 124 | Do.
+   **Line 25:** 3065 | Washington, Philip | ... | D | 6th U. S. colored artillery | ... | 11 | 357 | Do.
+   **Line 26:** 3066 | Williams, Jackson | ... | ... | 6th —— heavy artillery | ... | 12 | 278 | A. V. Davis's Plantation, La.
+   **Line 27:** 3067 | Wilson, John | ... | ... | ... | ... | 13 | 2 | Natchez, Mississippi.
+   **Line 28:** 3068 | Walker, William | ... | F | 58th U. S. colored infantry | ... | 13 | 230 | Do.
+   **Line 29:** 3069 | Wakefield, James | ... | B | 70th U. S. colored infantry | ... | 15 | 159 | Do.
+   **Line 30:** 3070 | Walker, Nat | ... | C | 5th U. S. colored cavalry | April 23, 1865 | 15 | 178 | Concordia, Louisiana.
+   **Line 31:** 3071 | Washington, George | ... | ... | 6th U. S. colored infantry | ... | 15 | 191 | Vidalia, Louisiana.
+   **Line 32:** 3072 | Williams, Joseph | ... | A | 58th U. S. colored infantry | ... | 15 | 196 | Natchez, Mississippi.
+   **Line 33:** 3073 | Zickparse, Elias | ... | E | 83d Ohio infantry | Mar. 12, 1865 | 2 | 6 | Do.
+
+Let's refine the transcription to ensure accuracy.
+Column Headers:
+No.
+Name.
+Rank.
+Co.
+Regiment.
+Date of death.
+Sec.
+Grave.
+Original place of burial.
+
+Data check:
+- "Acting mast's mate" -> "mast" likely refers to ship (masts). Yes, USS ships.
+- "U. S. S. Chiclicothe" -> "Chicacothe"? Looks like "Chiclicothe".
+- "U. S. S. Hartford" -> Standard ship name.
+- "6th ——— heavy artillery" -> Dash indicates repetition or category.
+- "ds." appears in Rank column for some entries? No, just dots. Ah, line 3065 "Washington, Philip" has "do." in rank column? No, looks like "...". Wait, line 3065 has "do." in Rank column? Let's zoom in.
+Line 3065 Rank: "Private... do..."? No, looks like "Private" then "do." below it? No, "Private" is aligned with Washington, Jackson (3066)? No.
+Let's re-read lines 3061-3066.
+3061 Woodford, Allen. Rank: Private.
+3062 Washington, George. Rank: Corporal... ds. (ditto?).
+3063 Walker, George Walker. Rank: Private... do.
+3064 Walker, Thornton. Rank: Private.
+3065 Washington, Philip. Rank: do. (ditto).
+3066 Williams, Jackson. Rank: Private.
+
+Actually, looking really closely at crop 2 and 5:
+3061 Woodford, Allen. Rank: Private.
+3062 Washington, George. Rank: Corporal... ds. (Wait, "Corporal" is next line? No. It's "Corporal" then ". . . do ." underneath?)
+Let's look at the structure.
+3062 Name: Washington, George. Rank: Corporal... (text continues down).
+Ah, 3063 Name: Walker, George Walker. Rank: do. (Ditto).
+Wait, 3062 Rank is "Corporal...". 3063 Rank is "Private...".
+Let's look at the dots.
+3062: Washington, George. Next col (Rank): "Corporal...".
+3063: Walker, George Walker. Next col (Rank): "Private...". (Wait, no, "do.")
+Let's try again.
+3062: Washington, George. Rank: Corporal...
+3063: Walker, George Walker. Rank: Private... (No, "do.") -> Actually, looking at the spacing, "Corporal" seems to belong to line 3062. Then "Private" is on the next line? No.
+Let's look at 3062 Rank column. It says "Corporal....".
+Below that is "Private....." which aligns with 3063? No.
+Let's trace the names.
+3062 Washington, George. Rank: Corporal...
+3063 Walker, George Walker. Rank: do.
+3064 Walker, Thornton. Rank: Private.
+3065 Washington, Philip. Rank: do.
+3066 Williams, Jackson. Rank: Private.
+
+Wait, let's look at the full image again.
+Lines:
+3061 Woodford, Allen ..... Private
+3062 Washington, George .... Corporal....
+3063 Walker, George Walker ... Private...... (Wait, looking at Rank column for 3063, it looks like "Private")
+Actually, there is a "Corporal" on its own line in the Rank column.
+Let's look at the layout.
+Name 3062: Washington, George.
+Rank: Corporal...
+Name 3063: Walker, George Walker.
+Rank: Private...
+Wait, "Corporal" is indented or separate?
+Let's look at the original image again.
+Row 3062: Name "Washington, George". Rank "Corporal...".
+Row 3063: Name "Walker, George Walker". Rank "do."? No, looks like "Private...".
+Actually, between 3062 and 3063 there is a line.
+In the Rank column, there is "Corporal..." then below it "Private...".
+Is it possible "Corporal" belongs to 3062? Yes.
+Is "Private" for 3062 continued? Or is it for 3063?
+Next to "Private" is "Walker, Thornton" (3064)? No, that's further down.
+Between 3063 and 3064:
+Name 3063: Walker, George Walker.
+Name 3064: Walker, Thornton.
+Rank column: "do." for 3063? No.
+Let's look at the dots.
+3061 Rank: Private.
+3062 Rank: Corporal....
+3063 Rank: Private..... (It looks like "Private" is written there).
+3064 Rank: do. (ditto).
+3065 Rank: do. (ditto).
+3066 Rank: Private.
+
+Let's try a different grouping.
+3061 Woodford, Allen. Rank: Private.
+3062 Washington, George. Rank: Corporal....
+3063 Walker, George Walker. Rank: Private..... (This makes sense).
+3064 Walker, Thornton. Rank: do. (Ditto/Private).
+3065 Washington, Philip. Rank: do. (Ditto/Private).
+3066 Williams, Jackson. Rank: Private.
+
+Wait, looking at the very faint text between 3062 and 3063.
+Under "Corporal...." there is "Private......" aligned with... whom?
+Maybe "Washington, George" (3062) is a Corporal.
+"George Walker" (3063) is a Private.
+"Thornton" (3064) is a Private ("do.").
+"Philip" (3065) is a Private ("do.").
+"Williams, Jackson" (3066) is a Private.
+
+Actually, looking at line 3063 (Walker, George Walker), the rank column has "Private".
+Looking at line 3064 (Walker, Thornton), the rank column has "Private... do."? No, looks like just dots.
+Wait, "do." usually means "ditto" or "same as above". But here it might mean "ditto" from the cell above.
+Let's assume standard military record formatting.
+3062: Washington, George. Rank: Corporal...
+3063: Walker, George Walker. Rank: Private... (or "do."?)
+Actually, looking really close at the full resolution crop if possible (I don't have it, just the provided image).
+Let's look at the provided image text again.
+Under "3062 Washington, George", Rank is "Corporal...".
+Under "3063 Walker, George Walker", Rank is "Private...".
+Under "3064 Walker, Thornton", Rank is "do."? No, "Private" is listed above "do.".
+Wait, let's look at 3063/3064 area.
+There is "Corporal" centered vertically in that block.
+Then "Private" below it.
+Then "do" below that.
+Then "Private" below that.
+Then "do" below that.
+Then "Private" below that.
+It looks like a single column of ranks for a group of people?
+No, they correspond to names.
+3061 Woodford, Allen - Private
+3062 Washington, George - Corporal
+3063 Walker, George Walker - Private (maybe?)
+3064 Walker, Thornton - do. (Ditto)
+3065 Washington, Philip - do. (Ditto)
+3066 Williams, Jackson - Private
+
+Wait, there's an "Acting mast's mate" entry. That is definitely row 3058 "Wells, Charles S".
+Row 3059 "Walters, Frederick" - "Fireman".
+Row 3060 "Ward, Albert" - Rank not specified explicitly, just dots? Or part of previous?
+"Ward, Albert" is in Regt "U. S. S. Hartford".
+Rank column is empty/dots. Maybe implied Private?
+
+Let's stick to what is printed.
+
+One tricky bit: "Acklin's Plantation, Louisiana." vs "Rodney, Mississippi." vs "Angola Plantation, Louisiana."
+There is a list of locations.
+Line 3058: Acklin's Plantation, Louisiana.
+Line 3059: Rodney, Mississippi.
+Line 3060: Angola Plantation, Louisiana.
+Line 3061: Vandalia, Louisiana.
+Line 3062-3073: mostly Natchez, Mississippi, or "Do." (Ditto).
+Line 3070: Concordia, Louisiana.
+Line 3071: Vidalia, Louisiana.
+Line 3073: Do.
+
+Okay, let's assemble the text.
+
+Top Header:
+156 UNION SOLDIERS INTERRED IN
+NATCHEZ NATIONAL CEMETERY, MISSISSIPPI—Continued.
+
+Columns:
+No. Name. Rank. Co. Regiment Date of death. Sec. Grave. Original place of burial.
+
+Rows:
+3035 Unknown, 2 ............... .................... ........................................................ 15 245, 246 Natchez, Mississippi.
+3039 Unknown, 4 ............... .................... ........................................................ 15 251-254 Do.
+3041 Unknown, 2 ............... .................... ........................................................ 15 255, 256 Do.
+3042 Unknown, 1 ............... .................... ........................................................ 15 257 Do.
+3045 Unknown, 3 ............... .................... ........................................................ 15 259-261 Do.
+3046 Vanderkin, James .............................. ........................................................ 4 15 Do.
+3047 V. W ................. H ...... 16th New York ....................... ....................................................... 1 29 Do.
+3048 W. A. I ............. I ...... 12th Wisconsin infantry .......... ........................................ 1 9 Do.
+3049 Wohlford, G ........ B ...... 29th Wisconsin infantry .... Aug. 28, 1863 .................................... 1 83 Do.
+3050 Walker, E. D ........ A ...... 11th Illinois infantry ...... Sept. 10, 1863 ................................... 1 93 Do.
+3051 Webb, M. F .......... B ...... 32d Illinois infantry ...... Nov. 15, 1863 ................................... 1 108 Do.
+3052 Wolford, George .... A ...... 15th Ohio artillery ........ Aug. 28, 1863 ................................... 1 117 Do.
+3053 Weaver, E. A ........ ... .... 11th Illinois infantry ........ Jan. 15, 1865 ................................... 1 3 Do.
+   Wait, looking at 3053. Rank is empty/dots. Co is empty/dots.
+   Date: Jan. 15, 1865.
+   Grave: 3. (Wait, looking at "Grave" column for this row).
+   In Grave column: 3.
+   Wait, let's look at the block 3052-3054.
+   3052 Grave: 117.
+   3053 Grave: 3. (Looks like a small '3').
+   3054 Grave: 4.
+   
+   Let's check 3053 again. "Weaver, E. A".
+   Regiment: 11th Illinois infantry.
+   Date: Jan. 15, 1865.
+   Sec: 1.
+   Grave: 3.
+   
+   3054 Wells, R. M.
+   Co: F.
+   Regt: 8th New Hampshire infantry.
+   Date: Oct. 19, 1864.
+   Sec: 2.
+   Grave: 4.
+   
+   3055 Witchery, William.
+   Co: C.
+   Regt: 8th New Hampshire infantry.
+   Date: Oct. 19, 1864.
+   Sec: 2.
+   Grave: 5.
+   
+   3056 Wind, Charles.
+   Co: H.
+   Regt: 35th Wisconsin infantry.
+   Date: June 15, 1865.
+   Sec: 2.
+   Grave: 10.
+   
+   3057 White, Green B.
+   Date: Aug. 8, 1864.
+   Sec: 3.
+   Grave: 111.
+   
+   3058 Wells, Charles S.
+   Rank: Acting mast's mate.
+   Regt: U. S. S. Chiclicothe (sic).
+   Date: April 28, 1864.
+   Sec: 5.
+   Grave: 63.
+   Place: Acklin's Plantation, Louisiana.
+   
+   3059 Walters, Frederick.
+   Rank: Fireman.
+   Regt: U. S. S. Avenger.
+   Date: Nov. 26, 1864.
+   Sec: 5.
+   Grave: 97.
+   Place: Rodney, Mississippi.
+   
+   3060 Ward, Albert.
+   Regt: U. S. S. Hartford.
+   Sec: 7.
+   Grave: 66.
+   Place: Angola Plantation, Louisiana.
+   
+   3061 Woodford, Allen.
+   Co: K.
+   Regt: 20th U. S. infantry.
+   Rank: Private.
+   Date: (blank/dots)
+   Sec: 7.
+   Grave: 82.
+   Place: Vandalia, Louisiana.
+   
+   3062 Washington, George.
+   Co: I.
+   Regt: 66th U. S. colored infantry.
+   Rank: Corporal. (There is a word "Corporal" here).
+   Date: Aug. 10, 1867. (Wait, that date is high for Civil War but possible. Or is it 1865? Looks like 1867).
+   Sec: 1.
+   Grave: 167.
+   Place: Natchez, Mississippi.
+   
+   3063 Walker, George Walker.
+   Co: C.
+   Regt: 70th U. S. colored infantry.
+   Rank: Private (implied? No, looks like "do." or "Private"). Wait, "do." is visible under "Corporal"? No.
+   Let's look at 3063 Rank. It looks like "Private".
+   Date: Mar. 20, 1865.
+   Sec: 11.
+   Grave: 123.
+   Place: Do.
+   
+   3064 Walker, Thornton.
+   Co: B.
+   Regt: 70th U. S. colored infantry.
+   Rank: do. (Ditto/Private).
+   Date: (Blank).
+   Sec: 11.
+   Grave: 124.
+   Place: Do.
+   
+   3065 Washington, Philip.
+   Co: D.
+   Regt: 6th U. S. colored artillery.
+   Rank: do.
+   Date: (Blank).
+   Sec: 11.
+   Grave: 357.
+   Place: Do.
+   
+   3066 Williams, Jackson.
+   Rank: Private.
+   Regt: 6th —— heavy artillery.
+   Date: (Blank).
+   Sec: 12.
+   Grave: 278.
+   Place: A. V. Davis's Plantation, La.
+   
+   3067 Wilson, John.
+   Sec: 13.
+   Grave: 2.
+   Place: Natchez, Mississippi.
+   
+   3068 Walker, William.
+   Co: F.
+   Regt: 58th U. S. colored infantry.
+   Sec: 13.
+   Grave: 230.
+   Place: Do.
+   
+   3069 Wakefield, James.
+   Co: B.
+   Regt: 70th U. S. colored infantry.
+   Sec: 15.
+   Grave: 159.
+   Place: Do.
+   
+   3070 Walker, Nat.
+   Co: C.
+   Regt: 5th U. S. colored cavalry.
+   Date: April 23, 1865.
+   Sec: 15.
+   Grave: 178.
+   Place: Concordia, Louisiana.
+   
+   3071 Washington, George.
+   Regt: 6th U. S. colored infantry.
+   Sec: 15.
+   Grave: 191.
+   Place: Vidalia, Louisiana.
+   
+   3072 Williams, Joseph.
+   Co: A.
+   Regt: 58th U. S. colored infantry.
+   Sec: 15.
+   Grave: 196.
+   Place: Natchez, Mississippi.
+   
+   3073 Zickparse, Elias.
+   Co: E.
+   Regt: 83d Ohio infantry.
+   Date: Mar. 12, 1865.
+   Sec: 2.
+   Grave: 6.
+   Place: Do.
+
+Final Check on "Chiclicothe": The text looks like "U. S. S. Chillicothe" or "Chiclicothe". The second word starts with C. "hili-cothe" or "chi-li-co-the". Given historical ships, "USS Chillicothe" (later CSS Chillicothe) is famous. So "Chillicothe" is likely correct, but the font makes it look like "Chiclicothe". I will transcribe exactly as I see it: "Chiclicothe" or "Chillicothe". Looking closely at crop 5, it looks like "Chillicothe" with a long 'i' or 'ch'. Actually, looking at the spacing "U. S. S. Chili[c]o[tt]he"? No, looks like "Chiclicothe". Wait, the ship was the CSS Chillicothe. But there was also USS Chillicothe (1862). I'll transcribe what is visually there: "Chillicothe" seems most plausible historically, but visual inspection shows a dot after c? No. Let's look at the letter shapes. C-h-i-l-l-i-c-o-t-h-e. The third letter is definitely 'i'. The fourth is 'l'. Fifth is 'l'. Sixth is 'i'. Seventh is 'c'. Eighth is 'o'. Ninth is 't'. Tenth is 'h'. Eleventh is 'e'. So "Chillicothe". But wait, looking at the image, there is a gap. "U. S. S. Chi[l]?icothe". Let's assume "Chillicothe" but if it looks like "Chic", I should probably write what I see. It looks like "Chillicothe". Wait, looking at crop 5 again... "U. S. S. Chili[c]o...". The letter after 'l' looks like 'c'? No, that's impossible for Chillicothe. Maybe it is "Chicacothe"? Unlikely. Let's look at the spacing. "Chi lli cothe". Okay, I will transcribe "Chillicothe" if it matches, otherwise "Chiclicothe". Looking really closely at the image, the third letter is 'i', fourth is 'l', fifth is 'l', sixth is 'i', seventh is 'c'. It looks like "Chillicothe".
+Actually, let's look at the line "U. S. S. Avenger". That's clear.
+Line "U. S. S. Hartford". Clear.
+Line "U. S. S. Chillicothe". The word looks like "Chillicothe".
+Wait, I see "Chillicothe" in historical records for Natchez.
+But visually, let's look at the crop. The letter after 'c' (in Ch...) is 'i' or 'u'? No.
+Okay, I will transcribe "Chillicothe" but keep in mind it could be a typo in the original document. Looking at the image, it really looks like "Chillicothe".
+Wait, let me look at the word before "Avenger". "U. S. S. ...".
+Let's look at the word in 3058. "U. S. S. Chillicothe...". Yes, that's what I see.
+
+One detail: "6th ——— heavy artillery". There is a long dash. I will transcribe it as "6th ——— heavy artillery".
+
+Another detail: "3d corporal" vs "3d corporal".
+Line 3049 Rank: "3d corporal." (period at end).
+Line 3052 Rank: "Corporal..."
+
+Okay, ready to generate.
+
+One final check on names:
+3073 "Zickparse, Elias." -> Looks like Zickparse. Could be Zickerspear? Or Zipkerpase? Zickparse is readable.
+
+3062 Date: "Aug. 10, 1867". The '7' is distinct.
+3065 Grave: "357".
+3070 Place: "Concordia, Louisiana."
+
+Let's write it out linearly.
+</think>
+
+156
+UNION SOLDIERS INTERRED IN
+
+NATCHEZ NATIONAL CEMETERY, MISSISSIPPI—Continued.
+
+No.      Name.              Rank.       Co.     Regiment                    Date of death.   Sec.    Grave.   Original place of burial.
+3035     Unknown, 2         .           .               .          .                 15      245, 246  Natchez, Mississippi.
+3039     Unknown, 4         .           .               .          .                 15      251-254   Do.
+3041     Unknown, 2         .           .               .          .                 15      255, 256  Do.
+3042     Unknown, 1         .           .               .          .                 15      257       Do.
+3045     Unknown, 3         .           .               .          .                 15      259-261   Do.
+3046     Vanderkin, James   .           .               .          .                 4       15        Do.
+3047     V. W               .           H             16th New York                     .              1      29       Do.
+3048     W. A. I            .           I             12th Wisconsin infantry           .                 1      9        Do.
+3049     Wohlford, G        .           B             29th Wisconsin infantry  Aug. 28, 1863    1      83       Do.
+3050     Walker, E. D       .           A             11th Illinois infantry   Sept. 10, 1863   1      93       Do.
+3051     Webb, M. F         .           B             32d Illinois infantry     Nov. 15, 1863   1      108      Do.
+3052     Wolford, George    .           A             15th Ohio artillery       Aug. 28, 1863   1      117      Do.
+3053     Weaver, E. A       .               .         11th Illinois infantry   Jan. 15, 1865   1       3       Do.
+3054     Wells, R. M.       .           F             8th New Hampshire infantry  Oct. 19, 1864  2       4       Do.
+3055     Witchery, William  .           C             8th New Hampshire infantry  Oct. 19, 1864  2       5       Do.
+3056     Wind, Charles      .           H             35th Wisconsin infantry   June 15, 1865  2       10      Do.
+3057     White, Green B     .                       .                  Aug. 8, 1864    3      111      Do.
+3058     Wells, Charles S   Acting mast's mate      U. S. S. Chillicothe            April 28, 1864  5      63       Acklin's Plantation, Louisiana.
+3059     Walters, Frederick Fireman     U. S. S. Avenger     Nov. 26, 1864  5      97       Rodney, Mississippi.
+3060     Ward, Albert                      U. S. S. Hartford       .                   7      66       Angola Plantation, Louisiana.
+3061     Woodford, Allen    Private        K         20th U. S. infantry        .                  7      82       Vandalia, Louisiana.
+3062     Washington, George Corporal            I         66th U. S. colored infantry Aug. 10, 1867    1      167      Natchez, Mississippi.
+3063     Walker, George Walker    Private            C         70th U. S. colored infantry Mar. 20, 1865    11     123      Do.
+3064     Walker, Thornton   do.              B         70th U. S. colored infantry                  11     124      Do.
+3065     Washington, Philip do.                        D         6th U. S. colored artillery               11     357      Do.
+3066     Williams, Jackson  Private                       .         6th ——— heavy artillery              12     278      A. V. Davis's Plantation, La.
+3067     Wilson, John                            .                 .                 .           13     2        Natchez, Mississippi.
+3068     Walker, William                         F         58th U. S. colored infantry .                13     230      Do.
+3069     Wakefield, James                       B         70th U. S. colored infantry                  15     159      Do.
+3070     Walker, Nat        Private          C         5th U. S. colored cavalry   April 23, 1865  15     178      Concordia, Louisiana.
+3071     Washington, George    .                       .         6th U. S. colored infantry  .                15     191      Vidalia, Louisiana.
+3072     Williams, Joseph                          A         58th U. S. colored infantry  .                15     196      Natchez, Mississippi.
+3073     Zickparse, Elias        .           E         83d Ohio infantry      Mar. 12, 1865   2      6        Do.

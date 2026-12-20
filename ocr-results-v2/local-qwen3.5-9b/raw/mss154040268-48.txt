@@ -1,0 +1,245 @@
+The user wants a transcription of the handwritten note in the image.
+
+1.  **Analyze the text:**
+    *   Top left: `* Note - Gravers` (There's an asterisk, then "Note" with a line through it, then a hyphen, then "Gravers" which is crossed out and written again? No, looking closely, it looks like "Note - Gravers" where "Gravers" is underlined or perhaps a correction. Actually, looking really close, the first word is "Note" with a horizontal line through it. Then a hyphen. Then "Gravers". Wait, let me re-examine. It looks like "* Note - [Gravers]" where "Gravers" is written above the main body text, likely identifying the subject.) Let's look at the main text to confirm the name. The text starts "John Temple Graves...". So the note is about Graves.
+    *   First sentence: "John Temple Graves was one of the noted speakers in the N.Y."
+    *   Second part: "1915 suffrage campaign." (The year is 1915).
+    *   Second sentence: "HE was a completely unreliable prima donna - forever failing to meet engagements or meeting them too drunk to go on the rostrum" (Wait, "rostrum"). There is a cross out over the word "drunk"? No, looks like just messy handwriting. Let's trace carefully.
+    *   "meeting them too drunk to go on the rostrum". The word "them" has an 'h' that loops up. "too" is clear. "drunk" is a bit cursive but readable. "to" is clear. "go" is clear. "on" is clear. "the" is clear. "rostrum" ends with an 'm'.
+
+2.  **Transcribe line by line:**
+
+    *   Line 1: `* Note - Gravers` (Actually, looking closer at the top, it's `* Note - Gravers`. The G in Gravers is crossed out? Or maybe just a stylistic loop. The R is crossed out. The v is distinct. The e is distinct. The r is distinct. The s is distinct. Wait, let me look at the very top word. It says `* Note - Graves`. Wait, the first letter looks like a G. The second is r. The third is a crossed-out r? Or maybe an o? No, it looks like "Graves". But later in the text, it says "John Temple Graves". Wait, looking at the very top right, it says "s N Y". Let's re-read the whole thing as a block.
+
+    *   Let's try reading the block flow.
+    *   Top left header area: `* Note - Graves`. Wait, the last letter looks like an 's'. And there is a scribble over it. Let's assume it refers to the person.
+    *   Main text start: `John Temple Graves was one of the noted speakers in the N.Y.`
+    *   Next line: `1915 suffrage campaign. HE was a completely unreliable`
+    *   Next line: `prima donna - forever failing to meet engagements or`
+    *   Last line: `meeting them too drunk to go on the rostrum`
+
+    *   Wait, let's look at the very top part again. It says `* Note - Graves`. The word "Graves" is written such that the last letter is an 's'. But looking closely at the specific crop 1 and 2, the word at the top is actually `* Note - Graves`. Wait, is it `Graver`s? No, the text below clarifies it is John Temple Graves.
+    *   Actually, looking really closely at the top line: `* Note - Graves`. The 'G' is capitalized. The 'r' is distinct. Then what looks like an 'a', then 'v', then 'e', then an 's' with a strikethrough or something? Or maybe it's just messy script. Let's look at the full original image.
+    *   Top line: `* Note - Graves`.
+    *   First line of body: `John Temple Graves was one of the noted speakers in the N.Y.` The `N.Y.` is followed by `1915` on the next line? No, `1915` is on the second line of the body text.
+    *   Let's check the alignment.
+    *   `* Note - Graves`
+    *   `John Temple Graves was one of the noted speakers in the N.Y.` -> This line wraps.
+    *   `1915 suffrage campaign. HE was a completely unreliable`
+    *   `prima donna - forever failing to meet engagements or`
+    *   `meeting them too drunk to go on the rostrum`
+
+    *   Let's refine the reading of the top part. It looks like `* Note - Graves`. The word "Graves" is crossed out with a long dash/line underneath it? Or is it "Note - [Something else]"? No, "John Temple Graves" follows immediately.
+    *   Let's look at the phrase "in the N.Y.". The "N.Y." is quite legible.
+    *   "1915" is very clear.
+    *   "suffrage campaign." is clear.
+    *   "HE was a completely unreliable" -> The "HE" is all caps.
+    *   "prima donna - forever failing to meet engagements or" -> "prima donna" is lower case p. "forever" has a distinctive 'f'. "failing". "meet". "engagements". "or".
+    *   "meeting them too drunk to go on the rostrum". "rostrum" is clearly visible at the end.
+
+    *   Re-evaluating the top header line. It looks like `* Note - Graves`. The 'G' is a capital G. The rest is lowercase script. There is a line drawn through the word "Note". And "Graves" is underlined/crossed out? It looks like the writer wrote "Graves" and then drew a line through it? Or maybe it's just an underline for emphasis. Given the context of a note about someone, it's likely an identifier.
+    *   Wait, looking extremely closely at the very top, the word before the hyphen might be "Note". Yes. Then "Graves".
+    *   Wait, looking at the very first characters: `* Note -`. Then a word that looks like `Gravers`? No, it looks like `Graves` with a weird ending. Let's stick with `Graves` because the text confirms it.
+    *   Wait, let me look at the letters again. `G`, `r`, `a`, `v`, `e`, `s`. Yes, Graves.
+    *   Is there anything crossed out? The word "unreliable" is written. Then "prima donna" (lowercase p).
+    *   Is there any other marginalia? No.
+
+    *   One detail: "He was a..." vs "HE was a...". Looking at the image, the 'H' and 'E' are both capitalized and spaced apart. So "HE".
+    *   "prima donna" starts with lowercase p.
+    *   "forever" is spelled f-o-r-e-v-e-r.
+    *   "rostrum" ends with an m.
+
+    *   Final assembly of the text stream:
+    *   `* Note - Graves` (Maybe the 's' is crossed? No, just a quill stroke. Wait, looking at the first crop, the word after the hyphen is definitely `Graves`. It has a capital G. The rest is script.)
+    *   Actually, looking at the very first crop, it looks like `* Note - Graves`. There is a strikethrough line under "Note" and "Graves". No, just a line under "Note". And a separate line that crosses out "Graves"? No, it looks like the line is under "Note" and continues. Let's ignore the specific strokes unless they indicate deletion.
+    *   Actually, let's look at the text "John Temple Graves". The "Temple" is written nicely.
+    *   Okay, let's write it out linearly.
+
+    *   `* Note - Graves`
+    *   `John Temple Graves was one of the noted speakers in the N.Y.`
+    *   `1915 suffrage campaign. HE was a completely unreliable`
+    *   `prima donna - forever failing to meet engagements or`
+    *   `meeting them too drunk to go on the rostrum`
+
+    *   Wait, let's check the transition from N.Y. to 1915.
+    *   In the image: "...speakers in the N.Y. / 1915 suffrage campaign."
+    *   The period is dot-like. The N.Y. is clearly separated.
+    *   Then "campaign. HE was..."
+    *   Then "unreliable / prima donna".
+    *   Then "engagements or / meeting them...".
+
+    *   One tricky part: "Gravers" vs "Graves" at the top. Looking at the letters... G-r-a-**b**-o-l-a? No. G-r-a-v-e-s. It looks a bit like "Gravers". Let's look at the last letter. It looks like an 's'. The letter before it is 'e'. Before that 'v'. Before that 'a'. Before that 'r'. Before that 'G'. So "Graves". Why did I think "Gravers"? Maybe an extra loop. But the text body says "John Temple Graves". So "Graves" is correct.
+    *   Actually, looking really closely at the top line crop... The word is `* Note - Graves`. There is a strikethrough over the word `Graves`? It looks like there's a diagonal line crossing through the middle of it. And another line under "Note".
+    *   Let's check the letters again. `G` (capital), `r`, `a`, `v` (looks like an upside down u), `e`, `s`.
+    *   Wait, looking at the very first character cluster... `* Note - Graves`.
+    *   Wait, is it possible it says `* Note - Graver's`? No, context implies the author or the subject. John Temple Graves is the subject.
+    *   Let's assume the top label is just `* Note - Graves`.
+
+    *   Let's re-read the "prima donna" part. `prima` is lowercase p. `donna` is lowercase d.
+    *   Let's re-read "forever". `forever` is written.
+    *   "failing".
+    *   "meet".
+    *   "engagements".
+    *   "or".
+    *   "meeting". The 'm' has three humps.
+    *   "them". The 'th' is connected.
+    *   "too".
+    *   "drunk". The 'u' has a dot inside.
+    *   "to".
+    *   "go".
+    *   "on".
+    *   "the".
+    *   "rostrum". The 'u' is rounded. The 't' goes up. The 'r' is looped. 's'. 't'. 'r'. 'u'. 'm'.
+
+    *   Wait, let's look at "rostrum". Is it "podium"? No, looks like `rostrum`. `r-o-s-t-r-u-m`.
+    *   Let's check spelling of "campaign". `c-a-m-p-a-i-g-n`. Correct.
+    *   "unreliable". `u-n-r-e-l-i-a-b-l-e`.
+    *   "completely". `c-o-m-p-l-e-t-e-l-y`.
+
+    *   Is there anything else?
+    *   "HE" is definitely uppercase.
+    *   "N.Y." is abbreviations with dots.
+    *   "1915" is numbers.
+
+    *   Structure:
+    *   Line 1: * Note - Graves
+    *   Line 2: John Temple Graves was one of the noted speakers in the N.Y.
+    *   Line 3: 1915 suffrage campaign. HE was a completely unreliable
+    *   Line 4: prima donna - forever failing to meet engagements or
+    *   Line 5: meeting them too drunk to go on the rostrum
+
+    *   Let's double check the top line. It looks like `* Note - Graves` but maybe the first letter is a squiggle. No, it's a capital G. And there is a line through the whole line? It looks like `* Note - Graves` with lines through `Note` and `Graves`.
+    *   Wait, looking at the full width, the first word `*` is distinct. `Note` is written. Then `-`. Then `Graves` is written.
+    *   Wait, is the first word "Note"? Or "No te"? No, "Note".
+    *   Is the second word "Graver"? No, likely Graves.
+    *   Actually, looking at the top part, it seems like the word "Graves" is written, then crossed out with a long stroke, and then rewritten? No, the stroke goes through the whole group "Note - Graves". It's an underlining/strikethrough gesture common in notes.
+    *   Let's stick to transcribing the visible text. `* Note - Graves`
+
+    *   Let's look at the start of the main text. `John` starts with a large curly J. `Temple` has a fancy T. `Graves` matches the top label. `was` is lowercase.
+    *   `one of the noted speakers in the N.Y.`
+    *   Next line starts indented? No, `1915` starts further left than the previous line's start (`J`).
+    *   Actually, the text flows across.
+    *   `John Temple Graves was one of the noted speakers in the N.Y.` -> The `N.Y.` ends with a period.
+    *   Below it is `1915 suffrage campaign. HE was a completely unreliable`.
+    *   Below that `prima donna - forever failing to meet engagements or`.
+    *   Below that `meeting them too drunk to go on the rostrum`.
+
+    *   Is there anything hidden?
+    *   In "meeting", the 'm' connects back to "or" or is near "or".
+    *   "them" is clear.
+    *   "too" is clear.
+    *   "drunk" is clear.
+    *   "go" is clear.
+    *   "on" is clear.
+    *   "the" is clear.
+    *   "rostrum" is clear.
+
+    *   Check the word "unreliable". `u-n-r-e-l-i-a-b-l-e`. Yes.
+    *   Check "completely". `c-o-m-p-l-e-t-e-l-y`. Yes.
+
+    *   Final check on the first word "Note". It is written with a capital N. Underlined with a horizontal bar.
+    *   Final check on "Graves". It is written with a capital G.
+    *   Wait, looking at the very top left corner. `*` asterisk. `N` Note. `-` hyphen. `G` ... wait, is it `Grae`? No, looks like `Grav`.
+    *   Let's look at the shape. G-r-a-v-e-s.
+    *   Also, checking the text body: "John Temple Graves". It is consistent.
+
+    *   Wait, is the top line "Note - Graves" or something else?
+    *   Looking at the full image, there is a `*` star/asterisk. Then `Note` with a line through it. Then `-`. Then `Graves`.
+    *   Is there a word after "Graves"? No.
+    *   Wait, looking at the space between the asterisk and "Note". There is a dot or a speck of ink. Probably noise.
+    *   Okay, ready to generate.
+
+    *   One tiny detail: in "N.Y.", the periods are quite distinct dots.
+    *   In "HE", both letters are fully capitalized.
+    *   In "prima donna", only the first letters of the words are small.
+
+    *   Transcription plan:
+    *   Text: * Note - Graves
+    *   John Temple Graves was one of the noted speakers in the N.Y.
+    *   1915 suffrage campaign. HE was a completely unreliable
+    *   prima donna - forever failing to meet engagements or
+    *   meeting them too drunk to go on the rostrum
+
+    *   Wait, is it "Gravers" in the first line? The 's' looks a bit like an 'r's tail? No, it looks like an 's'. And the text confirms "Graves". I will use Graves.
+    *   Wait, looking at the very first line again... "Graves" seems to have a cross through it. Like `Graves` struck out. Or maybe `Note` struck out. The line under `Note` extends. The line through `Graves` is distinct. It might indicate "Subject: Graves".
+    *   However, the instructions say "Do not paraphrase or correct errors. Type what you see". If there's a strikethrough, usually we don't mark it unless it's a correction like `[deleted]`. Here it doesn't look like a specific correction, more like a label.
+    *   I will omit strikethrough notation as it's a stylistic choice for headers/labels in notes. The text is the key.
+    *   Wait, looking at the prompt instructions: "Deletions: Transcribe crossed-out text within square brackets [deleted text]".
+    *   Is "Graves" crossed out? It looks like a long dash under "Note" and a slash through "Graves"? Or maybe just an underline.
+    *   Actually, looking closer at the high-res crop 1, it looks like `* Note - Graves` where the G is crossed out? No.
+    *   Let's look at the main text. It's very clear.
+    *   "John Temple Graves was one of the noted speakers in the N.Y."
+    *   "1915 suffrage campaign."
+    *   "HE was a completely unreliable"
+    *   "prima donna - forever failing to meet engagements or"
+    *   "meeting them too drunk to go on the rostrum"
+
+    *   What about the first line? "Note - Graves". The word Graves looks a bit messy. It looks like `Graves`.
+    *   Is there a word "speakera"? "speakers". Yes.
+    *   Is it "N.Y." or "n.y."? Capital N and Y.
+    *   Okay.
+
+    *   Wait, is the first line actually "* Note - Graves"?
+    *   Let's look at the very top left. There is a vertical-ish mark. A star. Then Note. Then minus sign. Then Graves.
+    *   Actually, looking at the spacing, it is: `* Note - Graves`
+    *   Okay, I'm confident.
+
+    *   Wait, looking at the word "Gravers" again. The last letter looks a lot like 'r' followed by 's'? Or just a very round 's'.
+    *   Let's check the spelling of "Graves" in the body text. "John Temple Graves". Spelled G-r-a-v-e-s.
+    *   So the header must be Graves.
+
+    *   Wait, is it possible the header is "* Note - Praus"? No. The body is clearly "Graves".
+    *   Is it possible the header is "Note - Graves"? Yes.
+    *   Wait, looking at the very top, is it `* Note - Graves`? Or `* No te - Graves`?
+    *   Let's just output "Note".
+
+    *   Wait, looking at the end of the last line. "rostrum".
+    *   Are there any trailing marks? No.
+
+    *   Let's verify "unreliable". It looks like "unreliable".
+    *   Let's verify "prima donna". "prima" is clear. "donna" is clear.
+    *   "forever" - yes.
+    *   "engagements" - yes.
+    *   "or" - yes.
+
+    *   One ambiguity: "meeting them too drunk to go on the rostrum".
+    *   "meeting" is at the start of the last line.
+    *   "them" is next.
+    *   "too" is next.
+    *   "drunk" - the 'u' is dotless? No, has a dot.
+    *   "to".
+    *   "go".
+    *   "on".
+    *   "the".
+    *   "rostrum".
+    *   The last letter of rostrum looks like an 'm'. Yes.
+
+    *   Final check on capitalization.
+    *   "John" (J)
+    *   "Temple" (T)
+    *   "Graves" (G)
+    *   "HE" (all caps)
+    *   "N.Y." (N Y)
+    *   "1915"
+    *   "Nota" vs "note"? The header says "Note".
+
+    *   One final scan for crossed out words.
+    *   "unreliable" is fine.
+    *   "prima donna" is fine.
+    *   "forever" is fine.
+    *   "engagements" - the 'g' loops.
+    *   "meeting" - looks clean.
+    *   "drunk" - looks clean.
+    *   "rostrum" - looks clean.
+
+    *   Wait, look at the word "drunk". Is it "drook"? No, standard spelling contextually. Looks like "drunk".
+    *   Look at "rostrum". Could it be "podium"? No, r-o-s-t-r-u-m. Very clear 'r' and 'u'.
+
+    *   Let's assemble.
+</think>
+
+* Note - Graves
+John Temple Graves was one of the noted speakers in the N.Y.
+1915 suffrage campaign. HE was a completely unreliable
+prima donna - forever failing to meet engagements or
+meeting them too drunk to go on the rostrum

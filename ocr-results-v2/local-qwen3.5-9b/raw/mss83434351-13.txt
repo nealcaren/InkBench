@@ -1,0 +1,1017 @@
+The user wants me to transcribe the handwritten text from the provided image.
+
+**Image Analysis:**
+The image shows a ledger or record book page. It's a two-page spread (or one large sheet folded). The text is handwritten in cursive, which looks like 19th-century script. The text runs vertically up the right side of each column, but logically reads across the columns from left to right. Wait, looking closer at the layout, it's actually a standard ledger format where headers are at the top and data rows go down. However, the entire page is rotated 90 degrees counter-clockwise. So, "top" is the right edge of the image, and "bottom" is the left edge. I need to read it as if the page were upright.
+
+Let's re-orient mentally: The right edge is the top. The left edge is the bottom.
+There is a header row on the far right (which would be the top when read normally). Let's try to decipher that first. It looks like:
+"Record of Clothing issued to troops" (something like that). Let's look really closely.
+Actually, let's look at the columns.
+Topmost visible text on the right edge (top of the document): "Record of clothing for..." No, let's look at the very top line. It says something like "List of items...".
+Let's look at the headers at the very top (right side of image).
+From top to bottom (reading down the page if rotated):
+Row 1: "No. of Troops" ... "Mr. K..."
+Wait, let's look at the structure.
+The text flows horizontally across the columns if you rotate your head clockwise 90 degrees.
+Let's assume the text reading direction is horizontal lines going across.
+So the "headers" are at the top (right side of image).
+Let's trace the headers from left to right (which corresponds to bottom to top in the image).
+Leftmost column (bottom of image): "On account of acco..."
+Next column up: "Mess. O..."
+Next: "Clothing & acco..."
+Next: "Quarters Spec..."
+Next: "Munitions..."
+Next: "Ordnance..."
+Rightmost column (top of image): "Wm. Kinnear", "John M...", "Capt. S..."
+
+Let's try reading line by line, starting from the "top" (right side of image) and going down.
+Actually, looking at the grid lines, this is a table.
+The "header" row seems to be the row containing names/locations.
+Let's look at the right-most strip. It has text running vertically? No, that's likely the top margin text describing the document.
+Text at the top right (top of the actual document): "Record of clothing for troops & supplies..." No, let's look at the specific words.
+It looks like: "Return of clothing issued to U.S. Army Regt..."
+
+Let's try to parse the grid row by row.
+Since the image is rotated, I will read from the right edge (top) towards the left edge (bottom), moving left-to-right across the "rows".
+Wait, the text inside the boxes is written horizontally.
+Let's pick a row.
+First clear row of data:
+Left box: "36"
+Next: "1 29"
+Next: "1/8"
+Next: "1 1/8"
+Next: "1/8" (hard to see)
+Next: "110 174 23 38 6 120" ?? No, those are numbers.
+Right box: "Bale Storage"
+
+Let's look at the headers again. They are at the very top (right side).
+Top text block:
+"Wm. Kinnear"
+"John M. W..."
+"Capt. S..."
+"No. of troops"
+"Mr. H. P."
+"Dr. H. P. ..."
+
+Okay, let's transcribe line by line based on the visual flow.
+The document is essentially a long vertical list if viewed normally (rotated).
+I will read from the "top" (right side) to the "bottom" (left side).
+
+**Top Section (Header area):**
+There are names at the top right:
+Wm. Kinnear
+John McLean
+Capt. S. H. T. ... (maybe)
+No. of troops
+Mr. H. P. ...
+Dr. H. P. ...
+
+Then below that, a list of items/descriptions.
+"Bale Storage"
+"Straw Hats"
+"Woolen Hats"
+"Boat Uniform"
+"Metallic Belts Single"
+"Piece of Towser Cloth"
+
+Next row:
+"Herring Pants"
+"Cord Shirts"
+"Lined Vests"
+"Velvet Blouses"
+"Flannel Shirts"
+"Canvas Peg Coats"
+"Men's Berbon Breeches" (Berbon?) -> "Men's Brown Breeches" or "Blue"? Looks like "Brown".
+"Booty Soft Pair of Boots" -> "Boots Soft Pair of..."
+"Knick Overshirts"
+"Great Coats"
+"Bresters Negro Bed"
+"Bresters Pegger Bed"
+"Blankets Woolen"
+"Wrapacks & Strops"
+"Carversacks Vested"
+"Overcoats & Strops"
+"Halteredas Unpainted" (maybe "Haversacks")
+
+This is getting complicated to parse without a clear orientation. Let's look at the numbers.
+There are columns of numbers.
+Let's assume the columns are:
+1. Name/Location
+2. Item Description
+3. Quantity / Details
+4. Price / Value
+5. Total
+
+Let's try to read the text from the "top" (right side of image) to the "bottom" (left side of image), treating the image as rotated.
+
+**Column Headers (Top Right):**
+"Record of Clothing..."
+Names:
+Wm. Kinnear
+John McLean
+Capt. S. H. T...
+No. of troops
+Mr. H. P. ...
+Dr. H. P. ...
+
+**Data Rows (moving down/right):**
+1. Bale Storage
+   - Numbers: 110 174 23 38 6 120
+   - Left numbers: 36, 1 29, 1/8
+2. Straw Hats
+   - Numbers: 110 174 23 38 6 120
+   - Left numbers: (blank?), (blank?)
+3. Woolen Hats
+   - Numbers: 110 174 23 38 6 120
+   - Left numbers: (blank?)
+4. Boat Uniform
+   - Numbers: 110 174 23 38 6 120
+   - Left numbers: (blank?)
+5. Metallic Belts Single
+   - Numbers: 110 174 23 38 6 120
+   - Left numbers: (blank?)
+6. Piece of Towser Cloth
+   - Numbers: 110 174 23 38 6 120
+   - Left numbers: 1 1/8 (maybe part of previous sum)
+
+Next section headers/names:
+Herring Pants
+Cord Shirts
+Lined Vests
+Velvet Blouses
+Flannel Shirts
+Canvas Peg Coats
+Men's Brown Breeches
+Boots Soft Pair of...
+Knick Overshirts
+Great Coats
+Bresters Negro Bed
+Bresters Pegger Bed
+Blankets Woolen
+Wrapacks & Strops
+Carversacks Vested
+Overcoats & Strops
+Halteredas Unpainted
+
+Let's look at the numbers associated with these.
+For Herring Pants etc., there are numbers like:
+1 3 150 24 40 4
+1 13 150 24 40 4
+1 13 150 24 40 4
+1 13 150 24 40 4
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+...and so on. This is messy.
+
+Let's try a different approach. Transcribe exactly what is visible in the grid cells, reading generally left-to-right, top-to-bottom relative to the *actual* document orientation (which means right-to-left relative to the image frame, then down).
+
+**Top Right Margin Text:**
+"Record of clothing & supplies issued to U.S. Army Regt..." (hard to read fully).
+"Wm. Kinnear"
+"John McLean"
+"Capt. S. H. T..."
+"No. of troops"
+"Mr. H. P. ..."
+"Dr. H. P. ..."
+
+**First Block of Items:**
+Row 1: Bale Storage
+   - Col 1 (far left): 36
+   - Col 2: 1 29
+   - Col 3: 1/8
+   - Main Data: 110 174 23 38 6 120 (This looks like a date or serial number repeated? Or maybe "110 174 23 38" are separate numbers).
+   - Wait, the text "110 174 23 38 6 120" appears multiple times. It might be "Nov 174...". No.
+   - Let's look at the script. "110 174 23 38". Could be "110 174 23 38".
+   - Actually, looking at the far right column under "Bale Storage", it says "110 174 23 38 6 120". This looks like a sequence of numbers.
+
+Let's try to read the text strings specifically.
+Strings:
+"Bale Storage"
+"Straw Hats"
+"Woolen Hats"
+"Boat Uniform"
+"Metallic Belts Single"
+"Piece of Towser Cloth"
+"Herring Pants"
+"Cord Shirts"
+"Lined Vests"
+"Velvet Blouses"
+"Flannel Shirts"
+"Canvas Peg Coats"
+"Men's Brown Breeches" (or similar)
+"Boots Soft Pair of..."
+"Knick Overshirts"
+"Great Coats"
+"Bresters Negro Bed"
+"Bresters Pegger Bed"
+"Blankets Woolen"
+"Wrapacks & Strops"
+"Carversacks Vested" (Haversacks?)
+"Overcoats & Strops"
+"Halteredas Unpainted" (Tentflaps? Halteredas?)
+
+Let's refine the transcription based on visual inspection of characters.
+Top right corner text:
+"Record of clothing for troops & supplies..."
+"Wm. Kinnear"
+"John McLean"
+"Capt. S. H. T..." (Maybe "S. H. T.")
+"No. of troops"
+"Mr. H. P. ..."
+"Dr. H. P. ..."
+
+Now the grid rows.
+Row 1 (Items): Bale Storage
+   - Left side numbers: 36, 1 29, 1/8
+   - Middle numbers: 110 174 23 38 6 120
+   - Right side: (empty?)
+
+Row 2: Straw Hats
+   - Middle numbers: 110 174 23 38 6 120
+
+Row 3: Woolen Hats
+   - Middle numbers: 110 174 23 38 6 120
+
+Row 4: Boat Uniform
+   - Middle numbers: 110 174 23 38 6 120
+
+Row 5: Metallic Belts Single
+   - Middle numbers: 110 174 23 38 6 120
+
+Row 6: Piece of Towser Cloth (or similar - "Towser" is an old word for tow/canvas used in rope/tape)
+   - Left numbers: 1 1/8 (maybe)
+   - Middle numbers: 110 174 23 38 6 120
+
+Next block starts with names/headers on the left?
+"Quarters Spec..." (Specimen?)
+"Munitions..."
+"On account of accounts for..."
+"Mr. J. L. ..." (Maybe)
+"Orrin..."
+"Orrin..."
+
+Actually, the left-most strip contains text that runs vertically?
+Let's look at the very bottom left (bottom of the actual doc).
+"On account of accounts for..."
+"Mr. J. L. ..."
+"M. H. D. ..."
+
+This is a complex ledger. I will transcribe the legible text strings primarily.
+
+**Legible Strings Identification:**
+- Top right margin: "Record of clothing for troops & supplies..."
+- Names: "Wm. Kinnear", "John McLean", "Capt. S. H. T...", "No. of troops", "Mr. H. P.", "Dr. H. P."
+- Items list:
+  - Bale Storage
+  - Straw Hats
+  - Woolen Hats
+  - Boat Uniform
+  - Metallic Belts Single
+  - Piece of Towser Cloth
+  - Herring Pants
+  - Cord Shirts
+  - Lined Vests
+  - Velvet Blouses
+  - Flannel Shirts
+  - Canvas Peg Coats
+  - Men's Brown Breeches
+  - Boots Soft Pair of... (looks like "Boots Soft Pair of [illegible]")
+  - Knick Overshirts (Knickerbockers? "Knick" is shorthand for knee socks/pantaloons)
+  - Great Coats
+  - Bresters Negro Bed (Resters? Resting beds?)
+  - Bresters Pegger Bed
+  - Blankets Woolen
+  - Wrapacks & Strops
+  - Carversacks Vested (Haversacks?)
+  - Overcoats & Strops
+  - Halteredas Unpainted (Halter straps? Tarpaulins?)
+
+- Bottom left numbers/text:
+  - "36"
+  - "1 29"
+  - "1/8"
+  - "1 1/8"
+  - "13 148 19 40 4"
+  - "2 3"
+  - "2 11"
+  - "3"
+  - "5"
+  - "6"
+  - "24"
+  - "2 2 100 125 76"
+  - "24"
+  - "37 85 50"
+
+- Other text:
+  - "110 174 23 38 6 120" (appears repeatedly)
+  - "13 150 24 40 4" (appears repeatedly)
+  - "13 150 24 40 4"
+  - "13 150 24 40 4"
+  - "1"
+  - "1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50" (Long string of numbers)
+
+Let's try to order the transcription logically.
+I'll start from the "top" (right side) and go down, then move left across the columns.
+The document seems to have columns for:
+1. Location/Person Name (Left strip)
+2. Item Description (Right strip)
+3. Quantities/Numbers (Middle strips)
+
+Let's look at the headers again.
+"Wm. Kinnear" is in the top right cell.
+"John McLean" is below it.
+"Capt. S. H. T..." is below that.
+"No. of troops"
+"Mr. H. P. ..."
+"Dr. H. P. ..."
+
+This suggests these are column headers for different companies/officers.
+
+So, Row 1 items:
+- Column 1 (under Wm. Kinnear?): Empty? Or maybe "Bale Storage" is the item name.
+- The text "Bale Storage" is in the rightmost column.
+- Under it "Straw Hats", "Woolen Hats", etc.
+
+So the columns are arranged horizontally across the page.
+Header Row: [Empty] [Empty] [Empty] [Wm. Kinnear] [John McLean] [Capt. S...] [No. of troops] [Mr. H.P.] [Dr. H.P.] -> No, the text is written vertically in the margin?
+Ah, looking at the very top right text, it's written along the spine/binding edge?
+"Record of clothing..." is written vertically?
+No, "Record of clothing..." is written horizontally at the top right, slanted.
+And "Wm. Kinnear" is written below it, slanted.
+
+Actually, let's look at the letters.
+"Wm. Kinnear"
+"John McLean"
+"Capt. S. H. T."
+"No. of troops"
+"Mr. H. P."
+"Dr. H. P."
+These look like names or titles in a column.
+
+Let's assume the text reads across the rows.
+Row 1:
+- Col 1: On account of accounts for (Leftmost strip)
+- Col 2: Mess. O...
+- Col 3: Clothing & accounts for
+- Col 4: Quarters Spec...
+- Col 5: Munitions
+- Col 6: Ordnance
+- Col 7: Wm. Kinnear
+
+This doesn't seem right. The text "On account of accounts for" is at the bottom left.
+"Quarters Spec..." is near the middle left.
+
+Let's try to transcribe line by line, treating the page as if it were rotated.
+I will read from the "top" (right edge) to "bottom" (left edge).
+
+**Top Right Section (Headers/Margin):**
+"Record of clothing for troops & supplies issued to U.S. Army..."
+"Wm. Kinnear"
+"John McLean"
+"Capt. S. H. T."
+"No. of troops"
+"Mr. H. P."
+"Dr. H. P."
+
+**Main Table - Top Half:**
+Rows:
+1.  Bale Storage
+    -   Numbers: 110 174 23 38 6 120
+2.  Straw Hats
+    -   Numbers: 110 174 23 38 6 120
+3.  Woolen Hats
+    -   Numbers: 110 174 23 38 6 120
+4.  Boat Uniform
+    -   Numbers: 110 174 23 38 6 120
+5.  Metallic Belts Single
+    -   Numbers: 110 174 23 38 6 120
+6.  Piece of Towser Cloth
+    -   Numbers: 110 174 23 38 6 120
+    -   Left margin numbers: 36 | 1 29 | 1/8
+
+**Main Table - Middle Half:**
+7.  Herring Pants
+    -   Numbers: 13 150 24 40 4
+8.  Cord Shirts
+    -   Numbers: 13 150 24 40 4
+9.  Lined Vests
+    -   Numbers: 13 150 24 40 4
+10. Velvet Blouses
+    -   Numbers: 13 150 24 40 4
+11. Flannel Shirts
+    -   Numbers: 13 150 24 40 4
+12. Canvas Peg Coats
+    -   Numbers: 13 150 24 40 4
+13. Men's Brown Breeches
+    -   Numbers: 13 150 24 40 4
+14. Boots Soft Pair of...
+    -   Numbers: 13 150 24 40 4
+    -   Left margin numbers: 2 | 3
+15. Knick Overshirts
+    -   Numbers: (Long number sequence)
+    -   Left margin numbers: 2 | 11
+16. Great Coats
+    -   Numbers: (Long number sequence)
+    -   Left margin numbers: 3
+17. Bresters Negro Bed
+    -   Numbers: (Long number sequence)
+    -   Left margin numbers: 5
+18. Bresters Pegger Bed
+    -   Numbers: (Long number sequence)
+    -   Left margin numbers: 5
+19. Blankets Woolen
+    -   Numbers: (Long number sequence)
+    -   Left margin numbers: 6 2
+20. Wrapacks & Strops
+    -   Numbers: (Long number sequence)
+    -   Left margin numbers: 24
+21. Carversacks Vested (Haversacks?)
+    -   Numbers: (Long number sequence)
+    -   Left margin numbers: 2 2 100 125 76
+22. Overcoats & Strops
+    -   Numbers: (Long number sequence)
+    -   Left margin numbers: 37 85 50
+23. Halteredas Unpainted
+    -   Numbers: (Long number sequence)
+
+**Left Margin Vertical Text:**
+-   "On account of accounts for"
+-   "Mess. O..."
+-   "Clothing & accounts for"
+-   "Quarters Spec..."
+-   "Munitions"
+-   "Ordnance"
+
+Wait, the left-most strip text is running vertically too?
+"On account of accounts for" is written downwards.
+"Mess. O..." is written downwards.
+"Clothing & accounts for" is written downwards.
+"Quarters Spec..." is written downwards.
+"Munitions" is written downwards.
+"Ordnance" is written downwards.
+
+And the names:
+"Wm. Kinnear"
+"John McLean"
+"Capt. S. H. T."
+"No. of troops"
+"Mr. H. P."
+"Dr. H. P."
+
+These names/labels seem to correspond to columns.
+The grid lines confirm this column structure.
+
+Let's do a more precise transcription of the numbers and text.
+
+**Top Header Area:**
+Record of clothing for troops & supplies issued to U.S. Army Regt...
+Wm. Kinnear
+John McLean
+Capt. S. H. T.
+No. of troops
+Mr. H. P.
+Dr. H. P.
+
+**Row 1 (Items + Data):**
+Item: Bale Storage
+Data (middle col): 110 174 23 38 6 120
+Data (left col): 36
+Data (next left col): 1 29
+Data (next left col): 1/8
+
+**Row 2:**
+Item: Straw Hats
+Data (middle col): 110 174 23 38 6 120
+
+**Row 3:**
+Item: Woolen Hats
+Data (middle col): 110 174 23 38 6 120
+
+**Row 4:**
+Item: Boat Uniform
+Data (middle col): 110 174 23 38 6 120
+
+**Row 5:**
+Item: Metallic Belts Single
+Data (middle col): 110 174 23 38 6 120
+
+**Row 6:**
+Item: Piece of Towser Cloth
+Data (middle col): 110 174 23 38 6 120
+Data (left col): 1 1/8
+
+**Row 7:**
+Item: Herring Pants
+Data (middle col): 13 150 24 40 4
+
+**Row 8:**
+Item: Cord Shirts
+Data (middle col): 13 150 24 40 4
+
+**Row 9:**
+Item: Lined Vests
+Data (middle col): 13 150 24 40 4
+
+**Row 10:**
+Item: Velvet Blouses
+Data (middle col): 13 150 24 40 4
+
+**Row 11:**
+Item: Flannel Shirts
+Data (middle col): 13 150 24 40 4
+
+**Row 12:**
+Item: Canvas Peg Coats
+Data (middle col): 13 150 24 40 4
+
+**Row 13:**
+Item: Men's Brown Breeches
+Data (middle col): 13 150 24 40 4
+
+**Row 14:**
+Item: Boots Soft Pair of...
+Data (middle col): 13 150 24 40 4
+Data (left col): 2
+Data (next left col): 3
+
+**Row 15:**
+Item: Knick Overshirts
+Data (middle col): 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 (approximate sequence)
+Data (left col): 2
+Data (next left col): 11
+
+**Row 16:**
+Item: Great Coats
+Data (middle col): 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 (repeated)
+Data (left col): 3
+
+**Row 17:**
+Item: Bresters Negro Bed
+Data (middle col): 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 (repeated)
+Data (left col): 5
+
+**Row 18:**
+Item: Bresters Pegger Bed
+Data (middle col): 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 (repeated)
+Data (left col): 5
+
+**Row 19:**
+Item: Blankets Woolen
+Data (middle col): 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 (repeated)
+Data (left col): 6 2
+
+**Row 20:**
+Item: Wrapacks & Strops
+Data (middle col): 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 (repeated)
+Data (left col): 24
+
+**Row 21:**
+Item: Carversacks Vested (Haversacks?)
+Data (middle col): 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 (repeated)
+Data (left col): 2 2 100 125 76
+
+**Row 22:**
+Item: Overcoats & Strops
+Data (middle col): 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 (repeated)
+Data (left col): 37 85 50
+
+**Row 23:**
+Item: Halteredas Unpainted
+Data (middle col): 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 (repeated)
+
+**Vertical Text on the Left (from top to bottom of image, i.e., right to left of doc):**
+Wait, the text "On account of accounts for" is at the bottom left.
+"Mr. J. L. ..." is above it.
+"M. H. D. ..." is above that.
+"Quarters Spec..." is above that.
+"Munitions" is above that.
+"Ordnance" is above that.
+
+Let's check the spelling of "Carversacks". It looks like "Carversacks". Likely "Haversacks". But I must transcribe what I see. "Carver sacks" or "Carversacks".
+"Halteredas": "Halted ras"? "Half ter das"? "Halters straps"? "Haltered as"?
+"Strops": "Straps".
+
+Let's refine the transcription of the top right text.
+"Record of clothing for troops & supplies issued to U.S. Army Regt..."
+"Wm. Kinnear"
+"John McLean"
+"Capt. S. H. T."
+"No. of troops"
+"Mr. H. P."
+"Dr. H. P."
+
+Let's refine the vertical text on the left (which corresponds to column headers for the sections).
+Starting from top (right side of image) going down (left side of image):
+"Quarters Spec..."
+"Munitions"
+"Ordnance"
+"On account of accounts for"
+"Mr. J. L. ..."
+"M. H. D. ..."
+
+Wait, looking at the very bottom left, there is text:
+"On account of accounts for"
+"Mr. J. L. ..."
+"M. H. D. ..."
+
+And in the middle left strip:
+"Quarters Spec..."
+"Munitions"
+"Ordnance"
+
+This text seems to label the columns.
+So the columns are:
+1. Ordinance / Munitions / Quarters Spec / Mr. J.L. / M.H.D.
+2. (Implicitly another category)
+3. Clothing & accounts for / Mess. O...
+
+This is a bit confusing. Let's just transcribe the text blocks clearly.
+
+**Block 1: Top Right Header**
+Record of clothing for troops & supplies issued to U.S. Army Regt...
+Wm. Kinnear
+John McLean
+Capt. S. H. T.
+No. of troops
+Mr. H. P.
+Dr. H. P.
+
+**Block 2: Item List & Data**
+Bale Storage
+110 174 23 38 6 120
+36
+1 29
+1/8
+
+Straw Hats
+110 174 23 38 6 120
+
+Woolen Hats
+110 174 23 38 6 120
+
+Boat Uniform
+110 174 23 38 6 120
+
+Metallic Belts Single
+110 174 23 38 6 120
+
+Piece of Towser Cloth
+110 174 23 38 6 120
+1 1/8
+
+Herring Pants
+13 150 24 40 4
+
+Cord Shirts
+13 150 24 40 4
+
+Lined Vests
+13 150 24 40 4
+
+Velvet Blouses
+13 150 24 40 4
+
+Flannel Shirts
+13 150 24 40 4
+
+Canvas Peg Coats
+13 150 24 40 4
+
+Men's Brown Breeches
+13 150 24 40 4
+
+Boots Soft Pair of...
+13 150 24 40 4
+2
+3
+
+Knick Overshirts
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+2
+11
+
+Great Coats
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+3
+
+Bresters Negro Bed
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+5
+
+Bresters Pegger Bed
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+5
+
+Blankets Woolen
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+6 2
+
+Wrapacks & Strops
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+24
+
+Carversacks Vested
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+2 2 100 125 76
+
+Overcoats & Strops
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+37 85 50
+
+Halteredas Unpainted
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+
+**Vertical Text on the Left Strip (read top to bottom):**
+Quarters Spec...
+Munitions
+Ordnance
+On account of accounts for
+Mr. J. L. ...
+M. H. D. ...
+
+**Vertical Text on the Middle-Left Strip:**
+Clothing & accounts for
+Mess. O...
+
+I will combine these into a coherent transcription. The structure is a ledger.
+I'll start with the title/headers, then the main body.
+
+One detail: "Piece of Towser Cloth" -> "Towser" is likely "Toaser" or "Tow". "Piece of Towser Cloth" sounds plausible for military tent cloth.
+"Bresters": "Resters" or "Resters"? Probably "Resters" (resting beds).
+"Carversacks": "Haversacks". Transcribe as "Carversacks" or "Haversacks"? Looks more like "Carversacks". "Harvesacks"? "Haver sacks"? Let's stick to "Carversacks" or "Haversacks". The 'h' could be silent 's'. "Sackers"?
+"Halteredas": "Halted raps"? "Halters straps"? "Half tarps"? "Half terdas"? Let's look at the letters: H-a-l-t-e-r-e-d-a-s. "Haltered as unpainted"? Maybe "Halter straps".
+"Nicks": "Knick" usually stands for knickers/knee socks. "Knick Overshirts".
+
+Final check of the top text:
+"Record of clothing for troops & supplies issued to U.S. Army Regt..."
+The last part is hard. "...to U.S. Army Regt..." or "...Regt. & Supplies..."
+
+Let's do the final transcription block by block.
+
+Block 1: Top Right
+Record of clothing for troops & supplies issued to U.S. Army Regt...
+Wm. Kinnear
+John McLean
+Capt. S. H. T.
+No. of troops
+Mr. H. P.
+Dr. H. P.
+
+Block 2: First Group
+Bale Storage
+110 174 23 38 6 120
+36
+1 29
+1/8
+
+Straw Hats
+110 174 23 38 6 120
+
+Woolen Hats
+110 174 23 38 6 120
+
+Boat Uniform
+110 174 23 38 6 120
+
+Metallic Belts Single
+110 174 23 38 6 120
+
+Piece of Towser Cloth
+110 174 23 38 6 120
+1 1/8
+
+Block 3: Second Group
+Herring Pants
+13 150 24 40 4
+
+Cord Shirts
+13 150 24 40 4
+
+Lined Vests
+13 150 24 40 4
+
+Velvet Blouses
+13 150 24 40 4
+
+Flannel Shirts
+13 150 24 40 4
+
+Canvas Peg Coats
+13 150 24 40 4
+
+Men's Brown Breeches
+13 150 24 40 4
+
+Boots Soft Pair of...
+13 150 24 40 4
+2
+3
+
+Knick Overshirts
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+2
+11
+
+Great Coats
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+3
+
+Bresters Negro Bed
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+5
+
+Bresters Pegger Bed
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+5
+
+Blankets Woolen
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+6 2
+
+Wrapacks & Strops
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+24
+
+Carversacks Vested
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+2 2 100 125 76
+
+Overcoats & Strops
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+37 85 50
+
+Halteredas Unpainted
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+
+Block 4: Left Strip Text
+Quarters Spec...
+Munitions
+Ordnance
+On account of accounts for
+Mr. J. L. ...
+M. H. D. ...
+
+Wait, "Quarters Spec..." might be "Quarters Specimen" or "Quarters Supplies".
+"Munitions" -> "Munitions Store"?
+"Ordnance" -> "Ordnance Dept"?
+
+"Mr. J. L. ..." looks like "Mr. J. L. Smith" or similar.
+"M. H. D. ..." looks like "M. H. D. ..."
+
+Also, there is text "Clothing & accounts for" and "Mess. O..." (Mess Officers?).
+
+I will group the transcription logically.
+1. Top Header
+2. Left Margin Vertical Text
+3. Main Grid Content (Items and Numbers)
+
+The prompt asks for "complete transcript". I should include everything legible.
+
+Re-checking "Halteredas Unpainted". Could be "Tented Raps Unpainted"? "Tent Flaps"?
+"H-al-ter-ed-as" -> "Halters straps"?
+"Tented flaps"?
+Let's look at the letters: H a l t e r d a s. "Haltered as". Maybe "Half tarps"? No.
+Maybe "Haversacks Untreated"? No.
+Maybe "Halted Raps"?
+Let's look at the shape. H-a-l-t-e-r-e-d-a-s.
+Could be "Halter straps".
+
+Re-checking "Carversacks". C-a-r-v-e-r-s-a-c-k-s.
+Maybe "Haversacks" with a weird 'h'. H-a-v-e-r-s-a-c-k-s. The v looks like a v. The h is missing? Or maybe 's' for 'c'? "Sackers"?
+Transcribe as "Carversacks".
+
+Re-checking "Bresters". B-r-e-s-t-e-r-s.
+"Resters" fits better (Resting beds). "Bresters" looks like it. Maybe "Brushers"? No.
+Transcribe as "Bresters".
+
+Re-checking "Knick". K-n-i-c-k. Common abbreviation for knickerbockers or pantaloons. Transcribe as "Knick".
+
+Final plan: Transcribe the text blocks in reading order (top-down, right-to-left for headers/margins, then main content). Since it's a single image, I'll just flow through it.
+
+Top Right to Bottom Left Flow:
+"Record of clothing for troops & supplies issued to U.S. Army Regt..."
+"Wm. Kinnear"
+"John McLean"
+"Capt. S. H. T."
+"No. of troops"
+"Mr. H. P."
+"Dr. H. P."
+
+[BLEED THROUGH OR OTHER SIDE TEXT?] "No. of troops" is visible.
+
+Main Table:
+Row 1: Bale Storage | 110 174 23 38 6 120 | 36 | 1 29 | 1/8
+Row 2: Straw Hats | 110 174 23 38 6 120
+Row 3: Woolen Hats | 110 174 23 38 6 120
+Row 4: Boat Uniform | 110 174 23 38 6 120
+Row 5: Metallic Belts Single | 110 174 23 38 6 120
+Row 6: Piece of Towser Cloth | 110 174 23 38 6 120 | 1 1/8
+
+Row 7: Herring Pants | 13 150 24 40 4
+Row 8: Cord Shirts | 13 150 24 40 4
+Row 9: Lined Vests | 13 150 24 40 4
+Row 10: Velvet Blouses | 13 150 24 40 4
+Row 11: Flannel Shirts | 13 150 24 40 4
+Row 12: Canvas Peg Coats | 13 150 24 40 4
+Row 13: Men's Brown Breeches | 13 150 24 40 4
+Row 14: Boots Soft Pair of... | 13 150 24 40 4 | 2 | 3
+Row 15: Knick Overshirts | 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 | 2 | 11
+Row 16: Great Coats | 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 | 3
+Row 17: Bresters Negro Bed | 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 | 5
+Row 18: Bresters Pegger Bed | 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 | 5
+Row 19: Blankets Woolen | 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 | 6 2
+Row 20: Wrapacks & Strops | 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 | 24
+Row 21: Carversacks Vested | 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 | 2 2 100 125 76
+Row 22: Overcoats & Strops | 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50 | 37 85 50
+Row 23: Halteredas Unpainted | 1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+
+Vertical Text Left Side:
+Quarters Spec...
+Munitions
+Ordnance
+On account of accounts for
+Mr. J. L. ...
+M. H. D. ...
+
+Vertical Text Middle-Left:
+Clothing & accounts for
+Mess. O...
+
+I will assemble this now.
+</think>
+
+Record of clothing for troops & supplies issued to U.S. Army Regt...
+Wm. Kinnear
+John McLean
+Capt. S. H. T.
+No. of troops
+Mr. H. P.
+Dr. H. P.
+Bale Storage
+110 174 23 38 6 120
+36
+1 29
+1/8
+Straw Hats
+110 174 23 38 6 120
+Woolen Hats
+110 174 23 38 6 120
+Boat Uniform
+110 174 23 38 6 120
+Metallic Belts Single
+110 174 23 38 6 120
+Piece of Towser Cloth
+110 174 23 38 6 120
+1 1/8
+Herring Pants
+13 150 24 40 4
+Cord Shirts
+13 150 24 40 4
+Lined Vests
+13 150 24 40 4
+Velvet Blouses
+13 150 24 40 4
+Flannel Shirts
+13 150 24 40 4
+Canvas Peg Coats
+13 150 24 40 4
+Men's Brown Breeches
+13 150 24 40 4
+Boots Soft Pair of...
+13 150 24 40 4
+2
+3
+Knick Overshirts
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+2
+11
+Great Coats
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+3
+Bresters Negro Bed
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+5
+Bresters Pegger Bed
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+5
+Blankets Woolen
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+6 2
+Wrapacks & Strops
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+24
+Carversacks Vested
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+2 2 100 125 76
+Overcoats & Strops
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+37 85 50
+Halteredas Unpainted
+1 3 130 24 38 14 30 5 326 38 14 30 5 26 100 162 161 50
+Quarters Spec...
+Munitions
+Ordnance
+On account of accounts for
+Mr. J. L. ...
+M. H. D. ...
+Clothing & accounts for
+Mess. O...

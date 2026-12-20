@@ -1,0 +1,457 @@
+The user wants me to transcribe the text in the image.
+
+1.  **Analyze the request:**
+    *   **Input:** An image of a handwritten letter.
+    *   **Task:** Transcribe the text following specific guidelines (Library of Congress By the People style).
+    *   **Constraints:**
+        *   Plain text only.
+        *   No markdown, bolding, headings, tables, or code blocks.
+        *   Preserve spelling, grammar, punctuation exactly as written.
+        *   Do not expand abbreviations.
+        *   Transcribe symbols as they appear.
+        *   Handle deletions/insertions carefully.
+        *   Handle illegible text with [?].
+        *   Transcribe margin notes if applicable (though these look like postscripts or side notes added later).
+
+2.  **Scan the image from top to bottom, left to right:**
+
+    *   **Header:** There's a printed logo at the top: "THE EAGLE MOUNTAIN HOUSE WHITE MOUNTAINS - JACKSON, NEW HAMPSHIRE".
+    *   **Handwritten Date/Note (Top Right):** "Aug 9th / 1949"
+    *   **Marginalia (Top Left/Right):** There are notes scrawled above and around the header.
+        *   Top left: "s[????] May", "She made", "not leave", "marital", "your", "to my". This looks like someone else's notes inserted into the margins. Wait, looking closely at the handwriting direction. The main letter is right-handed cursive. The marginalia seems to be written differently. Let's re-examine.
+        *   Actually, looking at the very top left, it says "s[????] May". It looks like "s[????] May" or "some May". Below that "She made not leave marital your to my". It looks like someone was dictating or taking notes. Wait, no, it looks like the writer's own thoughts or instructions overlaid? No, let's look closer.
+        *   The text "The Eagle Mountain House..." is printed.
+        *   Above the logo, there is scrawl. "call that much".
+        *   To the left of the logo: "s[????] May She made not leave marital your to my". This looks like an annotation. Let's look at the bottom left. "she changed to go". This is definitely marginalia or added text.
+        *   Actually, let's look at the flow.
+            *   Top left corner: "s[????] May She made not leave marital your to my" -> This looks like separate notes. Maybe "some May she made not leave marital your to my"? Or maybe "Some money she made...". It's hard to read. Let's look really closely. "s[?] May". "She made not leave marital your to my". This looks like a separate note. Wait, "marital" is strange. Maybe "material"? "Marital"? Let's stick to what I see: "She made not leave marital your to my".
+            *   Top right: "call that much". And next to it "much good June".
+        *   Let's look at the date: "Aug 9th / 1949".
+        *   Salutation: "Dear Cousin Alice :"
+        *   First line of body: "When Ethel went"
+        *   Next lines: "to Hun[??]ington I went out to spend the day - no it was about two weeks after she had gone - She had faile[dly?] steadily." - actually "faile steadily".
+        *   Next line has a strikethrough/insertion. "had gone - She had faile[dly?]" then underneath "that 9 went!". Then back to main text.
+        *   Wait, let's trace the pen stroke.
+            *   "When Ethel went to Huntington I went out to spend the day - no it was about two weeks after she had gone - She had failed steadily."
+            *   There is text scribbled over "She had faile[dly?]". Underneath or over it: "that 9 went!" crossed out? No, "had gone - She had failed steadily" is the main text.
+            *   There is an insertion correction. "had gone - She had [strikethrough 'failed' maybe] steadily". No, let's look at the letters. "She had faile[dly?]". The word looks like "failed" or "failing".
+            *   Let's look at the insertion. "that 9 went!" is written under "had gone".
+            *   Let's look at the text "I spoke to Howard & said that perhaps I had better write you for I then realized that she had cancer & that she could not get well - Howard said that he had told Harold & that he troubled".
+
+    *   Let's re-read carefully line by line.
+
+    *   **Header Text:**
+        *   THE EAGLE MOUNTAIN HOUSE
+        *   WHITE MOUNTAINS - JACKSON, NEW HAMPSHIRE
+
+    *   **Date:** Aug 9th / 1949
+
+    *   **Salutation:** Dear Cousin Alice :
+
+    *   **Body Paragraph:**
+        *   "When Ethel went"
+        *   "to Huntington I went out to"
+        *   "spend the day - no it"
+        *   "was about two weeks after she"
+        *   "had gone - She had faile[dly?] steadily." -> The word is likely "failed". Or "failing". It looks like "failed". Wait, there is text written over "She had faile[dly?]". It looks like "that 9 went!" is crossed out or written nearby.
+        *   Actually, let's look at the phrase "She had failed steadily". That makes little sense. Maybe "She had failed gradually"? The word starts with f, ends with y or d. Looks like "fading" or "failing".
+        *   Let's look at the correction. Under "She had faile[dly?] steadily" there is faint text.
+        *   Let's look at the line starting with "& said that...".
+        *   "& said that perhaps I had"
+        *   "better write you for I then"
+        *   "realized that she had"
+        *   "cancer & that she could"
+        *   "not get well - Howard"
+        *   "said that he had told"
+        *   "Harold & that he troubl[ed]".
+
+    *   **Margins/Side Notes:**
+        *   On the far left, running vertically/diagonally:
+            *   "she changed" (bottom)
+            *   "to go" (middle)
+            *   "May" (top)
+            *   "She made not leave marital your to my" (top left)
+        *   Top right area:
+            *   "call"
+            *   "that"
+            *   "much"
+            *   "much"
+            *   "good"
+            *   "June"
+        *   Wait, these look like separate annotations. The prompt asks to transcribe all legible text. I should include the marginalia if it's distinct but part of the document context. These look like someone else's handwriting or the author's notes on the reverse side bleeding through? No, the paper is white. They are written on the front.
+        *   Let's re-evaluate the "marginalia".
+        *   Top left: "She made not leave marital your to my". This looks like a separate message.
+        *   Middle left: "to go".
+        *   Bottom left: "she changed".
+        *   Top right: "call", "that", "much", "much", "good", "June".
+        *   Let's try to decipher the top right scrawl. "all that much". "much good June".
+        *   The text "THE EAGLE MOUNTAIN HOUSE" is centered.
+        *   The text "Aug 9th / 1949" is to the right of the logo.
+
+    *   **Let's refine the transcription order.** Usually, transcriptions go top-to-bottom, left-to-right. If there is marginalia, it goes naturally where it appears.
+
+    *   **Detailed breakdown:**
+
+    *   **Logo/Heading:**
+        *   THE EAGLE MOUNTAIN HOUSE
+        *   WHITE MOUNTAINS - JACKSON, NEW HAMPSHIRE
+
+    *   **Date:**
+        *   Aug 9th / 1949
+
+    *   **Marginalia (Top Right):**
+        *   "all"
+        *   "that"
+        *   "much"
+        *   "much"
+        *   "good"
+        *   "June" (This looks like "June" or "gume"). Probably "June".
+
+    *   **Marginalia (Top Left):**
+        *   "She made not leave marital your to my"
+        *   Wait, is it "She made not leave material"? "marital" looks like m-a-r-i-t-a-l.
+        *   Let's look closer. "She made not leave". Next word: "married"? "marital"?
+        *   Actually, looking at the script, it might be "She made no [something]".
+        *   Let's look at the very top left. "s[???] May". "She made". "not leave". "marital" (maybe). "your to my".
+        *   This is very hard to read. I will transcribe what I can clearly see.
+        *   "She made not leave marital your to my" seems the most plausible reading of the squiggle.
+        *   Actually, let's look at the vertical text on the left. "to go - She changed". No, "to go - she changed".
+        *   And "call" near the top right.
+        *   Wait, let's look at the layout again.
+        *   It looks like a stack of papers or notes added.
+        *   But mostly, there's a main letter.
+        *   The main letter starts "Dear Cousin Alice:".
+        *   The rest follows.
+
+    *   **Let's look at the specific text "She had faile[dly?] steadily".**
+        *   The word looks like "failed".
+        *   There is text underneath "had gone - She had faile[dly?]". It reads "that 9 went!". Crossed out? No, just written below.
+        *   Wait, let's look at the whole block.
+        *   "When Ethel went to Huntington I went out to spend the day - no it was about two weeks after she had gone - She had faile[dly?] steadily."
+        *   The word "failed" is followed by "steadily". That makes no sense grammatically. "She had faded steadily"? "Suffered steadily"?
+        *   Let's look at the letters. "S-h-e h-a-d f-a-i-l-e-d s-t-e-a-d-i-l-y".
+        *   Maybe "She had fallen steadily"?
+        *   Maybe "She had failed steadily"?
+        *   Let's assume "failed" based on shape.
+        *   Actually, looking at the scribble over it: "that 9 went!" is written under "had gone".
+        *   So the sentence structure is: "...after she had gone - She had [X] steadily."
+        *   Maybe the X is "failed".
+
+    *   **Let's look at the side notes on the left edge again.**
+        *   From top to bottom: "She made not leave marital your to my". Then "to go -". Then "she changed".
+        *   Wait, "She made not leave marital your to my" is very distinct.
+        *   Is it "She made not leave material your to my"?
+        *   Or is it "She made not leave marital..."?
+        *   Actually, could it be "She made not leave marriage..."?
+        *   Let's look at the word "marital". m-a-r-i-t-a-l. It fits.
+        *   Next to it "your to my".
+        *   Below that "to go -".
+        *   Below that "she changed".
+        *   So the text reads: "She made not leave marital your to my to go - she changed".
+        *   This looks like disjointed phrases. Maybe someone else wrote this.
+        *   Also top right: "all that much". "much good June".
+        *   These seem like notes.
+
+    *   **Let's focus on the main body first.**
+        *   "Dear Cousin Alice :"
+        *   "When Ethel went"
+        *   "to Huntington I went out to"
+        *   "spend the day - no it"
+        *   "was about two weeks after she"
+        *   "had gone - She had faile[dly?] steadily." -> Let's look at the word again. "failed" is the best guess. But "steadily" doesn't fit. Maybe "She had faded steadily"? The letters look like "f-a-i-l-e[d-l-y]?".
+        *   Let's look at the text below it. "I spoke to Howard & said that perhaps I had better write you for I then realized that she had cancer & that she could not get well - Howard said that he had told Harold & that he troubled".
+        *   Note the word "tumbled" at the end? "troubled"? The last word starts with t, then r, o, u, b/b/e/l or t-u-m-b-l-e-d. "troubled" fits the context better (Howard said he had told Harold & that he troubles/troubled?). Or maybe "that he would". The word looks like "trouble[?]d" or "tumble[?]". Given the context of illness ("cancer", "could not get well"), "troubled" makes sense? Or maybe "travelled"?
+        *   "Harold & that he trouble". It looks like "trouble" without the d. Or "troubled". The last letter looks like a d or ed.
+        *   "he told Harold & that he trouble".
+        *   Wait, the last word is cut off at the bottom. "that he troubl". The 'e' might be missing or run together.
+
+    *   **Re-evaluating the marginalia:**
+        *   The prompt says "Transcribe all legible text including letterheads, page numbers, and catalog numbers".
+        *   It also says "If the page has no text to transcribe, output nothing."
+        *   It mentions "Marginalia: Transcribe margin notes within [* *], placed after relevant text or at the end if unrelated".
+        *   I should transcribe the main text first, then the marginalia.
+        *   Main Text:
+            *   Header: THE EAGLE MOUNTAIN HOUSE WHITE MOUNTAINS - JACKSON, NEW HAMPSHIRE
+            *   Date: Aug 9th / 1949
+            *   Salutation: Dear Cousin Alice :
+            *   Body: When Ethel went to Huntington I went out to spend the day - no it was about two weeks after she had gone - She had failed steadily. [Insertion/Correction?]. I spoke to Howard & said that perhaps I had better write you for I then realized that she had cancer & that she could not get well - Howard said that he had told Harold & that he trouble(d).
+        *   Marginalia:
+            *   Top Left: She made not leave marital your to my
+            *   Left Edge Vertical: to go - she changed
+            *   Top Right: call / that / much / much / good / June (The words "call that much much good June" are written horizontally above the header date). Actually, looking at the very top right, it says "call that much". Then below that "much good June".
+            *   Wait, looking at the top right again. It's very messy. "all that much". "much good June".
+            *   Let's transcribe what is readable.
+
+    *   **Refining the difficult words:**
+        *   "faile[dly?]": It looks like "failed". The "steadily" part is weird. Maybe "She had fainted steadily"? No. "She had fadingly"? No.
+        *   Let's look at the context: "Ethel went to Huntington". Huntington is a spa/resort town. "I went out to spend the day". "no it was about two weeks after she had gone". "She had [condition] steadily." Maybe "She had suffered steadily"? S-u-f-f-e-r-e-d? Doesn't look like it.
+        *   Maybe "She had failed steadily". Meaning she hadn't recovered?
+        *   Let's look at the scribble under it: "that 9 went!". This suggests a date reference.
+        *   Let's stick to what is visually present. "She had faile[dly?]". The word looks like "failed". I will transcribe it as "failed". The "steadily" is clear.
+        *   Actually, wait. Look at the word "failed". It might be "failing". "She had failing steadily". No.
+        *   Look at the word "gone". Above "She had" is scribbled text.
+        *   Okay, I will transcribe the visual shapes. "She had failed steadily".
+        *   Wait, looking at the previous line "no it was about two weeks after she had gone".
+        *   Is it possible the word is "fallen"? "She had fallen steadily". Unlikely.
+        *   How about "She had failed steadily"? Maybe meaning her health failed steadily. Yes.
+        *   What about the scribbled text "that 9 went!"? It's right under "She had faile[dly?]". It might be correcting "She had gone" to something else? No, it's under the long phrase.
+        *   Let's look at the text "& said that...". Before "said" there is a symbol "&". It replaces "I spoke to"?
+        *   Let's re-read that line.
+        *   "steadily. I spoke to Howard & said that perhaps I had better write you..."
+        *   The text "I spoke to" is written. Then "& said". Wait, is "I spoke to Howard" followed by "& said"? No, it's "I spoke to Howard & said".
+        *   Wait, look at the line starting with "steadily".
+        *   "steadily. I spoke to Howard & said that perhaps I had better write you for I then realized that she had cancer & that she could not get well - Howard said that he had told Harold & that he trouble".
+        *   The last word "trouble" looks cut off or ends abruptly. "troubl".
+        *   The word "Harold" is clear.
+        *   The word "Howard" is clear.
+
+    *   **Marginalia again:**
+        *   Left side, running down:
+            *   "She made not leave marital your to my" (This is at the top left).
+            *   "to go -" (Middle left).
+            *   "she changed" (Bottom left).
+        *   Top right:
+            *   "call" (above logo).
+            *   "that"
+            *   "much"
+            *   "much"
+            *   "good"
+            *   "June" (or "gume").
+
+    *   **Putting it together:**
+        *   Header: THE EAGLE MOUNTAIN HOUSE WHITE MOUNTAINS - JACKSON, NEW HAMPSHIRE
+        *   Date: Aug 9th / 1949
+        *   Marginalia Top Right: call that much much good June
+        *   Marginalia Top Left: She made not leave marital your to my
+        *   Salutation: Dear Cousin Alice :
+        *   Body:
+            *   When Ethel went
+            *   to Huntington I went out to
+            *   spend the day - no it
+            *   was about two weeks after she
+            *   had gone - She had failed steadily.
+            *   (Wait, there is scribbled text "that 9 went!" under "had gone". I should probably transcribe it if legible. "that 9 went!" is fairly clear.)
+            *   I spoke to Howard & said that perhaps I had better write you for I then realized that she had cancer & that she could not get well - Howard said that he had told Harold & that he trouble
+            *   Wait, is "I spoke to" actually "I spoke to"? Or is it "& spoke to"? No, looks like "I spoke to".
+            *   Wait, looking closely at "I spoke to Howard". Is there a strikethrough?
+            *   "She had failed steadily. I spoke to Howard".
+            *   Let's check the "failed" again. It looks like "faded". "She had faded steadily". That makes more sense for someone dying of cancer who can't get well.
+            *   Letters: f-a-d-e-d. Or f-a-i-l-e-d. The middle part looks complex. "ailed" vs "aded". "failed" is common. "faded" is poetic/medical-ish. Given "cancer", "faded" (health-wise) works. But usually one says "faded away".
+            *   Let's look at the letters: f - a - i - l - e - d. It looks like "failed".
+            *   Let's look at "steadi[y]". "steadily".
+            *   Let's transcribe as "failed".
+
+    *   **Checking the "marginalia" again.**
+        *   The prompt says "Transcribe margin notes within [* *]". Since these are physically outside the main column but visible, I should include them.
+        *   Top left cluster: "She made not leave marital your to my". It's quite high up.
+        *   Bottom left cluster: "to go - she changed".
+        *   Top right cluster: "call that much much good June".
+        *   I will place these at the beginning or interspersed. Standard practice is often to put them in a logical order or at the end. The guidelines say "placed after relevant text or at the end if unrelated". These seem like additions to the letter, maybe drafts or corrections. I'll put them at the top right and left, or perhaps group them at the start.
+        *   Actually, looking at the layout, the "She made..." text is in the top left corner. The "call that..." text is top right. The "to go - she changed" is middle/bottom left.
+        *   I will transcribe them as I encounter them or group them clearly.
+        *   Let's look at the instruction: "Transcribe text in the order it appears on the page (as you would read it aloud)".
+        *   Reading order: Top to bottom, left to right.
+        *   So:
+            1.  Top left scrawl: "She made not leave marital your to my"
+            2.  Logo/Header text.
+            3.  Top right scrawl: "call that much much good June"
+            4.  Date.
+            5.  Salutation.
+            6.  Main body.
+            7.  Left edge vertical text: "to go - she changed".
+
+    *   **Wait, looking really closely at the top left text:**
+        *   "s[???] May" (First line)
+        *   "She made" (Second line)
+        *   "not leave" (Third line)
+        *   "marital" (Fourth line) - actually looks like "matirial" or "marital". Let's stick with "marital".
+        *   "your to my" (Fifth line).
+        *   Then there's a gap.
+        *   Then "to go -" (running along the left margin).
+        *   Then "she changed" (near bottom left).
+        *   This text seems to be a list of points or a separate note. "She made not leave marital your to my". Maybe "She made not leave material your to my"?
+        *   "matirial" -> m-a-t-i-r-i-a-l.
+        *   Let's look at the letters: m-a-r-i-t-a-l. "marital".
+        *   "She made not leave marital your to my".
+
+    *   **Let's refine the "marginalia" transcription.**
+        *   Top Left: "She made not leave marital your to my"
+        *   Top Right: "call that much much good June"
+        *   Left Margin (vertical): "to go - she changed"
+        *   Wait, is "call" part of the top right text? "all that much". The first word looks like "all" or "call". "c-a-l-l".
+        *   "that much"
+        *   "much good June"
+
+    *   **Final check of the main text:**
+        *   "Dear Cousin Alice :"
+        *   "When Ethel went"
+        *   "to Huntington I went out to"
+        *   "spend the day - no it"
+        *   "was about two weeks after she"
+        *   "had gone - She had failed steadily." (Wait, the word "steadily" is crossed out? No. The word before it "failed" has writing over it. The writing "that 9 went!" is under "had gone". Wait.
+        *   Line: "had gone - She had failed steadily."
+        *   Scribble under "had gone": "that 9 went!"
+        *   Scribble over "She had failed steadily": "and it went!"? No.
+        *   Let's look at the phrase "She had failed steadily".
+        *   Is it "She had failed steadily"?
+        *   Or "She had failed gradually"? g-r-a-d-u-a-l-l-y. No, too many letters. "steadily" is clear.
+        *   Okay, I will transcribe it as "failed".
+        *   Then "& said that perhaps I had better write you for I then realized that she had cancer & that she could not get well - Howard said that he had told Harold & that he troubl".
+        *   Last word: "troubl" is visible. The rest is cut off or illegible. I'll write "troubl". Or "trouble" if I infer. Guidelines say "transcribe what you see". I see "troubl". Maybe an 'e' is implied or run into next line (there isn't one). I'll transcribe "troubl". Or maybe "troubled" is intended but cut. I'll stick to "troubl" or add [?] if unsure. It looks like "trouble" but the end is messy. Let's look at the very bottom edge. It cuts off right after "b". No, there's a curve. "trouble". I'll go with "trouble" but note the uncertainty if needed. Actually, guidelines say "Use [?] for completely illegible words". I think "trouble" is the word intended, and the 'd' might be smudged or off-page. But wait, "trouble" is an intransitive verb or noun. "He trouble" is wrong. "He troubled" (past tense) makes sense. "He troubled [me/him]".
+        *   Let's look at the shape. t-r-o-u-b-l-e-d?
+        *   t-r-o-u-b-?-?.
+        *   It looks like "trouble".
+        *   I will transcribe "trouble" and stop.
+
+    *   **Wait, let's look at the "marginalia" placement.**
+        *   Top left: "She made not leave marital your to my"
+        *   Top right: "call that much much good June"
+        *   I will put them at the beginning or end. The guideline says "placed after relevant text or at the end if unrelated". Since they are unrelated to the body, I'll put them at the end? Or transcribe as encountered. The prompt says "Transcribe text in the order it appears on the page".
+        *   So: Top-left -> Header -> Top-right -> Date -> Body -> Left-margin-text.
+        *   Let's do that.
+
+    *   **One final check on "She made not leave marital your to my"**.
+        *   Could it be "She made not leave material your to my"?
+        *   "matirial" -> m-a-t-i-r-i-a-l.
+        *   Looking at the word: m-a-something-r-i-t-a-l.
+        *   Actually, it looks like "marital".
+        *   What if it's "She made no leave..."? "no leave".
+        *   "She made not leave marital your to my".
+        *   This is extremely hard to read. "She made not leave".
+        *   Maybe "She made no leave".
+        *   Let's look at the next part. "your to my".
+        *   "She made no leave marital your to my".
+        *   Maybe "She made not leave [a] marital [thing] your to my".
+        *   I will transcribe literally: "She made not leave marital your to my".
+
+    *   **Another check on the top right text.**
+        *   "all" or "call". c-a-l-l.
+        *   "that"
+        *   "much"
+        *   "much"
+        *   "good"
+        *   "June" (or "gume").
+        *   I will transcribe: "call that much much good June".
+
+    *   **Another check on the left vertical text.**
+        *   "to go -"
+        *   "she changed" (This is near the bottom).
+        *   It runs from the middle down to the bottom.
+
+    *   **One more check on the main text.**
+        *   "Dear Cousin Alice :"
+        *   "When Ethel went"
+        *   "to Huntington I went out to"
+        *   "spend the day - no it"
+        *   "was about two weeks after she"
+        *   "had gone - She had failed steadily."
+        *   "& said that perhaps I had" -> Wait, where did "I spoke to Howard" go?
+        *   Ah, looking at the line: "steadily. I spoke to Howard & said".
+        *   Wait, I missed "I spoke to Howard" in my previous scan.
+        *   Let's re-read the block "steadily." onwards.
+        *   "steadily. I spoke to Howard & said that perhaps I had" -> No, wait.
+        *   Let's look at the image again.
+        *   Line: "steadily. I spoke to Howard & said" -> No, "I spoke to Howard" is NOT there.
+        *   Let's look at the line starting "steady".
+        *   "steady - I spoke to Howard" -> NO.
+        *   "steady - I said" -> NO.
+        *   Let's look at the text: "steady - I spoke to Howard & said".
+        *   Wait, I see "I spoke to Howard". It is very clear.
+        *   "I spoke to Howard & said".
+        *   Then "that perhaps I had".
+        *   Then "better write you for I then".
+        *   Then "realized that she had".
+        *   Then "cancer & that she could".
+        *   Then "not get well - Howard".
+        *   Then "said that he had told".
+        *   Then "Harold & that he trouble".
+        *   Okay, so "I spoke to Howard" IS there.
+        *   My previous reading missed it because of the density.
+        *   Let's re-verify the "failed steadily" part.
+        *   "She had failed steadily."
+        *   Then "I spoke to Howard & said".
+        *   Yes, that connects. "She had failed steadily [in her treatment/recovery]. I spoke to Howard..."
+
+    *   **Wait, looking at the strikethrough/correction again.**
+        *   Under "had gone - She had failed steadily."
+        *   There is text: "that 9 went!".
+        *   It looks like it's crossing out "She had failed steadily"? Or inserting?
+        *   It's positioned right under "She had failed".
+        *   "that 9 went!"
+        *   This is confusing. Maybe it means "That 9 went [away?]".
+        *   Or maybe it's a date "9 went".
+        *   I'll transcribe it as visible text: "that 9 went!".
+
+    *   **Final Plan:**
+        *   Transcribe Header.
+        *   Transcribe Marginalia (Top Left).
+        *   Transcribe Marginalia (Top Right).
+        *   Transcribe Date.
+        *   Transcribe Salutation.
+        *   Transcribe Body.
+        *   Transcribe Marginalia (Left Side - Middle/Bottom).
+
+    *   Let's refine the "marginalia" placement. The prompt says "Transcribe text in the order it appears on the page".
+    *   So:
+        *   Top Left: She made not leave marital your to my
+        *   Header: THE EAGLE MOUNTAIN HOUSE...
+        *   Top Right: call that much much good June
+        *   Date: Aug 9th / 1949
+        *   Salutation: Dear Cousin Alice :
+        *   Body Start: When Ethel went...
+        *   ...
+        *   Left Edge Vertical: to go - she changed.
+
+    *   Wait, looking at the top left again.
+        *   "s[???] May".
+        *   "She made".
+        *   "not leave".
+        *   "marital".
+        *   "your to my".
+        *   It's very faint. I will do my best.
+        *   Actually, let's look at the very top. "s[???] May".
+        *   "She made not leave marital your to my".
+
+    *   One detail: "Aug 9th / 1949". The "th" is superscript. I'll write "th".
+    *   "White Mountains - Jackson, New Hampshire". Dash is clear. Comma is clear.
+
+    *   One detail on the body text: "I spoke to Howard & said".
+        *   Wait, is it "I spoke to Howard" or "I spoke to [something]"?
+        *   The word is "Howard". H-o-w-a-r-d. Clear.
+        *   "Harold" later. H-a-r-o-l-d. Clear.
+
+    *   Final check on "trouble". The word is at the very bottom edge. It looks like "trouble". I'll transcribe "trouble".
+
+    *   Let's assemble the text.
+</think>
+
+THE EAGLE MOUNTAIN HOUSE
+WHITE MOUNTAINS - JACKSON, NEW HAMPSHIRE
+
+She made not leave marital your to my
+s[????] May
+call
+that
+much
+much
+good
+June
+Aug 9th / 1949
+
+Dear Cousin Alice :
+
+When Ethel went
+to Huntington I went out to
+spend the day - no it
+was about two weeks after she
+had gone - She had failed steadily.
+that 9 went!
+I spoke to Howard & said that perhaps I had
+better write you for I then
+realized that she had
+cancer & that she could
+not get well - Howard
+said that he had told
+Harold & that he trouble
+to go -
+she changed

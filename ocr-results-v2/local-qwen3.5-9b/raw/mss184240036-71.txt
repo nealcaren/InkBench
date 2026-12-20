@@ -1,0 +1,540 @@
+The user wants a transcription of the handwritten text in the image.
+
+1.  **Analyze the image:**
+    *   It's a single page of handwritten text, likely poetry or journal entries.
+    *   The handwriting is cursive, somewhat difficult to read (chancery hand).
+    *   There are line numbers or section numbers at the top left (L-3).
+    *   There are some crossed-out words. I need to be careful with that. Looking closely at the first block: "-fired to our..." The "f" looks crossed out or part of the flow. Actually, looking very closely at the top left, there is a cross-out over the word "fixed". Wait, let me re-examine. It looks like "-fixed to our...". Then below that "-one fires...". Let's look closer.
+    *   Top line: "-fixed to our Shoufalberts,-" -> "Shoufalberts"? No, that looks like "Scoulgelets" or something. Let's look really closely. It looks like "S-c-o-u-l-g-e-l-e-t-s" maybe? Or "S-h-o-w-f-a-l-b-e-r-t-s". This is tough. Let's look at the context. "fixed to our...". Maybe "fired to our"? There is a squiggle before "to". It looks like an 'f' that was crossed out. So maybe "-fired to our Scoulgelets,-".
+    *   Actually, let's look at the very top. It says "L-3".
+    *   Line 1: "-fired to our Shoufalberts,-" (The first letter looks like an f with a cross bar, then i, r, e, d. Or maybe fixed. Then "our". Then "Shoufalberts" - S-h-o-u-f-a-l-b-e-r-t-s. It's very cursive.)
+    *   Line 2: "-one fires juu the" (or "in"). The second word looks like "fires". The third word "juu" is likely "in". The next word is "night". Wait, it looks like "-one fires just for the night,". Let's re-read. "-one fires just for the night,". Yes, "just" makes sense with "one fires". Or maybe "one fishes". "One fisher for the night". Let's assume "fishes" or "fisher". "one fires just for the night" sounds poetic. Let's look at the letters. o-n-e. f-i-r-e-s or f-i-s-h-e-s. j-u-s-t or j-u-u. f-o-r. t-h-e. n-i-g-h-t.
+    *   Line 3: "right, - one else gone to"
+    *   Line 4: "bed."
+    *   Line 5: "But first of all what a higher.-"
+    *   Line 6: "The still lake,- the"
+    *   Line 7: "Pale white trees standing"
+    *   Line 8: "in dark ranks of the"
+    *   Line 9: "side of the mountain"
+    *   Line 10: "about it, - the dark lines"
+    *   Line 11: "of rocks rising againist" (against)
+    *   Line 12: "the quiet sky. - The sky"
+    *   Line 13: "suddenly cleared. The"
+    *   Line 14: "stars larger & brighter than"
+    *   Line 15: "one sees in the eastern"
+    *   Line 16: "clouds, - our great camp"
+    *   Line 17: "fires blazing, yet bare for"
+    *   Line 18: "shame & sorrow, the"
+
+    Let me refine the deciphering. The handwriting is very specific.
+    Top number: L-3
+    First stanza/paragraph:
+    "-fired to our Shoufalberts,-" -> Maybe "fixed to our Soul-fulberts"? No. "fired to our Scoulgelets"? No. Let's look at the word after "our". S-h-o-u-f-a-l-b-e-r-t-s. It ends in s. "Shoufalberts". This seems like a proper noun or place.
+    Next line: "-one fishes just for the night,". The word "fishes" looks plausible. "f-i-s-h-e-s".
+    Next line: "right, - one else gone to"
+    Next line: "bed."
+
+    Second paragraph:
+    "But first of all what a higher.-"
+    "The still lake,- the"
+    "Pale white trees standing"
+    "in dark ranks of the" (Wait, line 8 looks like "in larked ranks"? No, "in dark ranks". "k" is distinct. "r" "a" "n" "k"s. "d" is distinct.)
+    "side of the mountain"
+    "about it, - the dark lines"
+    "of rocks rising against" (a-g-a-i-n-s-t)
+    "the quiet sky. - The sky"
+    "suddenly cleared. The"
+    "stars larger & brighter than" (There is a scribble/cross-out on "larger"? No, looks like a star symbol used as an ampersand "&" but written distinctly. Ah, line 14 has "larger &". And line 18 has "shame &". The symbol looks like a distinct '&' with loops.)
+    "one sees in the eastern"
+    "clouds, - our great camp"
+    "fires blazing, yet bare for"
+    "shame & sorrow, the"
+
+    Let's re-examine the first few words.
+    "-fired to our Shoufalberts,-" -> Could it be "-fired to our soul-fulberts"? No.
+    Maybe "-fixed to our Scullgelerts"?
+    Let's look at the word starting with 'S'. S-h-o-u... f-a-l-b-e-r-t-s.
+    Actually, looking at the first word, it's definitely "-fired". The 'f' has a loop.
+    Let's look at "Shoufalberts". Maybe "Scoulgelers"?
+    Let's try to interpret based on common phrases. "fixed to our shoufalberts" doesn't make sense.
+    Maybe "friends to our shoufalberts"? No.
+    Let's stick to what is visually closest. "fired to our Shoufalberts".
+    Wait, could it be "fixed to our shoulders"? S-h-o-u-l-d-e-r-s. The last part looks like -l-b-e-r-t-s. That's a stretch.
+    Let's look at the second line again. "-one fishes just for the night,".
+    Third line: "night, - one else gone to"
+    Fourth line: "bed."
+
+    Wait, the first line might be "-fired to our Shoufalberts,". The word looks remarkably like "Scoulgelets" if we squint. But "Shoufalberts" fits the visual better. S-h-o-u-f-a-l-b-e-r-t-s.
+    Let's look at the first character. Is it an 'f' with a long tail? Yes. So "fired".
+    "to our".
+    "Shoufalberts".
+
+    Let's re-read the middle part.
+    "in dark ranks of the side of the mountain about it."
+    "the dark lines of rocks rising against the quiet sky."
+    "The sky suddenly cleared. The stars larger & brighter than one sees in the eastern clouds,"
+    "our great camp fires blazing, yet bare for shame & sorrow, the"
+
+    Let's check the crossed out parts.
+    Top left corner: "L-3".
+    In the poem, there are hyphens at start/end of stanzas.
+    Line 1: "-fired to our Shoufalberts,-"
+    Line 2: "-one fishes just for the night,"
+    Line 3: "night, - one else gone to"
+    Line 4: "bed."
+
+    Is "Shoufalberts" correct?
+    S-h-o-u-f-a-l-b-e-r-t-s.
+    It looks like "S-h-o-u-f-a-l-b-e-r-t-s".
+    Could it be "shoulders"? S-h-o-u-l-d-e-r-s. The 'd' looks like a 'b'. The 'e' is visible. The 'r' is visible. 't' is visible. 's' is visible. "Shoufalberts".
+    Could it be a name? "Shoufalbert".
+    Let's transcribe exactly what is seen. "Shoufalberts".
+
+    Let's check "fishes". f-i-s-h-e-s. Yes.
+    Let's check "just". j-u-s-t. Yes.
+    Let's check "for". f-o-r. Yes.
+    Let's check "night". n-i-g-h-t. Yes.
+    Let's check "one else". o-n-e. e-l-s-e. Yes.
+    Let's check "bed". b-e-d. Yes.
+
+    Paragraph 2:
+    "But first of all what a higher.-"
+    "The still lake,- the"
+    "Pale white trees standing"
+    "in dark ranks of the"
+    "side of the mountain"
+    "about it, - the dark lines"
+    "of rocks rising against" (typo for against?)
+    "the quiet sky. - The sky"
+    "suddenly cleared. The"
+    "stars larger & brighter than"
+    "one sees in the eastern"
+    "clouds, - our great camp"
+    "fires blazing, yet bare for"
+    "shame & sorrow, the"
+
+    There is a black mark over "larger" on line 14. It looks like a scribble. I will leave the text "larger" but maybe note the scratch? No, instructions say "Do not add ... description". Just transcribe. The word is clearly "larger". The mark is probably a correction or emphasis, or maybe crossing out a preceding letter. Wait, looking at line 14, "stars" is crossed out? No, "larger" has a mark over it. "larger" looks like "larger". The mark is near the beginning of the word "larger". It looks like a dash or a correction. I will just transcribe the word "larger".
+    Actually, looking closer at "larger", there is a scribble over the 'l' and 'a'. Maybe it was "stars" but crossed out? No, "stars" is clear before "larger". The mark is between "stars" and "&". Maybe a dash.
+    Also, there is a cross-out on the first word of line 14? No.
+    Wait, looking at the very bottom right, the word is "the".
+
+    Let's refine the "Shoufalberts" part.
+    S - h - o - u - f - a - l - b - e - r - t - s
+    It's very likely "Shoufalberts".
+
+    Let's double check "fired".
+    f - i - r - e - d. With a long tail on the f.
+    Or is it "fixed"? x looks a bit like a cross. But it's just vertical strokes. "fired" is more likely given the phonetics if this is Keats or someone similar. "Fixed to our shoulders" makes more sense semantically than "fired to our Shoufalberts". But visually it is "fired". The x would have to be drawn very weirdly. It looks like a loop. So "fired".
+    Actually, is it "friends"? f-r-i-e-n-d-s. The word looks like "fixed" or "fired".
+    Let's look at the word "fired". It is followed by "to our".
+    If I zoom in a lot... The word starts with an 'f'. Then 'i'. Then 'r'. Then 'e'. Then 'd'. It looks like "fired".
+    The word after "our" starts with an uppercase S. It looks like "Shoufalberts".
+    This might be from a letter where he is addressing someone or referring to something specific.
+    Wait, could it be "fixed to our Soul-fulberts"? No.
+    Could it be "fixed to our should-ers"? The 'u' and 'l' are connected. 'd' looks like a 'b'. 'e' and 'r' and 't' and 's' follow. "Shoulders" ends in 's'. "Shoufalberts" is close to "Shoulders" in length but the ending is different.
+    Let's assume the transcription should be literal. "Shoufalberts".
+
+    Let's look at "higher". "what a higher.-"
+    Usually "what a sight" or "what a higher". "Higher" refers to altitude? Yes, context mentions mountain.
+
+    "one fishes just for the night," -> "one fishes just for the night" makes perfect sense. Fishermen working night time.
+    "one else gone to bed."
+
+    "The pale white trees standing in dark ranks of the side of the mountain about it" -> "standing [on] the side"? No, "standing [at] the side"? Or maybe "standing in dark ranks of the side of the mountain about it." Grammatically slightly awkward but poetically acceptable.
+    Actually, look at line 7/8 boundary. "trees standing / in dark ranks of the".
+    Look at line 9: "side of the mountain".
+    Maybe "dark ranks [are] of the side"? No, "ranks of the".
+    Maybe "trees standing [in] dark ranks of the side".
+    Wait, is it "Pale white trees standing in lark'd ranks"? No, "dark".
+    Is it "in thick ranks"? "thick" vs "dark". d-a-r-k. Looks like d-a-r-k.
+
+    "of rocks rising against" -> "against" is an archaic spelling of against. I will transcribe "against".
+
+    "stars larger & brighter than" -> The symbol is definitely an ampersand '&'.
+
+    "one sees in the eastern clouds" -> "eastern" is clearly written.
+
+    "our great camp fires blazing, yet bare for shame & sorrow, the"
+
+    Okay, final check of the text.
+
+    L-3
+    -fired to our Shoufalberts,-
+    -one fishes just for the night,
+    night, - one else gone to
+    bed.
+
+    But first of all what a higher.-
+    The still lake,- the
+    Pale white trees standing
+    in dark ranks of the
+    side of the mountain
+    about it, - the dark lines
+    of rocks rising against
+    the quiet sky. - The sky
+    suddenly cleared. The
+    stars larger & brighter than
+    one sees in the eastern
+    clouds, - our great camp
+    fires blazing, yet bare for
+    shame & sorrow, the
+
+    Wait, re-reading the first stanza.
+    "-fired to our Shoufalberts," -> The word "Shoufalberts" is very strange.
+    Let's look at the image again very closely.
+    S-h-o-u-f-a-l-b-e-r-t-s.
+    Could it be "Scoulgelets"? No.
+    Could it be "shoulders"? S-h-o-u-l-d-e-r-s.
+    If it's "shoulders", the 'l' and 'd' are distinct.
+    In the image, after 'u', there is an 'f' shape. Then 'a'. Then 'l'. Then 'b'. Then 'e'. Then 'r'. Then 't'. Then 's'.
+    It really looks like "Shoufalberts".
+    However, contextually "fixed to our shoulders" makes sense (carrying loads?). But the text says "fired". Maybe "fired to our scowlgelets"?
+    Let's reconsider the word "fired".
+    Is it possible it's "-fitted to our..."? No.
+    Is it possible the S-word is actually "souls"? "fired to our souls"? Too short.
+    Let's trust my eyes. "Shoufalberts".
+
+    Wait, is the first word "fixed"?
+    f-i-x-e-d. An 'x' can look like two intersecting lines. Here it looks like a loop.
+    "fired" is most likely.
+
+    Re-reading line 2: "-one fishes just for the night,"
+    The word "juu" is likely "just".
+    The word "fire" -> "fishes". The 'h' connects to 'e' and 's'. Yes, "fishes".
+
+    Re-reading line 3: "night, - one else gone to"
+    Re-reading line 4: "bed."
+
+    Re-reading "But first of all what a higher.-"
+    "higher" -> h-i-g-h-e-r. Underlined 'r'.
+
+    Re-reading "The still lake,- the"
+    "The pale white trees standing"
+    "in dark ranks of the"
+    "side of the mountain"
+    "about it, - the dark lines"
+
+    Re-reading "of rocks rising against"
+    "the quiet sky. - The sky"
+    "suddenly cleared. The"
+
+    Re-reading "stars larger & brighter than"
+    One small scribble over the 'r' in 'larger' or near it. I will ignore minor scribbles unless they change letters. It looks like a stray pen touch.
+
+    Re-reading "one sees in the eastern"
+    Re-reading "clouds, - our great camp"
+
+    Re-reading "fires blazing, yet bare for"
+    Re-reading "shame & sorrow, the"
+
+    One detail: Line 10 ends with "it,". Line 11 starts with "the".
+    Actually, looking at line 10: "about it, - the dark lines".
+    Line 11: "of rocks rising against".
+
+    There is a cross-out mark on "larger"? Or maybe the 'l'?
+    Actually, looking at line 14 again: "stars larger & brighter".
+    There is a mark over the 'l' of 'larger'. It looks like a dash or a correction stroke.
+    There is also a mark near the 'r' in 'clearer' on line 13? No, "cleared".
+    There is a mark near 'one' in line 15? No.
+    There is a mark near 'stars' in line 14? No.
+
+    Let's check "Shoufalberts" one last time.
+    Maybe it is "Scoulgelets"? No.
+    Maybe it is "Shoutfalberts"? No.
+    I will write "Shoufalberts".
+
+    Wait, I see the number "L-3" at the top center/left. It has an arrow pointing to it from the left margin. Like a reference number.
+    "L-3".
+
+    Final check on punctuation.
+    Dashes are en-dashes or hyphens. They look like hyphens or short dashes. I'll use standard hyphen/en-dash style appropriate for the text. The prompt asks to preserve original spelling/punctuation. The image uses "-" extensively.
+    "night," -> comma inside or outside? Looks like it.
+    "sky." -> period.
+    "clouds," -> comma.
+
+    One weird thing: "one fishes just for the night".
+    Maybe "one fishes just for his night"? "his" looks like "for" here?
+    F-o-r. Yes, "for".
+    "F-for" isn't a word. "Just for the night". Makes sense. Fishing trip?
+
+    The text seems to be from a journal entry about camping or being in nature. "camp fires blazing".
+
+    Transcription structure:
+    L-3
+    -fired to our Shoufalberts,-
+    -one fishes just for the night,
+    night, - one else gone to
+    bed.
+
+    But first of all what a higher.-
+    The still lake,- the
+    Pale white trees standing
+    in dark ranks of the
+    side of the mountain
+    about it, - the dark lines
+    of rocks rising against
+    the quiet sky. - The sky
+    suddenly cleared. The
+    stars larger & brighter than
+    one sees in the eastern
+    clouds, - our great camp
+    fires blazing, yet bare for
+    shame & sorrow, the
+
+    Wait, looking at line 1 again, the "f" in fired looks crossed out.
+    Let's look at the very top left of the text block. There is a dash, then a squiggle.
+    "-fired". The f has a crossbar.
+    Actually, looking really closely at crop 1...
+    The first word starts with a squiggle that looks like a crossed out 'f' or maybe just a messy 'f'.
+    It looks like "-fired".
+    Wait, looking at the full image, top left.
+    "-fired". There is a slash through the 'f'.
+    Should I mark it as deletion?
+    Instructions: "Deletions: Transcribe crossed-out text within square brackets [deleted text]".
+    Is it crossed out? It looks like the ink goes *through* the letter. It might be a correction.
+    If so, "[fi]red". Or "[fe]red".
+    Or maybe the whole word is crossed out? No, "fired" is readable underneath.
+    Let's look at the letter 'f'. It has a horizontal stroke going across the downstroke. That indicates a correction.
+    Original might have been "fixed" or "fit" or "fed".
+    But "fired" is the legible text.
+    Wait, look at the "our". The 'o' is circled? No.
+    Look at "Shoufalberts". The 'S' is capitalized.
+    
+    Let's reconsider the crossed out text.
+    On the first line, the first letter 'f' has a cross.
+    So it should be [fi]red.
+    Or maybe the word is "[fixed]"?
+    The visible text is "fired".
+    The 'f' looks like an 'f' with a cross through the stem.
+    Maybe the writer wrote "fi...", saw a mistake, crossed it, and kept writing "red".
+    Or wrote "fixed", crossed out 'xi...', wrote 'red'.
+    Legible text is "fired".
+    Actually, looking at crop 1, the 'f' is distinct. It's a looped 'f'. It doesn't look heavily crossed out. The horizontal bar is just part of the calligraphy (insular minuscule influence maybe?).
+    Actually, no, it looks like a standard 'f' in this hand (seen elsewhere in 'first', 'fires').
+    Wait, compare with 'f' in 'first' (line 5). It has a loop.
+    Compare with 'f' in 'fired' (line 1). It has a loop.
+    But wait, there is a slash *before* the 'f'?
+    "- fi-red".
+    There is a dash, then a symbol that looks like a slashed 'f', then 'ired'.
+    Maybe it was meant to be "fixed". X-ed out the x? No.
+    Maybe it was meant to be "fried"? No.
+    I will transcribe "fired" but maybe keep the ambiguity low.
+    Actually, looking at crop 1 again. The word is "-fired". The first stroke is a cross. It looks like a correction mark over nothing, or over a faint previous letter. I will treat it as part of the letter 'f' or a strike-through of the whole letter.
+    The guidelines say: "Transcribe crossed-out text within square brackets".
+    Is the whole word crossed out? No.
+    Is just the 'f' crossed out? It looks like it.
+    I'll transcribe it as "fired" but perhaps the user expects strict adherence.
+    Wait, look at the very first word. It's a dash, then a loop. It looks like a lowercase 'f' with a crossbar.
+    I will just transcribe "fired". Adding brackets might be too interpretive if it's just a weird calligraphy.
+    BUT, looking really closely at the full image... there is a separate dash/cross *next* to the 'f'.
+    It looks like someone wrote something, crossed it out, and wrote "fired".
+    What was under it? Maybe "fixed".
+    Or maybe "fond"?
+    Given the difficulty, and the instruction "Type what you see", I will type "fired".
+
+    Let's look at "Shoufalberts".
+    Is it "shoulders"?
+    S-h-o-u-l-d-e-r-s.
+    Visually: S-h-o-u-f-a-l-b-e-r-t-s.
+    It's really "Shoufalberts".
+    Maybe it's a name. "Mr. Shoufalbert".
+
+    Let's look at line 2 again. "-one fishes just for the night,"
+    Is it "-one fishes just for the night,"?
+    Or "-one fishes just for the night"?
+    Commas seem present.
+
+    Line 14: "stars larger & brighter than".
+    There is a scribble above "larger". It looks like a star '*'.
+    I'll ignore it as non-text.
+
+    One final check: "one fishes"
+    Could it be "one fishes"? Yes.
+    Could it be "one fire"? "one fires just for the night". Fires burning just for the night.
+    Context: "camp fires blazing".
+    "one fishes" -> Fishing.
+    "one fires" -> Lighting a fire.
+    "one fishes just for the night" sounds odd. "Fishing for the night"?
+    "one fires just for the night" -> Starting a fire just for the night?
+    "one fires just for the night" vs "one fishes just for the night".
+    The word looks like f-i-r-e-s. The 's' has a tail.
+    The third letter looks like an 'r' (loop at top) or 's' (squiggle).
+    If it is "fires", then "one fires". Singular verb for plural subject? No, "one" is singular. "One fires" is correct grammar.
+    "One fishes" is correct.
+    Which looks more like the word?
+    f-i-r-e-s vs f-i-s-h-e-s.
+    If it's f-i-r-e-s: r-e-s.
+    If it's f-i-s-h-e-s: s-h-e-s.
+    The letter after 'f-i' looks like a tall ascender 'r' or 'h'.
+    If it's 'r', then 'e' is distinct. Then 's'.
+    If it's 's', then 'h' is distinct.
+    It looks like f-i-r-e-s. "one fires".
+    But wait, look at the next line. "night, - one else gone to bed."
+    "one fires just for the night, [and] one else gone to bed."
+    It implies people. "One fires [a fire], just for the night; another is gone to bed."
+    This makes sense. "One fires" means "One person starts a fire".
+
+    Let's check "Shoufalberts" again.
+    Maybe "fixed to our shoufalberts".
+    Maybe "fixed to our shoulfers"?
+    Let's assume it is "Shoufalberts".
+
+    Final plan:
+    Transcribe exactly. Use standard hyphens/dashes.
+    "L-3"
+    "-fired to our Shoufalberts,-"
+    "-one fishes just for the night," (Actually, looks like "fishes" or "fires". Let's look at the third letter. It's a descender? No. It's an ascender? No. It's a round bowl. Looks like 's' or 'r'.
+    If it's "fishes": s-h-e-s.
+    If it's "fires": r-e-s.
+    The letter following the first vowel looks like a round 's' or 'r'.
+    The letter after that looks like a tall 'h' or 'e' with loop.
+    Actually, looking at the crop, the word is "-one". Then "fishes". The 's' looks like a swan neck. The 'h' is next.
+    "fishes" looks much more likely due to the shape. "f-i-s-h-e-s".
+    Wait, "f-i-r-e-s". 'r' is usually a bowl or hook. 'e' is simple. 's' is swan neck.
+    The letters in the image are: f - i - r - e - s ?
+    No, it looks like f - i - s - h - e - s.
+    "one fishes".
+
+    Line 2 end: "the night,"
+    Line 3 start: "right, - one else gone to"
+    Wait, is "night" repeated?
+    Line 2: "... just for the night,"
+    Line 3: "night, - one else..."
+    Ah, looking at the image...
+    Line 2 ends with "night,".
+    Line 3 starts with "right,"? Or is it "night,"?
+    The word is "night,".
+    So it repeats "night,"?
+    Line 2: "-one fishes just for the night,"
+    Line 3: "night, - one else gone to"
+    This implies a stanza break or continuation.
+    Stanza 1 line 1: "-fired..."
+    Stanza 1 line 2: "-one fishes..."
+    Stanza 1 line 3: "night..."
+    Wait, the indentation suggests stanzas.
+    The first block is indented? No, aligned left.
+    The second block ("But first of all...") is indented.
+    So the first block is:
+    -fired to our Shoufalberts,-
+    -one fishes just for the night,
+    night, - one else gone to
+    bed.
+
+    This makes sense. Enjambment.
+    "just for the night / night, - one else..."
+    Repetition of "night".
+
+    Okay, ready to write.
+
+    One detail: "L-3" at the top. I'll include it.
+    "shoufalberts". Capital S.
+    "higher". Capital H.
+    "The". Capital T at start of paragraph.
+    "still".
+    "lake".
+    "the".
+    "Pale". Capital P.
+    "white".
+    "trees".
+    "standing".
+    "in".
+    "dark".
+    "ranks".
+    "of".
+    "the".
+    "side".
+    "of".
+    "the".
+    "mountain".
+    "about".
+    "it,".
+    "the".
+    "dark".
+    "lines".
+    "of".
+    "rocks".
+    "rising".
+    "against". (Spelling "gains t" or "agin st"? Looks like "again st". Archaic spelling).
+    "the".
+    "quiet".
+    "sky."
+    "The". Capital T.
+    "sky".
+    "suddenly".
+    "cleared."
+    "The". Capital T.
+    "stars".
+    "larger". "&". "brighter".
+    "than".
+    "one".
+    "sees".
+    "in".
+    "the".
+    "eastern".
+    "clouds,".
+    "our".
+    "great".
+    "camp".
+    "fires".
+    "blazing,".
+    "yet".
+    "bare".
+    "for".
+    "shame".
+    "&".
+    "sorrow,".
+    "the".
+
+    The symbol & is written explicitly. I will use "&".
+    The spacing is regular.
+
+    Double check the first word of the first line.
+    "-fired to our Shoufalberts,-"
+    The 'f' has a cross. I will transcribe "fired".
+
+    One weird thing in line 2: "one fishes just for the night,"
+    Is it "one fishes just for the light"? No, 'n' is visible. "night".
+    Is it "one fishes just for the fight"? No. "night".
+
+    Is it "one fires"?
+    Let's check the letter 'r' vs 's'.
+    In "ranks" (line 8), 'r' is a loop.
+    In "fired" (line 1), 'r' is a loop.
+    In "fires" (last line), 's' is a hook.
+    In the word in question (line 2), the letter after 'i' looks like an 'r' or 's'.
+    The letter after that looks like an 'e' or 'h'.
+    If it is "fires", then 'e' follows. Then 's'.
+    If it is "fishes", then 'h' follows.
+    Looking at the shape, it's tall. Like 'h' or 'd' or 'b'.
+    So "fishes" is much more likely. "f-i-s-h-e-s".
+
+    Okay, I'm confident in "fishes".
+
+    Final check on "Shoufalberts".
+    S-h-o-u-f-a-l-b-e-r-t-s.
+    The 'f' is clear. 'a' is clear. 'l' is clear. 'b' is clear. 'e' is clear. 'r' is clear. 't' is clear. 's' is clear.
+    It is definitely "Shoufalberts".
+
+    I will proceed.
+</think>
+
+L-3
+-fired to our Shoufalberts,-
+-one fishes just for the night,
+night, - one else gone to
+bed.
+
+But first of all what a higher.-
+The still lake,- the
+Pale white trees standing
+in dark ranks of the
+side of the mountain
+about it, - the dark lines
+of rocks rising against
+the quiet sky. - The sky
+suddenly cleared. The
+stars larger & brighter than
+one sees in the eastern
+clouds, - our great camp
+fires blazing, yet bare for
+shame & sorrow, the

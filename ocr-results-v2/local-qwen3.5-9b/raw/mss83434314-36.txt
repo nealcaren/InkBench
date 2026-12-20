@@ -1,0 +1,226 @@
+The user wants a transcription of the text in the image. I will follow the provided guidelines to ensure accuracy and adherence to the requested format (plain text, no markdown, preserving original elements).
+
+**Step 1: Scan the document structure.**
+- It's a single page from a book or ledger, numbered "33" at the top and "3" at the bottom left.
+- There are two main boxed sections labeled "FIG. 1." and "No. 2." (though No. 2 is just a label). Wait, looking closer, the first box is labeled "FIG. 1." and the second box is under a header that looks like "No. 2." but let's look at the content. Actually, looking at the layout:
+    - Top center: "33"
+    - Below that: "FIG. 1."
+    - Then a large box. On the left edge of this box, there are marginalia numbers: "Col. of Ordnance.", "22", line, "24".
+    - Inside the box: Text about a Requisition by Bvt. Col. H. B...
+    - Below the first box, there is another section. To its left: "Adjutant General.", "21", line, "23".
+    - Inside this second section: "No. 2." centered above the text.
+    - Text starts with "Continuation of endorsements..."
+
+**Step 2: Transcribe the first section (FIG. 1).**
+- Header: FIG. 1.
+- Left column: "Col. of Ordnance.", "22", then a line, then "24". This looks like a running index.
+- Main text: "Requisition of Bvt. Col. H. B______, Major 2d Artillery, for ordnance and ordnance stores for Forts Hamilton and Lafayette, New York, dated February 5, 1858, received March 5th, and March 7th, referred to the Ordnance Department."
+- Inner block text: "HEADQRS. OF THE ARMY, { Ass't Adj't Gen'l. New York, March 7, 1858.}" The curly brace connects the location/date and rank. Let's transcribe it as it appears. It looks like "HEADQRS. OF THE ARMY, } Ass't Adj't Gen'l. New York, March 7, 1858." actually the brace closes on the right. So "HEADQRS. OF THE ARMY," then a line break? No, it's indented.
+Let's look closely at the second block inside the box:
+"HEADQRS. OF THE ARMY, { Ass't Adj't Gen'l. New York, March 7, 1858. Received back March 11, and same day returned to the Ordnance Department ' approved.'"
+Wait, the text "Received back..." is italicized or smaller.
+Let's re-read carefully.
+"HEADQRS. OF THE ARMY, { Ass't Adj't Gen'l. New York, March 7, 1858."
+Below that: "Received back March 11, and same day returned to the Ordnance Department ' approved.'"
+Then a horizontal line.
+
+**Step 3: Transcribe the second section.**
+- Left column: "Adjutant General.", "21", line, "23".
+- Center header: "No. 2."
+- Text: "Continuation of endorsements on letter of Bvt. Lt. Col. E. R. S. C______, Major 10th Infantry, dated East Bend, Kentucky, January 20, 1858, [C. 28,] applies for one month's extension of his leave of absence, &c."
+- Quote: '"The General-in-chief recommends the extension to be granted."'
+- Lower block: "HEADQRS. OF THE ARMY, { Ass't Adj't Gen'l. New York, March 28, 1858.}"
+- Note: "NOTE.—The first endorsement being a mere reference, was not recorded in this book.—See Special Orders (A. G. O.) No. 41."
+
+**Step 4: Formatting details.**
+- Page number "33" at top.
+- Marginal notes on the far left edge of the page itself (not inside boxes): "to", "ed", "is", "e,", "be", "ok", "In", "his", "ill", "on", "he", "nce", "the", "to", "ove", "ast", "(in", ",post,", "ost". These look like bleed through from the opposite page. The instructions say "Ignore bleed-through text (backward/mirror text from other side of thin paper)". However, these don't look like mirror images (they read forward), so they might just be bleed-through. Let's look really closely. Yes, they are words from the next page bleeding through. "to ed is e, be ok In his ill on he nce the to ove ast (in ,post, ost". I should ignore these based on "Ignore bleed-through text".
+- Wait, the prompt says "Transcribe all legible text including letterheads, page numbers, and catalog numbers". It also says "Ignore bleed-through text". Okay.
+- But inside the boxes, there are index numbers on the left. "Col. of Ordnance. 22 24" and "Adjutant General. 21 23". These are part of the document structure (ledger entries), so I should include them.
+- The text inside the boxes has specific formatting like dashes (B______ or similar blanks) and ampersands (&). I need to preserve those.
+- "Bvt." stands for Brigadier Volunteer? Just transcribe as seen.
+- "Ass't Adj't Gen'l." -> Assistant Adjutant General. Transcribe as seen.
+- Headings like "HEADQRS. OF THE ARMY," are in caps.
+
+**Refining the transcription:**
+
+Top Center: 33
+Below: FIG. 1.
+
+Box 1 Left Margin:
+Col. of Ordnance.
+22
+_____
+24
+
+Box 1 Main Text:
+Requisition of Bvt. Col. H. B——, Major 2d
+Artillery, for ordnance and ordnance stores for
+Forts Hamilton and Lafayette, New York, dated
+February 5, 1858, received March 5th, and March
+7th, referred to the Ordnance Department.
+
+Indented block:
+HEADQRS. OF THE ARMY, { Ass't Adj't Gen'l.
+New York, March 7, 1858.
+Received back March 11, and same day returned to the
+Ordnance Department " approved."
+
+Horizontal Line.
+
+Box 2 Left Margin:
+Adjutant General.
+21
+_____
+23
+
+Box 2 Header: No. 2.
+
+Box 2 Main Text:
+Continuation of endorsements on letter of Bvt.
+Lt. Col. E. R. S. C——, Major 10th Infantry,
+dated East Bend, Kentucky, January 20, 1858,
+[C. 28,] applies for one month's extension of
+his leave of absence, &c.
+"The General-in-chief recommends the exten-
+sion to be granted."
+
+Indented block:
+HEADQRS. OF THE ARMY, { Ass't Adj't Gen'l.
+New York, March 28, 1858.
+NOTE.—The first endorsement being a mere reference,
+was not recorded in this book.—See Special Orders (A. G.
+O.) No. 41.
+
+Footer: 3
+
+Let's check the lines again.
+First box text: "Requisition of Bvt. Col. H. B——, Major 2d Artillery, for ordnance and ordnance stores for Forts Hamilton and Lafayette, New York, dated February 5, 1858, received March 5th, and March 7th, referred to the Ordnance Department."
+The dashes indicate missing letters. Looks like two long dashes.
+The text "HEADQRS. OF THE ARMY, { Ass't Adj't Gen'l. New York, March 7, 1858." is grouped together. The brace spans multiple lines. I will write it naturally.
+"Received back March 11, and same day returned to the Ordnance Department " approved."" (Note the quotation marks).
+
+Second box:
+"Continuation of endorsements on letter of Bvt. Lt. Col. E. R. S. C——, Major 10th Infantry, dated East Bend, Kentucky, January 20, 1858, [C. 28,] applies for one month's extension of his leave of absence, &c."
+Quote: "The General-in-chief recommends the extension to be granted."
+Indent block: HEADQRS. OF THE ARMY, { Ass't Adj't Gen'l. New York, March 28, 1858.
+Then the NOTE.
+
+I will output plain text. I won't use markdown code blocks. I'll represent line breaks with actual newlines where appropriate for readability or flow.
+
+One detail: "B______" usually implies redacted or blank space. In historical documents, these are often just dashes. The prompt says "Transcribe exactly as written". If it's underscores or dashes, I'll use what looks better/descriptive if unsure, but here it looks like long dashes or spaces. I'll use long dashes `——` to represent the visual gap as it is standard for transcribing such gaps. Or just spaces? Guidelines say "Type what you see, not what you think it should say". It looks like a thick horizontal dash. I'll use a double dash or a hyphenated representation. Looking closely at crop 1 and 2, it's just a few dashes `_ _`. Maybe just `[...]` or keep the dashes. I will use long dashes `——` or maybe just `-` if it fits. Let's look really close. It looks like a couple of small dashes or an underscore. I will use `——` to represent the gap clearly. Wait, guideline says "preserve original spelling...". If it's literally just dashes, I use dashes.
+
+Wait, looking at the very bottom left corner of the page, there is a number `3`.
+Looking at the top center, `33`.
+There are vertical markings on the far right edge? No, that's just the binding/edge of the book.
+On the far left edge, there are words bleedin through. "to ed is e, be ok In his ill on he nce the to ove ast (in ,post, ost". These are definitely bleed-through from the other side. I will IGNORE them per guidelines.
+
+Let's construct the final text.
+
+**Page 33**
+**Fig. 1.**
+**Col. of Ordnance.**
+22
+[space/bar]
+24
+
+**Requisition of Bvt. Col. H. B——, Major 2d**
+**Artillery, for ordnance and ordnance stores for**
+**Forts Hamilton and Lafayette, New York, dated**
+**February 5, 1858, received March 5th, and March**
+**7th, referred to the Ordnance Department.**
+[Blank space]
+**HEADQRS. OF THE ARMY, { Ass't Adj't Gen'l.**
+**New York, March 7, 1858.**
+*Received back March 11, and same day returned to the*
+*Ordnance Department " approved."*
+[Line]
+
+**Adjutant General.**
+21
+[bar]
+23
+
+**No. 2.**
+**Continuation of endorsements on letter of Bvt.**
+**Lt. Col. E. R. S. C——, Major 10th Infantry,**
+**dated East Bend, Kentucky, January 20, 1858,**
+**[C. 28,] applies for one month's extension of**
+**his leave of absence, &c.**
+*"The General-in-chief recommends the exten-*
+*sion to be granted."*
+**HEADQRS. OF THE ARMY, { Ass't Adj't Gen'l.**
+**New York, March 28, 1858.**
+**NOTE.—The first endorsement being a mere reference,**
+**was not recorded in this book.—See Special Orders (A. G.**
+**O.) No. 41.**
+
+Bottom page number: **3**
+
+I need to be careful with the braces `{}`. They group "HEADQRS..." and "New York..." and "Ass't Adj't Gen'l.". Visually it looks like:
+HEADQRS. OF THE ARMY, }
+           New York, March 7, 1858.
+and on the right is Ass't Adj't Gen'l.
+Actually, looking at the first instance:
+HEADQRS. OF THE ARMY, )
+New York, March 7, 1858.          Ass't Adj't Gen'l.
+It looks like a closing parenthesis `)` or curly brace `}`. Let's assume it's a bracket grouping the office. I will use `)` or `{}` as interpreted. In the text it looks like a curly brace `} `opening to the left? No, the tip is pointing left? It looks like a curly brace opening on the left side of the Ass't Adj't Gen'l text?
+Actually, it looks like:
+HEADQRS. OF THE ARMY, }
+New York, March 7, 1858.
+And to the right: Ass't Adj't Gen'l.
+So the text is grouped by the brace.
+I will write: "HEADQRS. OF THE ARMY, } Ass't Adj't Gen'l. New York, March 7, 1858."
+This preserves the visual element.
+
+Also, note the hyphenation in "extension to be granted." which splits into lines "exten- sion". I will combine the word "extension" or represent it on two lines? The instruction says "When words break across pages, transcribe the word on the first page". For line breaks within a paragraph, usually we join the words or put a hyphen if strict line fidelity is needed. But standard transcription joins broken words unless it's poetry. Wait, the instructions for "Line and Page Breaks": "When words break across pages, transcribe the word on the first page". It doesn't specifically address soft hyphens in paragraphs. Standard practice is to rewrite the complete word on the line. So "extension" instead of "exten-\n-sion".
+However, there is a visible hyphen in the text: "ex-ten-sion" is not quite right, it's "recommends the exten- / sion". So it's a soft hyphen. I will write it as "extension".
+
+Final check of the text:
+- "Requisition of Bvt. Col. H. B——, Major 2d" -> "Major 2d Artillery" is split on next line.
+- "received March 5th, and March / 7th" -> I'll join or break? "received March 5th, and March 7th".
+- "&c." -> Keep as is.
+- "[C. 28,]" -> Keep brackets.
+- "(A. G. O.)" -> Parentheses.
+
+Let's do the transcription.
+</think>
+
+33
+FIG. 1.
+Col. of Ordnance.
+22
+_______
+24
+
+Requisition of Bvt. Col. H. B——, Major 2d
+Artillery, for ordnance and ordnance stores for
+Forts Hamilton and Lafayette, New York, dated
+February 5, 1858, received March 5th, and March
+7th, referred to the Ordnance Department.
+
+HEADQRS. OF THE ARMY, } Ass't Adj't Gen'l.
+New York, March 7, 1858.
+Received back March 11, and same day returned to the
+Ordnance Department " approved."
+
+Adjutant General.
+21
+_______
+23
+
+No. 2.
+Continuation of endorsements on letter of Bvt.
+Lt. Col. E. R. S. C——, Major 10th Infantry,
+dated East Bend, Kentucky, January 20, 1858,
+[C. 28,] applies for one month's extension of
+his leave of absence, &c.
+"The General-in-chief recommends the extension to be granted."
+
+HEADQRS. OF THE ARMY, } Ass't Adj't Gen'l.
+New York, March 28, 1858.
+NOTE.—The first endorsement being a mere reference,
+was not recorded in this book.—See Special Orders (A. G.
+O.) No. 41.
+
+3

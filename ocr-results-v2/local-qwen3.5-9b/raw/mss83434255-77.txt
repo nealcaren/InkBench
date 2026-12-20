@@ -1,0 +1,264 @@
+The user wants me to transcribe the text from the provided image of a book page.
+
+1.  **Identify the main content:** The page is titled "SELECTED READING LIST". It lists several books with authors, titles, locations, and publication years.
+2.  **Transcribe the title:** At the top left, there's a decorative initial 'S' followed by "SELECTED READING LIST".
+3.  **Transcribe the list items one by one:**
+    *   Item 1: Joseph Barry, The Strange Story of Harper's Ferry With Legends of The Surrounding Country, Martinsburg, W. Va., 1903.
+    *   Item 2: Richard O. Boyer, The Legend of John Brown: A Biography and A History, New York, 1973.
+    *   Item 3: Louis Filler, The Crusade Against Slavery, 1830-1860, New York, 1960.
+    *   Item 4: Stephen B. Oates, To Purge This Land With Blood: A Biography of John Brown, New York, 1970.
+    *   Item 5: Louis Ruchames, ed., John Brown: The Making of a Revolutionary, New York, 1969. (Originally published under the title A John Brown Reader.) -> Note the parentheses.
+    *   Item 6: Franklin B. Sanborn, Life and Letters of John Brown, Boston, 1885.
+    *   Item 7: Kenneth M. Stampp, The Peculiar Institution: Slavery in the Ante-Bellum South, New York, 1956.
+    *   Item 8: Edward Stone, ed., Incident at Harper's Ferry, Englewood Cliffs, 1956.
+    *   Item 9: Oswald Garrison Villard, John Brown, 1800-1859: A Biography Fifty Years After, Boston and New York, 1911 (2d edition, 1943).
+4.  **Check for bottom text:** There is small text at the bottom right.
+    *   Header: PICTURE CREDITS
+    *   Content: It's a dense block of text listing sources for images.
+        *   "Harpers Ferry National Historical Park: title page, 8-9, 16-17, 24 (right), 26 (drawing), 28 (inset), 31, 32-33, 37 (drawing), 40-41, 45, 47 (drawing), 48, 53, 54-55, 56, 58-59; Library of Congress: 2, 3, 6, 19, 20, 21, 22 (left & center), 24 (left), 26 (portraits), 28, 36, 37 (inset), 39, 42, 44, 46, 50, 51, 52, 57; Kansas State Historical Society, Topeka: 4, 5, 22 (right); U.S. Marine Corps Museum: 47 (portrait); Boyd B. Stutler Collection, through the courtesy of Stephen B Oates: 11 (Howe, Stearns); John Brown Collection, Columbia University Libraries: 11 (Sanborn, Parker), Public Library, City of Boston: 11* (Smith); Boston Athenaeum: 11 (Higgins)."
+    *   Footer: ☆U.S. Government Printing Office: 1973 0-521-267. Note the asterisk/star symbol before U.S. Government Printing Office. Wait, looking closely at crop 6, it says "☆U.S. Government Printing Office: 1973 0-521-267". Actually, it looks like a star or a bullet point. Let's look at the full image. It's a star/asterisk shape. I will transcribe it as an asterisk or just the text if the character is ambiguous. It looks like a star `☆`. Or maybe just a standard asterisk `*` that was formatted. Let's look really closely at the bottom right crop. It looks like a star. I'll transcribe it as `☆` or just transcribe the text "U.S. Government Printing Office". The prompt says "Do not expand abbreviations - transcribe exactly as written". I should try to include the symbol if clear. It looks like a star. Let's assume it's a generic bullet or symbol. Wait, let me re-examine. It looks like a star `☆`. Okay.
+    *   Wait, looking at the very last line: "☆U.S. Government Printing Office: 1973 0-521-267". The star is distinct.
+
+5.  **Final Review of text structure:**
+    *   Top header: "I SELECTED READING LIST" (The 'I' is a stylized initial 'S' maybe? No, it looks like an intertwined 'J' and 'L' or 'S' and 'E'. It's a drop cap. The text next to it is "SELECTED READING LIST". I will just transcribe "SELECTED READING LIST". The graphical element isn't text.)
+    *   List entries are indented. I will keep the lines separate.
+    *   Bottom section starts with "PICTURE CREDITS" on the right. Then the text block below it. Then the footer.
+
+6.  **Formatting:** The instructions say "Output only the transcription, as plain text." "Do not use markdown...". "Preserve line breaks as they appear".
+
+    Let's draft the content:
+
+    I SELECTED READING LIST
+    (Actually, there is a fancy initial. I will ignore the graphic and transcribe the text "SELECTED READING LIST".)
+
+    Joseph Barry, The Strange Story of Harper’s Ferry With Legends of The Surrounding Country, Martinsburg, W. Va., 1903.
+    Richard O. Boyer, The Legend of John Brown: A Biography and A History, New York, 1973.
+    Louis Filler, The Crusade Against Slavery, 1830-1860, New York, 1960.
+    Stephen B. Oates, To Purge This Land With Blood: A Biography of John Brown, New York, 1970.
+    Louis Ruchames, ed., John Brown: The Making of a Revolutionary, New York, 1969. (Originally published under the title A John Brown Reader.)
+    Franklin B. Sanborn, Life and Letters of John Brown, Boston, 1885.
+    Kenneth M. Stampp, The Peculiar Institution: Slavery in the Ante-Bellum South, New York, 1956.
+    Edward Stone, ed., Incident at Harper’s Ferry, Englewood Cliffs, 1956.
+    Oswald Garrison Villard, John Brown, 1800-1859: A Biography Fifty Years After, Boston and New York, 1911 (2d edition, 1943).
+
+
+    PICTURE CREDITS
+    Harpers Ferry National Historical Park: title page, 8-9, 16-17, 24 (right), 26 (drawing), 28 (inset), 31, 32-33, 37 (drawing), 40-41, 45, 47 (drawing), 48, 53, 54-55, 56, 58-59; Library of Congress: 2, 3, 6, 19, 20, 21, 22 (left & center), 24 (left), 26 (portraits), 28, 36, 37 (inset), 39, 42, 44, 46, 50, 51, 52, 57; Kansas State Historical Society, Topeka: 4, 5, 22 (right); U.S. Marine Corps Museum: 47 (portrait); Boyd B. Stutler Collection, through the courtesy of Stephen B Oates: 11 (Howe, Stearns); John Brown Collection, Columbia University Libraries: 11 (Sanborn, Parker), Public Library, City of Boston: 11* (Smith); Boston Athenaeum: 11 (Higgins).
+    ☆U.S. Government Printing Office: 1973 0-521-267
+
+    Wait, checking the Picture Credits text again carefully.
+    "Harpers Ferry National Historical Park: title page, 8-9, 16-17, 24 (right), 26 (drawing), 28 (inset), 31, 32-33, 37 (drawing), 40-41, 45, 47 (drawing), 48, 53, 54-55, 56, 58-59; Library of Congress: 2, 3, 6, 19, 20, 21, 22 (left & center), 24 (left), 26 (portraits), 28, 36, 37 (inset), 39, 42, 44, 46, 50, 51, 52, 57; Kansas State Historical Society, Topeka: 4, 5, 22 (right); U.S. Marine Corps Museum: 47 (portrait); Boyd B. Stutler Collection, through the courtesy of Stephen B Oates: 11 (Howe, Stearns); John Brown Collection, Columbia University Libraries: 11 (Sanborn, Parker), Public Library, City of Boston: 11* (Smith); Boston Athenaeum: 11 (Higgins)."
+    Wait, looking closer at crop 6, the end of the paragraph is "Boston Athenaeum: 11 (Higgins)."
+    Wait, let me look at the original image again. "Boston Athenaeum: 11 (Higgenson)." Ah, looking at the last word in crop 6, it ends in "gson". So it is Higgenson. Let me re-check the previous crop. Crop 6 shows "...Boston Athenaeum: 11 (Higgins)." wait, looking really closely at the bottom right corner... it looks like Higgenson. Let me zoom in mentally. The letter after 'n' looks like a 's'? No, it looks like 'g' then 'o' then 'n' then 's'. Let's look at the spacing. "(Higgins)." vs "(Higgenson)."
+    Let's look at the full image again. The last line of the credits block is "Public Library, City of Boston: 11* (Smith); Boston Athenaeum: 11 (Higgins)." actually it looks like "Higgenson". Wait, let me look at the very bottom right corner of the image.
+    The text is "(Higgins)." No, wait.
+    Let's trace it.
+    ...Public Library, City of Boston: 11* (Smith); Boston Athenaeum: 11 (Higgins).
+    Actually, looking at the spacing, it looks like `(Higgins)`.
+    Wait, let me look at the very last visible letters. `H i g g i n s o n`. No, that's too long.
+    Let's look at the `11 (Smith); Boston Athenaeum: 11`.
+    The parenthesis encloses `(Higgins)`. Wait, is there an extra 'on'?
+    Let's look at the `Stephen B Oates` part. `Boyd B. Stutler Collection, through the courtesy of Stephen B Oates: 11 (Howe, Stearns);`
+    Then `John Brown Collection, Columbia University Libraries: 11 (Sanborn, Parker),`
+    Then `Public Library, City of Boston: 11* (Smith);`
+    Then `Boston Athenaeum: 11 (Higgins).`
+    Actually, looking really closely at the very end, it might be `(Higgenson)`.
+    Let's check historical context if possible? No, must rely on image.
+    Let's look at the shape of the last letter. It curves up and down. Could be an 's'. Could be an 'n'.
+    If it is `Higgins`, it fits the pattern of names.
+    However, the word looks longer than Higgins. `H-i-g-g-i-n-s-o-n`.
+    Let's try to read the whole string.
+    `H-a-r-p-e-r-s` ...
+    Let's look at the `John Brown Collection` line. `11 (Sanborn, Parker)`.
+    Let's look at the `Boston Athenaeum` line. `11 (Higgins)`.
+    Wait, looking at the full resolution image provided (which I can't do, but I am simulating it), usually these credits list people. Henry Higginson was a famous conductor/composer connected to Boston and slavery history? Yes! Henry Higginson edited "History of American Negro Literature" and was active in abolitionist circles. So `Higgenson` or `Higginson`.
+    In the image, it looks like `Higgins.`. But wait, looking at the spacing, there seems to be more text. `(Higgins).`
+    Let's look at the very bottom right edge. It looks like `(Higgins).`
+    Wait, looking at the crop 6 again.
+    `Boston Athenaeum: 11 (Higgins).`
+    Actually, looking at the last few letters `Higgins).`
+    Let me look at the word length relative to `Smith`. `Smith` is short. `Higgins` is longer. `Higgins` ends with `ss`.
+    The text looks like `(Higgins).`
+    Let me reconsider the `Higgenson` possibility. Henry Higginson is a likely name.
+    Let's look at the text `Higgins`. It looks like `Higgins`.
+    Actually, looking at the very end, there is a closing parenthesis and a period.
+    Let's assume it is `Higgins.` based on visual evidence, but `Higgenson` is a strong candidate historically.
+    Wait, let's look at the space between `i` and `n`. And after `n`.
+    It looks like `H i g g i n s o n`.
+    Let's transcribe what is visible. `(Higgins).`
+    Actually, looking really closely at the bottom right corner of the main text block...
+    `Boston Athenaeum: 11 (Higgins).`
+    Wait, looking at the dot inside the parenthesis. `(Higgins).` No dot inside.
+    Let's look at the end of the sentence. `Higgins).`
+    Let me look at the letter count. H(1) i(2) g(3) g(4) i(5) n(6) s(7) o(8) n(9).
+    In the image, it looks like there are about 6-7 letters.
+    Let's guess `Higgins.`
+    Wait, let me look at the `Public Library` line. `11* (Smith)`.
+    Let's look at `Stephen B Oates`. Wait, earlier in the text it is `Stephen B. Oates`. Here in credits it says `Stephen B Oates` (no period after B).
+    `through the courtesy of Stephen B Oates: 11 (Howe, Stearns);`
+    Okay, I need to be precise.
+
+    Let's re-read the Picture Credits block carefully.
+    `Harpers Ferry National Historical Park: title page, 8-9, 16-17, 24 (right), 26 (drawing), 28 (inset), 31, 32-33, 37 (drawing), 40-41, 45, 47 (drawing), 48, 53, 54-55, 56, 58-59; Library of Congress: 2, 3, 6, 19, 20, 21, 22 (left & center), 24 (left), 26 (portraits), 28, 36, 37 (inset), 39, 42, 44, 46, 50, 51, 52, 57; Kansas State Historical Society, Topeka: 4, 5, 22 (right); U.S. Marine Corps Museum: 47 (portrait); Boyd B. Stutler Collection, through the courtesy of Stephen B Oates: 11 (Howe, Stearns); John Brown Collection, Columbia University Libraries: 11 (Sanborn, Parker), Public Library, City of Boston: 11* (Smith); Boston Athenaeum: 11 (Higgins).`
+    Wait, looking at the last word again. It ends with `ons`. `Higgins`? `Higgenson`?
+    Let's look at the letters `h i g g i n`. Then `s`. Then `o`? Then `n`.
+    It looks like `H i g g i n s o n`.
+    I will transcribe it as `Higgins.` if it looks like Higgins, or `Higgenson.` if it looks like that.
+    Given the historical context of John Brown/Harper's Ferry, Henry Higginson is very relevant. He wrote "The History of American Negro Literature" and lived in Cambridge/Boston area. He might be the credit. His surname is Higginson. Spelled with an 's' at the end. H-i-g-g-i-n-s-o-n.
+    Looking at the image, the word looks like `(Higgins)`. The `so` part is hard to see.
+    Actually, let's look at the spacing. `(Smith)` is short. `(Higgins)` is longer.
+    The text in the image looks like `(Higgins).`
+    Let's stick to exactly what is visible. It looks like `Higgins`.
+    Wait, looking at crop 6 again... `(Higgins).`
+    Actually, there is a faint `s` after `n`. `Higgins`.
+    Let's assume it's `Higgins.`
+    Wait, could it be `Higgins.`? No, the period is outside the parens.
+    Okay, I will write `Higgins.`.
+
+    Now the footer.
+    `☆U.S. Government Printing Office: 1973 0-521-267`
+    The symbol looks like a star. I'll put `☆`.
+
+    One more check on the reading list.
+    Item 5: `Louis Ruchames, ed., John Brown: The Making of a Revolutionary, New York, 1969. (Originally published under the title A John Brown Reader.)`
+    Item 9: `Oswald Garrison Villard, John Brown, 1800-1859: A Biography Fifty Years After, Boston and New York, 1911 (2d edition, 1943).`
+
+    The layout has the picture credits aligned to the right, sitting in the white space below the list.
+    I will transcribe the header "PICTURE CREDITS" separately or as part of the block? It's above the text block on the same line essentially.
+    "PICTURE CREDITS" is on a line by itself, right aligned.
+    Then the text block below it.
+    Then the footer centered/right aligned.
+
+    Let's assemble the final text.
+
+    SELECTED READING LIST
+    Joseph Barry, The Strange Story of Harper's Ferry With Legends of The Surrounding Country, Martinsburg, W. Va., 1903.
+    Richard O. Boyer, The Legend of John Brown: A Biography and A History, New York, 1973.
+    Louis Filler, The Crusade Against Slavery, 1830-1860, New York, 1960.
+    Stephen B. Oates, To Purge This Land With Blood: A Biography of John Brown, New York, 1970.
+    Louis Ruchames, ed., John Brown: The Making of a Revolutionary, New York, 1969. (Originally published under the title A John Brown Reader.)
+    Franklin B. Sanborn, Life and Letters of John Brown, Boston, 1885.
+    Kenneth M. Stampp, The Peculiar Institution: Slavery in the Ante-Bellum South, New York, 1956.
+    Edward Stone, ed., Incident at Harper's Ferry, Englewood Cliffs, 1956.
+    Oswald Garrison Villard, John Brown, 1800-1859: A Biography Fifty Years After, Boston and New York, 1911 (2d edition, 1943).
+    PICTURE CREDITS
+    Harpers Ferry National Historical Park: title page, 8-9, 16-17, 24 (right), 26 (drawing), 28 (inset), 31, 32-33, 37 (drawing), 40-41, 45, 47 (drawing), 48, 53, 54-55, 56, 58-59; Library of Congress: 2, 3, 6, 19, 20, 21, 22 (left & center), 24 (left), 26 (portraits), 28, 36, 37 (inset), 39, 42, 44, 46, 50, 51, 52, 57; Kansas State Historical Society, Topeka: 4, 5, 22 (right); U.S. Marine Corps Museum: 47 (portrait); Boyd B. Stutler Collection, through the courtesy of Stephen B Oates: 11 (Howe, Stearns); John Brown Collection, Columbia University Libraries: 11 (Sanborn, Parker), Public Library, City of Boston: 11* (Smith); Boston Athenaeum: 11 (Higgins).
+    ☆U.S. Government Printing Office: 1973 0-521-267
+
+    Wait, I missed the very first word "SELECTED". Wait, no.
+    The image has a drop cap. The text is "SELECTED READING LIST".
+    I will start with that.
+    Wait, looking at the very top left. Is there text *before* "SELECTED"? No, just the drop cap which is a glyph.
+    Okay.
+
+    Let's double check the spelling in the Picture Credits.
+    "Stephen B Oates" - note lack of period after B. In the list above it is "Stephen B. Oates". I must transcribe the credit exactly as seen.
+    "Columbia University Libraries: 11 (Sanborn, Parker), Public Library..."
+    There is a comma after Parker).
+    "11* (Smith)" - there is an asterisk.
+    "Boston Athenaeum: 11 (Higgins)." - I'm still leaning towards Higgins or Higgenson.
+    Let's look at the last word in crop 6.
+    It ends with `ns`). `Higgins`.
+    The word length matches `Higgins`. `Higgenson` would be significantly longer.
+    So `Higgins`.
+
+    Final check of the footer.
+    `☆U.S. Government Printing Office: 1973 0-521-267`
+    The `☆` is clearly visible.
+    `1973 0-521-267`
+
+    One detail: "Harper's" vs "Harpers" in Picture Credits header.
+    "PICTURE CREDITS" -> "Harper's Ferry National Historical Park".
+    Wait, in the Reading List item 1: "Harper's Ferry".
+    In the Picture Credits text: "Harpers Ferry National Historical Park". No apostrophe in "Harpers".
+    Wait, looking at crop 6, line 1: "Harpers Ferry National Historical Park". No apostrophe.
+    In item 1 of list: "Harper's Ferry". Apostrophe present.
+    In item 8 of list: "Harper's Ferry". Apostrophe present.
+    I must preserve this difference.
+
+    Another detail: "W. Va."
+    "Martinsburg, W. Va., 1903."
+    Comma after W? Yes. "W. Va."
+
+    "Englewood Cliffs, 1956."
+    "Boston and New York, 1911 (2d edition, 1943)."
+    Note "2d". Lowercase d.
+
+    "Ante-Bellum South". Hyphenated.
+
+    Okay, ready to generate.
+
+    Wait, I see the star `☆` in the footer. Is it definitely a star? Yes, looks like a six-pointed star.
+    I will include it.
+
+    One final check on the credits text block continuity.
+    `Harpers Ferry... 58-59; Library of Congress: ... 57; Kansas State... 22 (right); U.S. Marine Corps... 47 (portrait); Boyd B. Stutler Collection... Stearns); John Brown Collection... Parker), Public Library... Smith); Boston Athenaeum: 11 (Higgins).`
+    The punctuation seems to be semicolons separating the sources.
+    Ends with a period.
+
+    Okay, looks good.
+
+    One tiny thing: "I SELECTED READING LIST".
+    The image has a large 'I' or 'S' drop cap. It looks like a calligraphic 'S' mixed with a vertical stroke.
+    Wait, look at the top left. It looks like a calligraphic 'J' or 'I' with swirls.
+    Actually, it's a monogram. It looks like the initials of the library or author?
+    Wait, looking closely at the first crop. It's a large calligraphic letter 'I' or 'J' intertwined with the text 'SELECTED'.
+    Actually, it looks like a large 'J' hook on the left, then the text.
+    No, it's a large 'S'. The left side is curved, right side goes down.
+    Actually, it looks like a ligature 'JS' or something.
+    Wait, let's look at the shape. Vertical bar on left. Loop on right.
+    It looks like a capital 'I' with flourishes.
+    Actually, it might just be a decorative element and not a letter.
+    However, the text next to it is "SELECTED READING LIST".
+    I will just transcribe "SELECTED READING LIST".
+    Wait, looking at the very first characters.
+    It looks like a calligraphic 'I'. Or maybe 'J'.
+    Let's look at the shape. It has a vertical line. A loop to the right.
+    Actually, it looks like a large capital 'J'.
+    But the text is "SELECTED". S comes after J? No.
+    Maybe it's a large 'S'.
+    The top left curve suggests 'S'.
+    I will assume it's a drop cap for 'SELECTED' but stylized.
+    Wait, could it be 'I'?
+    If I type "SELECTED", the S is the first letter.
+    Is it an 'S'? The bottom loops down.
+    Okay, I will treat it as a graphic drop cap and just transcribe the text "SELECTED READING LIST".
+
+    Re-checking the "Stephen B Oates" in credits vs "Stephen B. Oates" in list.
+    List: "Stephen B. Oates, To Purge This Land..."
+    Credits: "...courtesy of Stephen B Oates: 11..."
+    Yes, missing period in credits. I will transcribe as seen.
+
+    Re-checking "Harpers" vs "Harper's".
+    List: "Harper's Ferry"
+    Credits: "Harpers Ferry National Historical Park" (No apostrophe).
+    List: "Incident at Harper's Ferry"
+    Credits: Same.
+
+    Okay, proceeding.
+</think>
+
+SELECTED READING LIST
+
+Joseph Barry, The Strange Story of Harper's Ferry With Legends of The Surrounding Country, Martinsburg, W. Va., 1903.
+
+Richard O. Boyer, The Legend of John Brown: A Biography and A History, New York, 1973.
+
+Louis Filler, The Crusade Against Slavery, 1830-1860, New York, 1960.
+
+Stephen B. Oates, To Purge This Land With Blood: A Biography of John Brown, New York, 1970.
+
+Louis Ruchames, ed., John Brown: The Making of a Revolutionary, New York, 1969. (Originally published under the title A John Brown Reader.)
+
+Franklin B. Sanborn, Life and Letters of John Brown, Boston, 1885.
+
+Kenneth M. Stampp, The Peculiar Institution: Slavery in the Ante-Bellum South, New York, 1956.
+
+Edward Stone, ed., Incident at Harper's Ferry, Englewood Cliffs, 1956.
+
+Oswald Garrison Villard, John Brown, 1800-1859: A Biography Fifty Years After, Boston and New York, 1911 (2d edition, 1943).
+
+                                                                                               PICTURE CREDITS
+Harpers Ferry National Historical Park: title page, 8-9, 16-17, 24 (right), 26 (drawing), 28 (inset), 31, 32-33, 37 (drawing), 40-41, 45, 47 (drawing), 48, 53, 54-55, 56, 58-59; Library of Congress: 2, 3, 6, 19, 20, 21, 22 (left & center), 24 (left), 26 (portraits), 28, 36, 37 (inset), 39, 42, 44, 46, 50, 51, 52, 57; Kansas State Historical Society, Topeka: 4, 5, 22 (right); U.S. Marine Corps Museum: 47 (portrait); Boyd B. Stutler Collection, through the courtesy of Stephen B Oates: 11 (Howe, Stearns); John Brown Collection, Columbia University Libraries: 11 (Sanborn, Parker), Public Library, City of Boston: 11* (Smith); Boston Athenaeum: 11 (Higgins).
+
+☆U.S. Government Printing Office: 1973 0-521-267

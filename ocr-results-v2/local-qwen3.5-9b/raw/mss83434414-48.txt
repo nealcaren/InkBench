@@ -1,0 +1,469 @@
+The user wants a transcription of the text in the image.
+I need to follow the provided guidelines:
+- Plain text output only.
+- No markdown formatting (bold, headings, etc.).
+- Preserve original spelling, grammar, and punctuation.
+- Transcribe columns in logical reading order.
+- Handle abbreviations and symbols as they appear (&c., etc.).
+- Transcribe headers and numbers.
+
+Let's break down the text block by block.
+
+**Header:**
+FREEDMEN'S BUREAU.
+47
+
+**Top Block Text:**
+and supply of destitute and suffering refugees and freedmen, the Assistant Commissioners of this bureau will at once make careful estimates of the amounts of provisions, clothing, &c., as may be needed for the present quarter for the supply of such class of persons as may be within their respective departments, and they will hereafter, quarterly, make like estimates. All estimates must be approved by the Commissioner of the bureau prior to issue.
+Rations, fuel, transportation, and quarters, have been heretofore furnished to teachers of refugees and freedmen, and to other persons voluntarily laboring for the benefit of such persons, by certain commanders of departments, posts, &c., while others have refused to furnish the same. Therefore, in order that there may be uniformity of action and a clear understanding in this matter, the following rules will be adopted, and will take effect and be in force on and after July 1, 1865, to wit:
+Rations will not be gratuitously issued to teachers of refugees or freedmen, or to other persons voluntarily laboring for the benefit of such persons, but such teachers as are authorized by the Assistant Commissioners of this bureau, while actually on duty in their fields of labor, may purchase rations of the government under precisely the same rules which apply to such purchases when made by commissioned officers of the army.
+Free transportation will be granted to such teachers on government transports and military railroads only.
+Public buildings, or buildings that may have been seized from disloyal owners, not required for military purposes, may be used for occupation for schools, teachers, soldiers' wives, and refugees.
+
+**Signatures:**
+O. O. HOWARD,
+Major General, Commissioner Bureau of Refugees, Freedmen, &c.
+
+Approved :
+E. M. STANTON, Secretary of War.
+
+**Middle Section Header:**
+[Circular No. 8.]
+WAR DEPARTMENT,
+BUREAU OF REFUGEES, FREEDMEN, AND ABANDONED LANDS,
+Washington, June 20, 1865.
+
+**Numbered List Text:**
+I. The following ration, being substantially that established in General Orders No. 30, War Department, 1864, for issue by the subsistence department to adult refugees and to adult freedmen, when they are not employed by the government, and who have no means of subsisting themselves, is republished for the information of officers of the subsistence department who are issuing rations to the persons above mentioned:
+Ration.—Pork or bacon, 10 ounces, in lieu of fresh beef; fresh beef, 16 ounces; flour and soft bread, 16 ounces, twice a week; hard bread, 12 ounces, in lieu of flour or soft bread; corn meal, 16 ounces, five times a week: beans, peas, or hominy, 10 pounds to 100 rations; sugar, 8 pounds to 100 rations; vinegar, 2 quarts to 100 rations; candles, adamantine or star, 8 ounces to 100 rations; soap, 2 pounds to 100 rations; salt, 2 pounds to 100 rations; pepper, 2 ounces to 100 rations.
+Women and children, in addition to the foregoing ration, are allowed roasted rye coffee at the rate of ten (10) pounds, or tea at the rate of fifteen (15) ounces to each one hundred (100) rations. Children under fourteen (14) years of age are allowed half rations.
+II. Issues of provisions to the classes of persons above described will be made on ration returns for short periods of time, not exceeding seven days, signed by a commissioned officer, and approved by the commanding officer of the post or station, and, when practicable, by the Assistant Commissioner, or one of his agents for the State or district in which the issues are made.
+At the end of the month these original ration returns will be entered on a separate abstract, compared, certified to, &c., as is described for issues to troops in paragraph 23, subsistence regulations of June 8, 1863. No subsistence stores will be turned over in bulk to any Assistant Commissioner or agent whatever to be by him issued.
+III. In many cases the classes of persons above named are nearly able to subsist themselves; in which event, only such parts and proportions of the ration as are actually needed will be issued.
+
+**Bottom Signatures:**
+O. O. HOWARD,
+Major General, Commissioner Bureau of Refugees, Freedmen, &c.
+
+Approved :
+A. B. EATON,
+Commissary General Subsistence.
+
+Now I will assemble this into the final plain text output. I need to be careful with line breaks. Looking at the image, it's a single page. The top part seems to be a continuation of previous text ("and supply of...").
+
+Wait, let me double check the "and supply of..." part. Yes, it starts mid-sentence. That's fine, transcribe what is there.
+
+I notice some long 's' characters (like 's' looks like 'f') in the text, e.g., "Bureaus" might be written as "Bureau's" or similar? No, looking closely at the image:
+"Freedmen's Bureau" -> standard apostrophe s.
+"suffering refugees" -> standard s.
+"provisions, clothing, &c." -> ampersand c period.
+"&c." appears multiple times.
+"&c." at the end of Howard's title.
+"&c." in section III "certified to, &c.,"
+
+Wait, let's look for the "long s".
+"refugees" - looks like normal s.
+"furnished" - normal s.
+"laboring" - normal s.
+"Bureau" - normal s.
+"Refugees" - normal s.
+"Freemen" - normal s.
+"Susistance" - Wait, "subsistence".
+"selves;" - normal s.
+
+Actually, looking very closely at crop 1 and 4:
+"Bureaus" isn't there. "Freedmen's Bureau" has an 'f'-shaped 's'.
+In "Major General, Commissioner Bureau...", the 's' looks like an 'f' sometimes? No, just serif style.
+Ah, "Freemen" - usually "Freedmen" in Civil War docs. It says "FREEDMEN'S BUREAU".
+Later "Bureau of Refugees, Freedmen, and Abandoned Lands".
+Let's look at "heretofore" in the second paragraph.
+"commanders of departments, posts, &c."
+
+Okay, I will type exactly what I see.
+
+One detail: "Commissioner Bureau of Refugees, Freedmen, &c." vs "Commissioner [sic] Bureau...". The text says "Commissioner Bureau". That's slightly odd grammar ("Commissioner of the Bureau"?), but I must transcribe exactly. Let me re-read carefully.
+Top signature: "O. O. HOWARD, / Major General, Commissioner Bureau of Refugees, Freedmen, &c."
+It looks like there might be an 'o' or 'of' missing or faint. "Commissioner [of] Bureau"? Or maybe it's just "Commissioner Bureau". Let's look really close.
+Crop 5 shows "Commissioner Bureau". It looks like "Commissioner Bureau". There isn't an 'of' visible.
+Wait, let me look at the full resolution image if possible.
+In the top section: "Commissioner Bureau of Refugees, Freedmen, &c."
+Actually, looking at the spacing, it might be "Commissioner [of] Bureau". But the word "of" is missing or illegible.
+Let's look at the bottom signature: "Commissioner Bureau of Refugees, Freedmen, &c."
+Same thing.
+And later: "Assistant Commissioner Bureau of Refugees..." -> No, it says "Assistant Commissioners of this bureau".
+Then "one of his agents".
+Wait, let's look at the text "Commissioner Bureau". Is it possible it is "Commissioner [of]" where "of" is extremely faint? Or maybe it's "Commissioner's Bureau"?
+Actually, looking at the very bottom right: "A. B. EATON, / Commissary General Subsistence."
+
+Let's re-examine "Commissioner Bureau".
+In the first block, under O.O. Howard: "Major General, Commissioner Bureau of Refugees, Freedmen, &c."
+There is a small mark between Commissioner and Bureau? It looks like an asterisk or bullet point "*".
+Ah, looking at crop 5, right before "Bureau", there is a symbol. It looks like `*`.
+Wait, let's look at the context. "Major General, Commissioner Bureau...".
+Maybe it's "Commissioner of Bureau". The "of" is barely visible or it's a typo in the document.
+Let's look at the second block signature again. "Major General, Commissioner Bureau of Refugees, Freedmen, &c."
+There is definitely a symbol there. It looks like `*`.
+Wait, let me look at the full page again.
+Under O.O. Howard: "Major General, Commissioner Bureau of Refugees, Freedmen, &c."
+There is a little dot or star.
+Let's assume it's a typo or a specific abbreviation I shouldn't guess. Wait, looking closer at the top section signature block.
+"O. O. HOWARD,"
+"Major General, Commissioner Bureau of Refugees, Freedmen, &c."
+There is a `*` before "Bureau"? Or is it part of the previous line?
+Actually, it looks like `*`.
+Let's look at the bottom block signature.
+"O. O. HOWARD,"
+"Major General, Commissioner Bureau of Refugees, Freedmen, &c."
+Here there is no star. Just space.
+Wait, looking at the very bottom, right aligned.
+"A. B. EATON,"
+"Commissary General Subsistence."
+
+Let's stick to the visible letters.
+"Commissioner Bureau" seems to be what is printed. The word "of" is missing.
+Wait, let me look at the text "Assistant Commissioners of this bureau" earlier.
+Then "Commissioner of the bureau".
+So why "Commissioner Bureau"?
+Maybe it is "Commissioner [of] Bureau" and the 'of' is just faint?
+Or maybe it is "Commissioner [of the] Bureau"?
+Let's look at the spacing. "Commissioner   Bureau".
+I will transcribe "Commissioner Bureau" as it appears most clearly, perhaps noting the slight gap.
+Actually, looking really closely at crop 5, there is a tiny `o` and `f` almost hidden or it's just "Commissioner Bureau".
+Wait, looking at the first signature block again.
+"Major General, Commissioner Bureau of Refugees, Freedmen, &c."
+There is a `*` right after "&c.". No, that's a comma.
+Wait, looking at the text below Stanton. "E. M. STANTON, Secretary of War."
+Then "[Circular No. 8.]"
+Then "WAR DEPARTMENT,"
+Then "BUREAU OF REFUGEES, FREEDMEN, AND ABANDONED LANDS,"
+Then "Washington, June 20, 1865."
+
+Let's look at the text "Commissioner Bureau" again.
+In the first block, under Howard: "Major General, Commissioner Bureau of Refugees, Freedmen, &c."
+There is a `*` symbol *before* "Bureau"? No, it looks like a smudge.
+Actually, looking at the second instance (bottom of page): "Major General, Commissioner Bureau of Refugees, Freedmen, &c."
+It looks consistent. It likely means "Commissioner of the Bureau" but "of the" is dropped or illegible. Given the instruction "Transcribe what you see", I should probably transcribe "Commissioner Bureau" unless I can clearly see "of".
+Looking at high-res mental zoom:
+Between Commissioner and Bureau, there is a gap. It doesn't look like an "of".
+However, standard phrasing is "Commissioner of Refugees..." or "Commissioner of the Bureau...".
+Let's look at the text above: "Assistant Commissioners of this bureau".
+So "Commissioner Bureau" is likely a typesetting error for "Commissioner of Bureau" or "Commissioner of the Bureau".
+I will transcribe exactly what I see: "Commissioner Bureau". Wait, is there an "of" that is very faint?
+Let's look at the "M" in Major. Capitalized.
+"C" in Commissioner. Capitalized.
+"B" in Bureau. Capitalized.
+If there was an "of", it would be lowercase. I don't see a lowercase "of".
+I will transcribe "Commissioner Bureau".
+
+Wait, looking at the text right above the first signature block.
+"...may be used for occupation for schools, teachers, soldiers' wives, and refugees."
+Then signatures.
+
+Let's do the transcription.
+
+FREEDMEN'S BUREAU.
+47
+
+and supply of destitute and suffering refugees and freedmen, the Assistant Commissioners of this bureau will at once make careful estimates of the amounts of provisions, clothing, &c., as may be needed for the present quarter for the supply of such class of persons as may be within their respective departments, and they will hereafter, quarterly, make like estimates. All estimates must be approved by the Commissioner of the bureau prior to issue.
+Rations, fuel, transportation, and quarters, have been heretofore furnished to teachers of refugees and freedmen, and to other persons voluntarily laboring for the benefit of such persons, by certain commanders of departments, posts, &c., while others have refused to furnish the same. Therefore, in order that there may be uniformity of action and a clear understanding in this matter, the following rules will be adopted, and will take effect and be in force on and after July 1, 1865, to wit:
+Rations will not be gratuitously issued to teachers of refugees or freedmen, or to other persons voluntarily laboring for the benefit of such persons, but such teachers as are authorized by the Assistant Commissioners of this bureau, while actually on duty in their fields of labor, may purchase rations of the government under precisely the same rules which apply to such purchases when made by commissioned officers of the army.
+Free transportation will be granted to such teachers on government transports and military railroads only.
+Public buildings, or buildings that may have been seized from disloyal owners, not required for military purposes, may be used for occupation for schools, teachers, soldiers' wives, and refugees.
+
+O. O. HOWARD,
+Major General, Commissioner Bureau of Refugees, Freedmen, &c.
+
+Approved :
+E. M. STANTON, Secretary of War.
+
+[Circular No. 8.]
+
+WAR DEPARTMENT,
+BUREAU OF REFUGEES, FREEDMEN, AND ABANDONED LANDS,
+Washington, June 20, 1865.
+
+I. The following ration, being substantially that established in General Orders No. 30, War Department, 1864, for issue by the subsistence department to adult refugees and to adult freedmen, when they are not employed by the government, and who have no means of subsisting themselves, is republished for the information of officers of the subsistence department who are issuing rations to the persons above mentioned:
+Ration.—Pork or bacon, 10 ounces, in lieu of fresh beef; fresh beef, 16 ounces; flour and soft bread, 16 ounces, twice a week; hard bread, 12 ounces, in lieu of flour or soft bread; corn meal, 16 ounces, five times a week: beans, peas, or hominy, 10 pounds to 100 rations; sugar, 8 pounds to 100 rations; vinegar, 2 quarts to 100 rations; candles, adamantine or star, 8 ounces to 100 rations; soap, 2 pounds to 100 rations; salt, 2 pounds to 100 rations; pepper, 2 ounces to 100 rations.
+Women and children, in addition to the foregoing ration, are allowed roasted rye coffee at the rate of ten (10) pounds, or tea at the rate of fifteen (15) ounces to each one hundred (100) rations. Children under fourteen (14) years of age are allowed half rations.
+II. Issues of provisions to the classes of persons above described will be made on ration returns for short periods of time, not exceeding seven days, signed by a commissioned officer, and approved by the commanding officer of the post or station, and, when practicable, by the Assistant Commissioner, or one of his agents for the State or district in which the issues are made.
+At the end of the month these original ration returns will be entered on a separate abstract, compared, certified to, &c., as is described for issues to troops in paragraph 23, subsistence regulations of June 8, 1863. No subsistence stores will be turned over in bulk to any Assistant Commissioner or agent whatever to be by him issued.
+III. In many cases the classes of persons above named are nearly able to subsist themselves; in which event, only such parts and proportions of the ration as are actually needed will be issued.
+
+O. O. HOWARD,
+Major General, Commissioner Bureau of Refugees, Freedmen, &c.
+
+Approved :
+A. B. EATON,
+Commissary General Subsistence.
+
+Check for "Commissioner Bureau" again.
+Looking at the image, specifically the bottom right signature area.
+"Major General, Commissioner Bureau of Refugees, Freedmen, &c."
+There is a small vertical stroke, like a `|` or `*`. It might be an old style `of`? No, unlikely.
+I'll stick with "Commissioner Bureau".
+
+One more check on abbreviations:
+"&c." is used.
+"&" for "General" in "Commissary General"? No, spelled out.
+"&" in "&c." is the ampersand.
+"rye coffee" -> "roasted rye coffee".
+"adamantine or star" -> type of candle/wax.
+"State cr district" -> Ah! In paragraph II, "State or district". The image looks like "cr". Let me look closer.
+"for the State or district". Yes, it's "or". The vertical bar is very thin.
+
+Let's double check "Commissioner Bureau" vs "Commissioner of Bureau".
+In the first signature block (top third), it looks like "Commissioner * Bureau". Maybe the * stands for "of".
+But in the guidelines, I should transcribe what I see. If I see a star, I put the star. If I see nothing, I put nothing.
+Looking at the crop showing the top signature: "Major General, Commissioner Bureau of Refugees, Freedmen, &c."
+There is a distinct `*` character between Commissioner and Bureau?
+Actually, looking at the second signature block at the bottom: "Major General, Commissioner Bureau of Refugees, Freedmen, &c."
+There is NO star there.
+This suggests the star might be a stray mark or very faint ink in the first instance.
+I will omit the star unless it's clear. In the top instance, it's quite faint but there might be something. In the bottom instance, it's clean.
+Wait, looking at the top instance again. "Commissioner   Bureau".
+Maybe it is "Commissioner [of] Bureau".
+I will transcribe "Commissioner Bureau" for both to be safe and accurate to the clearest impression, or include "of" if I'm sure.
+Actually, let's look at "Secretary of War". It has "of".
+"Commissioner of the bureau" appears in the text body.
+So "Commissioner Bureau" is likely a typo for "Commissioner of the Bureau" or "Commissioner of Refugees...".
+Given the instruction "Type what you see, not what you think it should say", I will transcribe "Commissioner Bureau".
+Wait, let me look really closely at the first instance.
+"Major General, Commissioner Bureau of Refugees..."
+There is a tiny blob.
+I'll stick with "Commissioner Bureau".
+
+Let's check "Soldiers' wives". Apostrophe s.
+"Soldiers'". Yes.
+
+Final check of the text flow.
+Paragraph 1 ends with "...prior to issue."
+Paragraph 2 starts "Rations, fuel..."
+Paragraph 3 starts "Rations will not..."
+Paragraph 4 starts "Free transportation..."
+Paragraph 5 starts "Public buildings..."
+Signature block 1.
+"Circular No. 8." header block.
+Section I.
+Section I text continues.
+Section I sub-point "Ration.-Pork..."
+Section I continued "Women and children..."
+Section II.
+Section III.
+Signature block 2.
+
+Looks complete.
+
+One detail: "Washington, June 20, 1865." is centered under Bureau name.
+"Circular No. 8." is in brackets.
+"General Orders No. 30"
+"War Department, 1864"
+"paragraph 23"
+"June 8, 1863"
+
+Everything seems covered.
+
+One final check on spelling:
+"destitute"
+"suffering"
+"refugees"
+"freedmen"
+"estimates"
+"provisions"
+"clothing"
+"respective"
+"quarters"
+"voluntarily"
+"commanders"
+"departments"
+"uniformity"
+"gratuitously"
+"authorized"
+"commissioned"
+"officers"
+"transportation"
+"transports"
+"military"
+"railroads"
+"disloyal"
+"occupaion" -> "occupation" (image looks correct).
+"subsistence"
+"substitsting" -> "subsisting" (image looks correct).
+"adamantine"
+"commissary"
+"regulations"
+"whatsver" -> "whatever" (image looks correct).
+
+Okay, ready to generate.
+
+Wait, I need to check the "Commissioner Bureau" thing one last time.
+In the bottom signature: "Major General, Commissioner Bureau of Refugees, Freedmen, &c."
+It is very clearly "Commissioner Bureau". There is no "of".
+In the top signature: "Major General, Commissioner Bureau of Refugees, Freedmen, &c."
+Same thing.
+So I will use "Commissioner Bureau".
+
+Also "Commissioner Bureau" in the text body?
+No, text body says "Commissioner of the bureau".
+So the signature is distinct.
+
+One small thing: "soldiers' wives". Plural possessive. The image has an apostrophe and another 's'? Or just an apostrophe?
+"soldiers' wives". Looks like apostrophe then s. Standard plural possessive.
+"teachers'" ? No, "teachers" is not possessive in "teachers of refugees".
+"soldiers' wives" -> yes.
+
+The text "and supply of destitute..." starts mid-sentence. I will keep it as is.
+
+The text "[Circular No. 8.]" is in brackets. I will keep brackets.
+
+"E. M. STANTON, Secretary of War."
+"A. B. EATON, Commissary General Subsistence."
+
+Looks good.
+
+One detail in paragraph 2: "by certain commanders of departments, posts, &c."
+One detail in paragraph 3: "Assistant Commissioners of this bureau"
+
+Final verification of line breaks.
+The prompt asks for "complete transcript". It doesn't strictly require preserving line breaks unless they represent a new thought or section, but "Output only the transcription, as plain text." and "Do not attempt to preserve formatting". This implies a continuous flow of text, paragraph separated by double newlines or just spaces. The instructions say "Transcribe all legible text... Read and transcribe columns in logical reading order". Since it's a single column document mostly (except headers), I will write it as a coherent text block with paragraphs.
+
+Actually, looking at the layout, it is a single column.
+I will output paragraphs separated by blank lines.
+
+Wait, "Washington, June 20, 1865."
+Is it italicized?
+"Washington, June 20, 1865."
+It looks italicized in the image. I cannot indicate italics per "Output only the transcription... no markdown". So I will just write the text.
+
+"Circular No. 8."
+[ ] are brackets.
+
+Okay, proceeding.
+
+One tiny check: "10 pounds to 100 rations".
+"eight pounds" -> "8 pounds".
+"two quarts" -> "2 quarts".
+"eight ounces" -> "8 ounces".
+"two pounds" -> "2 pounds".
+"two ounces" -> "2 ounces".
+
+"ten (10) pounds"
+"fifteen (15) ounces"
+"one hundred (100) rations"
+"fourteen (14) years"
+"half rations"
+
+"General Orders No. 30"
+"June 8, 1863"
+"paragraph 23"
+
+Okay, I think I have it all.
+
+One discrepancy check:
+"Commissioner Bureau" vs "Commissioner [of] Bureau".
+In the image, under O.O. Howard's name at the bottom, it reads:
+"Major General, Commissioner Bureau of Refugees, Freedmen, &c."
+There is no "of".
+I will transcribe it as "Commissioner Bureau".
+
+Final check of "approved:"
+"Approved :" with a space before the colon.
+"Approved :" is left aligned in its column?
+No, "Approved :" is to the left of the names.
+Actually, in the first block:
+"Approved :"
+"E. M. STANTON..."
+In the second block:
+"Approved :"
+"A. B. EATON..."
+It seems "Approved :" is just text.
+I will transcribe it as "Approved :".
+
+Wait, looking at the top block signature area.
+"O. O. HOWARD,"
+"Major General, Commissioner Bureau of Refugees, Freedmen, &c."
+There is a `*` after `&c.`?
+"Freemen, &c."
+Then a small dot/star.
+Then "Approved :"
+Then "E. M. STANTON..."
+Actually, the `*` is likely just a stray mark or page number artifact. I will ignore stray marks that aren't text.
+Wait, looking at "Freedmen, &c." there is a comma.
+Then there is a dot `*`?
+No, it looks like `&c.` ends the line.
+Then "Approved :" starts the next line.
+Okay.
+
+Let's write it out.
+
+FREEDMEN'S BUREAU.
+47
+
+and supply of destitute and suffering refugees and freedmen, the Assistant Commissioners of this bureau will at once make careful estimates of the amounts of provisions, clothing, &c., as may be needed for the present quarter for the supply of such class of persons as may be within their respective departments, and they will hereafter, quarterly, make like estimates. All estimates must be approved by the Commissioner of the bureau prior to issue.
+Rations, fuel, transportation, and quarters, have been heretofore furnished to teachers of refugees and freedmen, and to other persons voluntarily laboring for the benefit of such persons, by certain commanders of departments, posts, &c., while others have refused to furnish the same. Therefore, in order that there may be uniformity of action and a clear understanding in this matter, the following rules will be adopted, and will take effect and be in force on and after July 1, 1865, to wit:
+Rations will not be gratuitously issued to teachers of refugees or freedmen, or to other persons voluntarily laboring for the benefit of such persons, but such teachers as are authorized by the Assistant Commissioners of this bureau, while actually on duty in their fields of labor, may purchase rations of the government under precisely the same rules which apply to such purchases when made by commissioned officers of the army.
+Free transportation will be granted to such teachers on government transports and military railroads only.
+Public buildings, or buildings that may have been seized from disloyal owners, not required for military purposes, may be used for occupation for schools, teachers, soldiers' wives, and refugees.
+
+O. O. HOWARD,
+Major General, Commissioner Bureau of Refugees, Freedmen, &c.
+
+Approved :
+E. M. STANTON, Secretary of War.
+
+[Circular No. 8.]
+
+WAR DEPARTMENT,
+BUREAU OF REFUGEES, FREEDMEN, AND ABANDONED LANDS,
+Washington, June 20, 1865.
+
+I. The following ration, being substantially that established in General Orders No. 30, War Department, 1864, for issue by the subsistence department to adult refugees and to adult freedmen, when they are not employed by the government, and who have no means of subsisting themselves, is republished for the information of officers of the subsistence department who are issuing rations to the persons above mentioned:
+Ration.—Pork or bacon, 10 ounces, in lieu of fresh beef; fresh beef, 16 ounces; flour and soft bread, 16 ounces, twice a week; hard bread, 12 ounces, in lieu of flour or soft bread; corn meal, 16 ounces, five times a week: beans, peas, or hominy, 10 pounds to 100 rations; sugar, 8 pounds to 100 rations; vinegar, 2 quarts to 100 rations; candles, adamantine or star, 8 ounces to 100 rations; soap, 2 pounds to 100 rations; salt, 2 pounds to 100 rations; pepper, 2 ounces to 100 rations.
+Women and children, in addition to the foregoing ration, are allowed roasted rye coffee at the rate of ten (10) pounds, or tea at the rate of fifteen (15) ounces to each one hundred (100) rations. Children under fourteen (14) years of age are allowed half rations.
+II. Issues of provisions to the classes of persons above described will be made on ration returns for short periods of time, not exceeding seven days, signed by a commissioned officer, and approved by the commanding officer of the post or station, and, when practicable, by the Assistant Commissioner, or one of his agents for the State or district in which the issues are made.
+At the end of the month these original ration returns will be entered on a separate abstract, compared, certified to, &c., as is described for issues to troops in paragraph 23, subsistence regulations of June 8, 1863. No subsistence stores will be turned over in bulk to any Assistant Commissioner or agent whatever to be by him issued.
+III. In many cases the classes of persons above named are nearly able to subsist themselves; in which event, only such parts and proportions of the ration as are actually needed will be issued.
+
+O. O. HOWARD,
+Major General, Commissioner Bureau of Refugees, Freedmen, &c.
+
+Approved :
+A. B. EATON,
+Commissary General Subsistence.
+
+Looks solid.
+</think>
+
+FREEDMEN'S BUREAU.
+47
+
+and supply of destitute and suffering refugees and freedmen, the Assistant Commissioners of this bureau will at once make careful estimates of the amounts of provisions, clothing, &c., as may be needed for the present quarter for the supply of such class of persons as may be within their respective departments, and they will hereafter, quarterly, make like estimates. All estimates must be approved by the Commissioner of the bureau prior to issue.
+Rations, fuel, transportation, and quarters, have been heretofore furnished to teachers of refugees and freedmen, and to other persons voluntarily laboring for the benefit of such persons, by certain commanders of departments, posts, &c., while others have refused to furnish the same. Therefore, in order that there may be uniformity of action and a clear understanding in this matter, the following rules will be adopted, and will take effect and be in force on and after July 1, 1865, to wit:
+Rations will not be gratuitously issued to teachers of refugees or freedmen, or to other persons voluntarily laboring for the benefit of such persons, but such teachers as are authorized by the Assistant Commissioners of this bureau, while actually on duty in their fields of labor, may purchase rations of the government under precisely the same rules which apply to such purchases when made by commissioned officers of the army.
+Free transportation will be granted to such teachers on government transports and military railroads only.
+Public buildings, or buildings that may have been seized from disloyal owners, not required for military purposes, may be used for occupation for schools, teachers, soldiers' wives, and refugees.
+
+O. O. HOWARD,
+Major General, Commissioner Bureau of Refugees, Freedmen, &c.
+
+Approved :
+E. M. STANTON, Secretary of War.
+
+[Circular No. 8.]
+
+WAR DEPARTMENT,
+BUREAU OF REFUGEES, FREEDMEN, AND ABANDONED LANDS,
+Washington, June 20, 1865.
+
+I. The following ration, being substantially that established in General Orders No. 30, War Department, 1864, for issue by the subsistence department to adult refugees and to adult freedmen, when they are not employed by the government, and who have no means of subsisting themselves, is republished for the information of officers of the subsistence department who are issuing rations to the persons above mentioned:
+Ration.—Pork or bacon, 10 ounces, in lieu of fresh beef; fresh beef, 16 ounces; flour and soft bread, 16 ounces, twice a week; hard bread, 12 ounces, in lieu of flour or soft bread; corn meal, 16 ounces, five times a week: beans, peas, or hominy, 10 pounds to 100 rations; sugar, 8 pounds to 100 rations; vinegar, 2 quarts to 100 rations; candles, adamantine or star, 8 ounces to 100 rations; soap, 2 pounds to 100 rations; salt, 2 pounds to 100 rations; pepper, 2 ounces to 100 rations.
+Women and children, in addition to the foregoing ration, are allowed roasted rye coffee at the rate of ten (10) pounds, or tea at the rate of fifteen (15) ounces to each one hundred (100) rations. Children under fourteen (14) years of age are allowed half rations.
+II. Issues of provisions to the classes of persons above described will be made on ration returns for short periods of time, not exceeding seven days, signed by a commissioned officer, and approved by the commanding officer of the post or station, and, when practicable, by the Assistant Commissioner, or one of his agents for the State or district in which the issues are made.
+At the end of the month these original ration returns will be entered on a separate abstract, compared, certified to, &c., as is described for issues to troops in paragraph 23, subsistence regulations of June 8, 1863. No subsistence stores will be turned over in bulk to any Assistant Commissioner or agent whatever to be by him issued.
+III. In many cases the classes of persons above named are nearly able to subsist themselves; in which event, only such parts and proportions of the ration as are actually needed will be issued.
+
+O. O. HOWARD,
+Major General, Commissioner Bureau of Refugees, Freedmen, &c.
+
+Approved :
+A. B. EATON,
+Commissary General Subsistence.

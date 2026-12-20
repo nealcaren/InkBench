@@ -1,0 +1,220 @@
+The user wants a transcription of the text in the provided image.
+The image shows a blank military form, specifically "MUSTER ROLL" and "PAY ROLL" forms for the United States Army, dated around 1860s (indicated by "186—").
+
+**Steps:**
+1.  **Identify the header text.**
+    *   Center top: "( FORM No. 13. )"
+    *   Left side: "MUSTER ROLL of Captain ___________, Company (____.) of the ___ Regiment of __________, United States Army, (Colonel __________,) from the ___ day of ____-, 186-., when last mustered, to the ____ day of ____-, 186-."
+    *   Right side: "PAY ROLL of the Company from the ____ day of ____-, 186-., when last paid, to the ____ day of ____-, 186-."
+
+2.  **Transcribe the column headers in the left section (Muster Roll).**
+    *   Column 1: "No."
+    *   Column 2: "NAMES. Present and absent. (Privates in alphabetical order.)"
+    *   Column 3: "RANK."
+    *   Section "JOINED FOR SERVICE AND ENROLLED AT GENERAL RENDEZVOUS. Commencement of first payment by time."
+        *   Sub-columns: "When.", "Where.", "By whom.", "Period."
+    *   Section "MUSTERED INTO SERVICE."
+        *   Sub-columns: "When.", "Where.", "By whom."
+    *   Section "LAST PAID. (See note 6.)"
+        *   Sub-columns: "By Paymaster.", "To what time."
+    *   Column: "NAMES. Present."
+    *   Column: "NOTES." containing instructions numbered 1 and 2. This is a block of small text. I need to read it carefully.
+        *   Text: "1. All officers and soldiers are to be taken up on the rolls, so soon as assigned to the company by competent authority, whether they have yet joined, or not; and to be dropped, when similarly transferred from it. 2. Under the head of REMARKS, the date when any assignment takes effect, the No., date, &c., of order therefore; the date of any officer or soldier's joining, whether originally or from any absence; the date of an officer's assuming, or being relieved, from any command, or special duty; the description of any special extra, or daily duty, on which officers or soldiers may be; all changes of rank, by promotion, appointment, or reduction, with date of same, and No., date, &c., of order; all authorized stoppages, fines, sentences, with No., date, &c., of order; in case of absence, the nature and commencement of, No., date, &c., of order, and period assigned for same; (to be repeated on every roll, while it lasts;) if wounded in battle, or injured on duty—if sick, or confined, a remark to that effect, &c., &c., must be carefully stated opposite to the name of the person concerned, with everything else necessary, either to account fully for every individual of the company, to guide the paymaster, or insure justice to the soldier and to the United States. REMARKS."
+
+3.  **Transcribe the column headers in the right section (Pay Roll).**
+    *   Headers run vertically:
+        *   "Mos. Period paid for." (Months)
+        *   "Days."
+        *   "Pay per month." ("Dolla.")
+        *   "Amount of pay." ("Dolla.", "Cts.")
+        *   "Retain'd pay." ("Dolla.", "Cts.")
+        *   "Clothing." ("Dolla.", "Cts.")
+        *   "Subsistence." ("Dolla.", "Cts.")
+        *   "Forage." ("Dolla.", "Cts.")
+        *   "40 cents per day, use of horse and horse equipments." ("Dolla.", "Cts.")
+        *   "Total amount due." ("Dolla.", "Cts.")
+        *   "Amount of stoppages." ("Dolla.", "Cts.")
+        *   "Balance paid." ("Dolla.", "Cts.")
+        *   "RECEIVED PAYMENT OR—"
+        *   "WITNESS."
+
+**Detailed Reading of Notes Section:**
+"1. All officers and soldiers are to be taken up on the rolls, so soon as assigned to the company by competent authority, whether they have yet joined, or not; and to be dropped, when similarly transferred from it. 2. Under the head of REMARKS, the date when any assignment takes effect, the No., date, &c., of order therefore; the date of any officer or soldier's joining, whether originally or from any absence; the date of an officer's assuming, or being relieved, from any command, or special duty; the description of any special extra, or daily duty, on which officers or soldiers may be; all changes of rank, by promotion, appointment, or reduction, with date of same, and No., date, &c., of order; all authorized stoppages, fines, sentences, with No., date, &c., of order; in case of absence, the nature and commencement of, No., date, &c., of order, and period assigned for same; (to be repeated on every roll, while it lasts;) if wounded in battle, or injured on duty—if sick, or confined, a remark to that effect, &c., &c., must be carefully stated opposite to the name of the person concerned, with everything else necessary, either to account fully for every individual of the company, to guide the paymaster, or insure justice to the soldier and to the United States."
+
+Let's double check the vertical headers on the right.
+"Mos."
+"Period paid for."
+"Days."
+"Pay per month."
+"Dolla."
+"Dolla."
+"Cts."
+"Dolla."
+"Cts."
+"Dolla."
+"Cts."
+"Dolla."
+"Cts."
+"Dolla."
+"Cts."
+"Dolla."
+"Cts."
+"Dolla."
+"Cts."
+"Dolla."
+"Cts."
+"Total amount due."
+"Dolla."
+"Cts."
+"Dolla."
+"Cts."
+"Dolla."
+"Cts."
+"Dolla."
+"Cts."
+"RECEIVED PAYMENT OR—"
+"WITNESS."
+
+Okay, let's assemble the full text. I will follow the reading order from left to right, top to bottom.
+
+Left Header:
+(Muster Roll info)
+(Header columns)
+(Vertical lines separating columns - just transcribe text inside)
+
+Right Header:
+(Pay Roll info)
+(Vertical columns headers)
+
+Middle Block Text: The notes.
+
+Let's re-read the middle block text very carefully.
+"1. All officers and soldiers are to be taken up on the rolls, so soon as assigned to the company by competent authority, whether they have yet joined, or not; and to be dropped, when similarly transferred from it.
+2. Under the head of REMARKS, the date when any assignment takes effect, the No., date, &c., of order therefore; the date of any officer or soldier's joining, whether originally or from any absence; the date of an officer's assuming, or being relieved, from any command, or special duty; the description of any special extra, or daily duty, on which officers or soldiers may be; all changes of rank, by promotion, appointment, or reduction, with date of same, and No., date, &c., of order; all authorized stoppages, fines, sentences, with No., date, &c., of order; in case of absence, the nature and commencement of, No., date, &c., of order, and period assigned for same; (to be repeated on every roll, while it lasts;) if wounded in battle, or injured on duty—if sick, or confined, a remark to that effect, &c., &c., must be carefully stated opposite to the name of the person concerned, with everything else necessary, either to account fully for every individual of the company, to guide the paymaster, or insure justice to the soldier and to the United States. REMARKS."
+
+Looks correct. Now the Pay Roll headers on the right side. They are printed sideways (rotated 90 degrees clockwise).
+Reading from left to right (which corresponds to top to bottom in physical space for these headers):
+Mos.
+Period paid for.
+Days.
+Pay per month.
+Dolla.
+Dolla.
+Cts.
+Dolla.
+Cts.
+Dolla.
+Cts.
+Clothing.
+Dolla.
+Cts.
+Subsistence.
+Dolla.
+Cts.
+Forage.
+Dolla.
+Cts.
+40 cents per day, use of horse and horse equipments.
+Dolla.
+Cts.
+Total amount due.
+Dolla.
+Cts.
+Amount of stoppages.
+Dolla.
+Cts.
+Balance paid.
+Dolla.
+Cts.
+RECEIVED PAYMENT OR—
+WITNESS.
+
+Wait, looking closer at "40 cents per day...". Yes, that's the label.
+Also checking the spacing.
+Between "Pay Roll of the Company..." line and the table.
+
+Final check of the left section structure.
+"MUSTER ROLL of Captain ____, Company (__) of the ___ Regiment of ____, United States Army, (Colonel ____),) from the ___ day of ____-, 186-., when last mustered, to the ___ day of ____-, 186-."
+
+Column headers under MUSTER ROLL:
+No.
+NAMES. Present and absent. (Privates in alphabetical order.)
+RANK.
+
+JOINED FOR SERVICE AND ENROLLED AT GENERAL RENDEZVOUS. Commencement of first payment by time.
+When. Where. By whom. Period.
+
+MUSTERED INTO SERVICE.
+When. Where. By whom.
+
+LAST PAID. (See note 6.)
+By Paymaster. To what time.
+
+NAMES. Present.
+
+Then the NOTES box.
+Then REMARKS at the bottom of the notes area.
+
+Now I will generate the plain text output.
+</think>
+
+(FORM No. 13.)
+
+MUSTER ROLL of Captain _________, Company (_____) of the _______ Regiment of _______, United States Army, (Colonel __________,) from the _______ day of ______, 186–., when last mustered, to the _______ day of ______, 186–.
+*Note: [?] is illegible*
+
+PAY ROLL of the Company from the — day of ——, 186–, when last paid, to the — day of ——, 186—.
+
+No.
+NAMES.
+Present and absent.
+(Privates in alphabetical order.)
+RANK.
+JOINED FOR SERVICE AND ENROLLED AT GENERAL RENDEZVOUS.
+Commencement of first payment by time.
+When. Where. By whom. Period.
+MUSTERED INTO SERVICE.
+When. Where. By whom.
+LAST PAID. (See note 6.)
+By Paymaster. To what time.
+NAMES.
+Present.
+NOTES.
+1. All officers and soldiers are to be taken up on the rolls, so soon as assigned to the company by competent authority, whether they have yet joined, or not; and to be dropped, when similarly transferred from it.
+2. Under the head of REMARKS, the date when any assignment takes effect, the No., date, &c., of order therefore; the date of any officer or soldier’s joining, whether originally or from any absence; the date of an officer’s assuming, or being relieved, from any command, or special duty; the description of any special extra, or daily duty, on which officers or soldiers may be; all changes of rank, by promotion, appointment, or reduction, with date of same, and No., date, &c., of order; all authorized stoppages, fines, sentences, with No., date, &c., of order; in case of absence, the nature and commencement of, No., date, &c., of order, and period assigned for same; (to be repeated on every roll, while it lasts;) if wounded in battle, or injured on duty—if sick, or confined, a remark to that effect, &c., &c., must be carefully stated opposite to the name of the person concerned, with everything else necessary, either to account fully for every individual of the company, to guide the paymaster, or insure justice to the soldier and to the United States.
+REMARKS.
+
+Mos.
+Period paid for.
+Days.
+Pay per month.
+Dolla.
+Dolla.
+Cts.
+Dolla.
+Cts.
+Dolla.
+Cts.
+Clothing.
+Dolla.
+Cts.
+Subsistence.
+Dolla.
+Cts.
+Forage.
+Dolla.
+Cts.
+40 cents per day, use of horse and horse equipments.
+Dolla.
+Cts.
+Total amount due.
+Dolla.
+Cts.
+Amount of stoppages.
+Dolla.
+Cts.
+Balance paid.
+Dolla.
+Cts.
+RECEIVED PAYMENT OR—
+WITNESS.

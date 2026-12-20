@@ -1,0 +1,1103 @@
+The user wants a transcription of the text in the provided image.
+The image is a scanned page from a book, specifically a record book listing soldiers interred in a cemetery.
+The orientation is sideways. The top of the page (from the perspective of reading) is on the right side of the image.
+
+**Text Layout Analysis:**
+- Page number: 28 at the top left (relative to the page orientation).
+- Main Header: "UNION SOLDIERS INTERRED IN" centered at the top.
+- Sub-header/Title: "BEAUFORT NATIONAL CEMETERY, SOUTH CAROLINA—Continued." running vertically along the left edge (relative to page orientation). Wait, let's look closer. Actually, the title "BEAUFORT NATIONAL CEMETERY, SOUTH CAROLINA—Continued." runs down the left margin, parallel to the columns. This suggests the image might be rotated or the layout is vertical. Let's re-orient.
+- Looking at the columns:
+    - No.
+    - Name.
+    - Rank.
+    - Co.
+    - Regiment.
+    - Date of death.
+    - Sec.
+    - Grave.
+    - Remarks.
+
+- The text runs horizontally across the page if I rotate it mentally. The headers are at the top of this section.
+- Let's read row by row.
+- The headers are: No., Name., Rank., Co., Regiment., Date of death., Sec., Grave., Remarks.
+- There are dotted lines connecting the values in each column.
+
+**Row-by-Row Transcription Plan:**
+1.  **761 Cotton, H.** Private... E... 9th Maine volunteers........... 12
+2.  **762 Calvey, G** do..... C... 115th New York volunteers... 40
+3.  **763 Cassidy, G** do..... D... 115th New York volunteers... 47
+4.  **764 Crandall, Paul.** do..... G... 115th New York volunteers...
+5.  **765 Callamore, S. E.** Private... H... 8th Maine volunteers.... 116
+6.  **766 Clark, A** Corporal... D... 115th New York volunteers... 53
+7.  **767 Clapson, Charles** Seaman... A... 115th New York volunteers... 34
+8.  **768 Chatham, J** Private... . U. S. steamer Pawnee. 6 85
+9.  **769 Cramer, C** Sergeant... F... 98th New York volunteers... 22
+10. **770 Chapman, W. H.** Private... B... 23d Massachusetts vols. 54
+11. **771 Cramer, F** ....... D... 176th Pennsylvania vols... 42
+12. **772 Cantin, Aug** ....... I ... — New York engineers.... 90
+13. **773 Cronk, T** ....... A... — New York engineers.... 120
+14. **774 Cramer, J** Private... D... 76th Pennsylvania volunteers. 20
+15. **775 Colby, Daniel L.** do..... A... 3d New Hampshire vols... 47
+16. **776 Caban, William** do..... A... 3d New Hampshire vols... 46
+17. **777 Carter, David** 2d mate... B... 3d New Hampshire vols... 29
+18. **778 Cogan, John** do..... ..... Schooner Anna.......... 129
+19. **779 Cooper, Thomas F** Private... 6... 54th Massachusetts vols... 65
+20. **780 Curtis, John** Corporal... B... 55th Massachusetts vols... 21
+21. **781 Claybourne, Archy** Private... G... 55th Massachusetts vols... 37
+22. **782 Curtis, Franklin** do..... D... 55th Massachusetts vols... 8
+23. **783 Cratin, August** do..... B... 33d U. S. colored troops... 90
+24. **784 Campbell, Augustine** do..... C... 33d U. S. colored troops... 88
+25. **785 Camel, Frank** do..... H... 33d (1st S. C.) volunteers... 127
+26. **786 Campbell, York** do..... K... 33d (1st S. C.) volunteers... 117
+27. **787 Cowens, York** do..... B... 34th (2d S. C.) volunteers...
+28. **788 Canneda, William** do..... C... 34th U. S. colored troops... 102
+29. **789 Cooner, Henry** do..... I ... 128th U. S. colored troops... 127
+30. **790 Cannahan, Amos** do..... E... 128th U. S. colored troops... 120
+31. **791 Christopher, J** do..... B... 128th U. S. colored troops... 127
+32. **792 Coburn, Guy** do..... H... 128th U. S. colored troops... 180
+33. **793 Curtiss, John** do..... C... 104th U. S. colored troops... 180
+34. **794** wait, looking at the end...
+    - No, the last visible number is 795? Let's check carefully.
+    - Last line: 795 [cut off name] do...... B... 3d U. S. colored troops... 84
+
+Let's refine the transcription to match the visual layout exactly. The headers are vertical on the left? No, looking closely at the crop, the headers are:
+No. | Name. | Rank. | Co. | Regiment. | Date of death. | Sec. | Grave. | Remarks.
+
+Wait, the header "BEAUFORT NATIONAL CEMETERY, SOUTH CAROLINA—Continued." is running *sideways* along the left side. This confirms the image needs to be rotated mentally 90 degrees clockwise to be read normally. Or simply read top-to-bottom based on the headers which are actually oriented "top" relative to the text flow but here they are written along the edge.
+
+Let's re-read the headers based on standard table structure.
+Headers: No., Name., Rank., Co., Regiment., Date of death., Sec., Grave., Remarks.
+The text "BEAUFORT NATIONAL CEMETERY, SOUTH CAROLINA—Continued." is the title for the table.
+The main title "UNION SOLDIERS INTERRED IN" is above the table.
+The page number "28" is at the top left corner.
+
+Let's transcribe row by row.
+761 Cotton, H. Private....... E...... 9th Maine volunteers........... ........... ...... 20 12
+762 Calvey, G......... do........ C...... 115th New York volunteers....... ........... ...... 21 40
+763 Cassidy, G........ do........ D...... 115th New York volunteers....... ........... ...... 21 47
+764 Crandall, Paul.... do........ G...... 115th New York volunteers....... ........... ................................................
+765 Callamore, S. E.... Private.... H...... 8th Maine volunteers............ ........... ...... 19 116
+766 Clark, A........... Corporal.. D...... 115th New York volunteers....... ........... ...... 21 53
+767 Clapson, Charles... Seaman... A...... 115th New York volunteers....... ........... ...... 21 34
+768 Chatham, J......... Private... ...... U. S. steamer Pawnee. ........... ...... 6 85
+769 Cramer, C.......... Sergeant.. F...... 98th New York volunteers........ ........... ...... 35 22
+770 Chapman, W. H...... Private... B...... 23d Massachusetts vols.......... ........... ...... 15 54
+771 Cramer, F.......... ......... D...... 176th Pennsylvania vols......... ........... ...... 38 42
+772 Cantin, Aug........ ......... I...... — New York engineers............ ........... ...... 28 90
+773 Cronk, T........... ......... A...... — New York engineers............ ........... ...... 28 120
+774 Cramer, J.......... Private... D...... 76th Pennsylvania volunteers..... ........... ...... 38 20
+775 Colby, Daniel L.... do........ A...... 3d New Hampshire vols.......... ........... ...... 17 47
+776 Caban, William..... do........ A...... 3d New Hampshire vols.......... ........... ...... 17 46
+777 Carter, David....... 2d mate.. B...... 3d New Hampshire vols.......... ........... ...... 17 29
+778 Cogan, John........ do........ ..... Schooner Anna................ ........... ...... 6 129
+779 Cooper, Thomas F... Private... 6...... 54th Massachusetts vols......... ........... ...... 16 65
+780 Curtis, John........ Corporal. G...... 55th Massachusetts vols......... ........... ...... 15 21
+781 Claybourne, Archy.. Private... D...... 55th Massachusetts vols......... ........... ...... 15 37
+782 Curtis, Franklin... do........ B...... 55th Massachusetts vols......... ........... ...... 15 8
+783 Cratin, August..... do........ C...... 33d U. S. colored troops....... ........... ...... 30 90
+784 Campbell, Augustine.do........ H...... 33d U. S. colored troops....... ........... ...... 30 88
+785 Camel, Frank....... do........ K...... 33d (1st S. C.) volunteers...... ........... ...... 30 127
+786 Campbell, York..... do........ B...... 33d (1st S. C.) volunteers...... ........... ...... 30 117
+787 Cowens, York....... do........ C...... 34th (2d S. C.) volunteers...... ........... ................................................
+788 Canneda, William... do........ I...... 34th U. S. colored troops....... ........... ...... 29 102
+789 Cooner, Henry...... do........ E...... 128th U. S. colored troops...... ........... ...... 32 142
+790 Cannahan, Amos..... do........ B...... 128th U. S. colored troops...... ........... ...... 32 120
+791 Christopher, J...... do........ H...... 128th U. S. colored troops...... ........... ...... 32 127
+792 Coburn, Guy........ do........ C...... 128th U. S. colored troops...... ........... ...... 32 180
+793 Curtiss, John...... do........ B...... 3d U. S. colored troops........ ........... ...... 31 84
+Wait, looking at the very bottom right.
+Ah, row 794 and 795 are cut off or hard to see. Let's look closer at the bottom.
+Actually, row 793 is Curtiss, John. Wait.
+Let's recount.
+791 Cooner
+792 Cannahan
+793 Christopher
+794 Coburn
+795 Curtiss
+
+Let's look at the numbers in the first column.
+761 to 779 are clear.
+Then 780 to 795 are listed.
+Let's trace the last few rows carefully.
+789 Cooner, Henry
+790 Cannahan, Amos
+791 Christopher, J
+792 Coburn, Guy
+793 Curtiss, John
+Wait, let me re-examine the bottom right.
+Rows:
+788 Canneda, William Mazarini (looks like Mazarini)
+789 Cooner, Henry
+790 Cannahan, Amos
+791 Christopher, J
+792 Coburn, Guy
+793 Curtiss, John
+
+Actually, let's look at the full width again.
+Column 1: No.
+Column 2: Name.
+Column 3: Rank.
+Column 4: Co.
+Column 5: Regiment.
+Column 6: Date of death. (This column is almost empty/dotted lines only)
+Column 7: Sec.
+Column 8: Grave.
+Column 9: Remarks.
+
+Row 788: Canneda, William Mazarini. do. I. 128th U.S. colored troops. 102. 127? No wait.
+Let's look at row 788 carefully.
+Name: Canneda, William Mazarini
+Rank: do.
+Co: I
+Regt: 128th U. S. colored troops
+Sec: ? No, there are no dates listed. The "Date of death" column has dots.
+Sec: 32
+Grave: 142
+Remarks: (blank)
+
+Let's look at row 789.
+Name: Cooner, Henry
+Rank: do.
+Co: E
+Regt: 128th U. S. colored troops
+Sec: 32
+Grave: 120
+Remarks: (blank)
+
+Row 790.
+Name: Cannahan, Amos
+Rank: do.
+Co: B
+Regt: 128th U. S. colored troops
+Sec: 32
+Grave: 127
+Remarks: (blank)
+
+Row 791.
+Name: Christopher, J
+Rank: do.
+Co: H
+Regt: 128th U. S. colored troops
+Sec: 32
+Grave: 180
+Remarks: (blank)
+
+Row 792.
+Name: Coburn, Guy
+Rank: do.
+Co: C
+Regt: 104th U. S. colored troops
+Sec: 31
+Grave: 180
+Remarks: (blank)
+
+Row 793.
+Name: Curtiss, John
+Rank: do.
+Co: B
+Regt: 3d U. S. colored troops
+Sec: ?
+Grave: 84
+Remarks: (blank)
+Wait, is there a row 794?
+Looking at the very bottom right corner, "Curtiss, John" is followed by "...do.......", "B", "3d U. S. colored troops", then nothing else clearly visible except maybe a dot? No, wait.
+Let's look at the numbers next to Curtiss.
+Sec: 31
+Grave: 84
+So the row is complete.
+
+Is there a row below that?
+There seems to be another number cut off or just the end of the page.
+Let's re-read the bottom right block.
+789 Cooner, Henry... 128th U. S. colored troops... 32 ... 142 (wait, looks like 120? No, let me zoom in mentally).
+Actually, for Cooner, Henry: Sec 32, Grave 120? No, look at the column alignment.
+For Canneda: Sec 32, Grave 142.
+For Cooner: Sec 32, Grave 120.
+For Cannahan: Sec 32, Grave 127.
+For Christopher: Sec 32, Grave 180.
+For Coburn: Sec 31, Grave 180.
+For Curtiss: Sec 31, Grave 84.
+Wait, let's look at row 788 Canneda.
+It says: Canneda, William Mazarini ... I ... 128th U. S. colored troops ... 32 ... 142.
+Wait, where did 102 come from earlier?
+Ah, looking at row 788 again.
+788 Canneda, William ... do ... I ... 128th U. S. colored troops ... 32 ... 142.
+Where did I get 102?
+Let's look at row 787/Cowens.
+Cowens, York ... C ... 34th (2d S. C.) volunteers ... 102 ... 127?
+Ah, let's align the columns properly.
+
+Columns:
+1. No.
+2. Name.
+3. Rank.
+4. Co.
+5. Regiment.
+6. Date of death.
+7. Sec.
+8. Grave.
+9. Remarks.
+
+Let's go through the messy middle section carefully.
+783 Cratin, August ... do ... C ... 33d U. S. colored troops ... 30 ... 90
+784 Campbell, Augustine ... do ... H ... 33d U. S. colored troops ... 30 ... 88
+785 Camel, Frank ... do ... K ... 33d (1st S. C.) volunteers ... 30 ... 127
+786 Campbell, York ... do ... B ... 33d (1st S. C.) volunteers ... 30 ... 117
+787 Cowens, York ... do ... C ... 34th (2d S. C.) volunteers ... 30 ... (blank?) Wait, grave number?
+Ah, the previous entries had 30 for Section. This one has 30 too?
+Let's look at 787.
+Cowens, York ... do ... C ... 34th (2d S. C.) volunteers ... (dot) ... 102 ... 127
+Okay, so Section is blank or merged? No, let's look at the spacing.
+783: 30 90
+784: 30 88
+785: 30 127
+786: 30 117
+787: 30 102? No.
+Let's look at the line above Cowens.
+786 Campbell, York. End of line: 30 117.
+Next line: Cowens, York.
+Name: Cowens, York
+Rank: do
+Co: C? No, wait.
+Let's look at the "Co." column.
+783: C
+784: H (Wait, looking at 784 line, under H is the letter? No, under C is the line break).
+Let's restart the alignment for these tricky rows.
+
+Lines 783-795:
+783 Cratin, August ... do ... C ... 33d U. S. colored troops ... 30 ... 90
+784 Campbell, Augustine ... do ... H ... 33d U. S. colored troops ... 30 ... 88
+785 Camel, Frank ... do ... K ... 33d (1st S. C.) volunteers ... 30 ... 127
+786 Campbell, York ... do ... B ... 33d (1st S. C.) volunteers ... 30 ... 117
+787 Cowens, York ... do ... C ... 34th (2d S. C.) volunteers ... 102 ... 127? No, let's look at the numbers again.
+Wait, 787 line has "Cowens, York". Next to it "do". Next to it "C" (no, "C" is under Co column? No, "K" was under Co for row 785?).
+Let's look at the Co column for 785. It has "K".
+Let's look at the Co column for 786. It has "B".
+Let's look at the Co column for 787. It has "C"? Or "I"?
+Let's check the text "34th (2d S. C.) volunteers".
+Ah, look at row 788.
+788 Canneda, William Mazarini. do. I. 128th U. S. colored troops.
+Wait, look at row 787 again.
+"Cowens, York ... do ... C ... 34th (2d S. C.) volunteers ..."
+Wait, let's look at the "Sec" and "Grave" columns.
+Row 787 has "102" and "127"? No.
+Let's look at the numbers aligned with the names.
+Row 785 (Camel): 30 ... 127
+Row 786 (Campbell, York): 30 ... 117
+Row 787 (Cowens): C? No, the "Co" column has "I" or something.
+Let's re-read row 787 from the image.
+"787 Cowens, York .... do. ......... I ......... 34th U. S. colored troops...." Wait, that doesn't match the regiment text.
+Let's look at the block.
+Block:
+785 Camel, Frank ... do ... C ... 33d (1st S. C.) volunteers ... 30 ... 127
+786 Campbell, York ... do ... K ... 33d (1st S. C.) volunteers ... 30 ... 117
+Wait, the letters in Col 4 (Co.) are mixed up?
+785: C
+786: B
+787: 102? No.
+Let's try to decipher the text between the lines.
+
+Line 785: Camel, Frank ... do ... C ... 33d (1st S. C.) volunteers ... 30 ... 127
+Line 786: Campbell, York ... do ... B ... 33d (1st S. C.) volunteers ... 30 ... 117 -- WAIT. Look at the text.
+"34th (1st S. C.) volunteers" vs "33d".
+Let's look really closely at line 785.
+"33d (1st S. C.) volunteers"
+Let's look at line 786.
+"34th (2d S. C.) volunteers" -- Ah!
+Okay, so:
+785 Camel, Frank ... do ... C ... 33d (1st S. C.) volunteers ... 30 ... 127
+786 Campbell, York ... do ... B ... 33d (1st S. C.) volunteers ... 30 ... 117
+Wait, let me check the regiment text again.
+Line 785: "33d (1st S. C.) volunteers".
+Line 786: "34th (2d S. C.) volunteers"??
+Wait, let's look at the image again.
+Row 785 text: "33d (1st S. C.) volunteers".
+Row 786 text: "34th (1st S. C.) volunteers" -- wait, let's count the d's.
+Actually, looking at line 787 (Cowens).
+Name: Cowens, York
+Rank: do
+Co: C
+Regiment: 34th (2d S. C.) volunteers -- No, let's look at the alignment.
+Row 787: "Cowens, York .... do. ......... I ......... 34th U. S. colored troops...." NO.
+
+Let's restart the lower section scan entirely, very slowly.
+783 Cratin, August ... do ... C ... 33d U. S. colored troops ... 30 ... 90
+784 Campbell, Augustine ... do ... H ... 33d U. S. colored troops ... 30 ... 88
+785 Camel, Frank ... do ... K ... 33d (1st S. C.) volunteers ... 30 ... 127
+   Wait, look at the Co column for 785. It's a 'K' or 'H'? Looks like 'K'.
+   But 784 had 'H'. And 783 had 'C'.
+   Okay.
+   Regt: "33d (1st S. C.) volunteers".
+   Graved: 30 ... 127.
+   
+786 Campbell, York ... do ... B ... 33d (1st S. C.) volunteers ... 30 ... 117
+   Wait, looking at the text for 786. It says "34th (1st S. C.) volunteers"? No, "33d".
+   Let's look at the next line.
+   Row 787 Cowens, York. Co: C. Regt: 34th (2d S. C.) volunteers? No, "34th U. S. colored troops".
+   
+Let's try to map columns strictly.
+Col 1: No. (783-795)
+Col 2: Name.
+Col 3: Rank. (mostly "do")
+Col 4: Co. (letters C, H, K, B, C, B, I...)
+Col 5: Regiment.
+Col 6: Date of death. (dots)
+Col 7: Sec.
+Col 8: Grave.
+
+Row 783: Cratin, August ... do ... C ... 33d U. S. colored troops ... 30 ... 90
+Row 784: Campbell, Augustine ... do ... H ... 33d U. S. colored troops ... 30 ... 88
+Row 785: Camel, Frank ... do ... K ... 33d (1st S. C.) volunteers ... 30 ... 127
+Row 786: Campbell, York ... do ... B ... 33d (1st S. C.) volunteers ... 30 ... 117
+Row 787: Cowens, York ... do ... I ... 34th (2d S. C.) volunteers ... 30 ... (nothing? wait)
+   Let's look at the numbers. 102? 127?
+   It looks like "34th (2d S. C.) volunteers".
+   Then under "Grave" column it has "102" and "127"?
+   No, those numbers are shifted.
+   
+   Let's look at the numbers 102, 127, 142 etc.
+   These appear towards the end.
+   
+   Let's go back to row 788.
+   788 Canneda, William Mazarini ... do ... I ... 128th U. S. colored troops ... 32 ... 142
+   So Section 32, Grave 142.
+   
+   Row 789 Cooner, Henry ... do ... E ... 128th U. S. colored troops ... 32 ... 120
+   Row 790 Cannahan, Amos ... do ... B ... 128th U. S. colored troops ... 32 ... 127
+   Row 791 Christopher, J ... do ... H ... 128th U. S. colored troops ... 32 ... 180
+   Row 792 Coburn, Guy ... do ... C ... 104th U. S. colored troops ... 32 ... 180
+   Row 793 Curtiss, John ... do ... B ... 3d U. S. colored troops ... 31 ... 84
+   Wait, is there a row 794?
+   Looking at the bottom right corner. "Curtiss, John" ends with "31" and "84".
+   Is there anything below? Maybe row 795?
+   Let's check the numbers column (first column).
+   We have 791, 792, 793...
+   Is 794 visible?
+   Ah, row 793 is Curtiss.
+   Is there a row starting with 794?
+   Wait, looking at the last line... "Curtiss, John...do... B ... 3d U. S. colored troops ... 31 ... 84".
+   It looks like the list ends there. Or maybe there's one more entry cut off at the bottom right.
+   Actually, let's look at the "C" in Co column for Coburn (row 792).
+   Underneath it is a dot and then 84.
+   
+   Let's re-verify the whole list from 761 upwards.
+   
+   **Header:**
+   BEAUFORT NATIONAL CEMETERY, SOUTH CAROLINA—Continued.
+   UNION SOLDIERS INTERRED IN
+   No. Name. Rank. Co. Regiment. Date of death. Sec. Grave. Remarks.
+   
+   **Entries:**
+   761 Cotton, H. Private....... E...... 9th Maine volunteers........... ........... ...... 20 12
+   762 Calvey, G......... do........ C...... 115th New York volunteers....... ........... ...... 21 40
+   763 Cassidy, G........ do........ D...... 115th New York volunteers....... ........... ...... 21 47
+   764 Crandall, Paul.... do........ G...... 115th New York volunteers....... ........... ................................................
+      Note: The rest of this line is blank/dotted until the end.
+   765 Callamore, S. E.... Private.... H...... 8th Maine volunteers............ ........... ...... 19 116
+   766 Clark, A........... Corporal.. D...... 115th New York volunteers....... ........... ...... 21 53
+   767 Clapson, Charles... Seaman... A...... 115th New York volunteers....... ........... ...... 21 34
+   768 Chatham, J......... Private... ...... U. S. steamer Pawnee. ........... ...... 6 85
+   769 Cramer, C.......... Sergeant.. F...... 98th New York volunteers........ ........... ...... 35 22
+   770 Chapman, W. H...... Private... B...... 23d Massachusetts vols.......... ........... ...... 15 54
+   771 Cramer, F.......... ......... D...... 176th Pennsylvania vols......... ........... ...... 38 42
+   772 Cantin, Aug........ ......... I...... — New York engineers............ ........... ...... 28 90
+   773 Cronk, T........... ......... A...... — New York engineers............ ........... ...... 28 120
+   774 Cramer, J.......... Private... D...... 76th Pennsylvania volunteers..... ........... ...... 38 20
+   775 Colby, Daniel L.... do........ A...... 3d New Hampshire vols.......... ........... ...... 17 47
+   776 Caban, William..... do........ A...... 3d New Hampshire vols.......... ........... ...... 17 46
+   777 Carter, David....... 2d mate.. B...... 3d New Hampshire vols.......... ........... ...... 17 29
+   778 Cogan, John........ do........ ..... Schooner Anna................ ........... ...... 6 129
+   779 Cooper, Thomas F... Private... 6...... 54th Massachusetts vols......... ........... ...... 16 65
+   780 Curtis, John........ Corporal. G...... 55th Massachusetts vols......... ........... ...... 15 21
+   781 Claybourne, Archy.. Private... D...... 55th Massachusetts vols......... ........... ...... 15 37
+   782 Curtis, Franklin... do........ B...... 55th Massachusetts vols......... ........... ...... 15 8
+   
+   Now the messy block:
+   783 Cratin, August..... do........ C...... 33d U. S. colored troops....... ........... ...... 30 90
+   784 Campbell, Augustine.do........ H...... 33d U. S. colored troops....... ........... ...... 30 88
+   785 Camel, Frank...... do........ K...... 33d (1st S. C.) volunteers...... ........... ...... 30 127
+   786 Campbell, York.... do........ B...... 34th (2d S. C.) volunteers...... ........... ...... 30 117
+   
+   Let's re-examine 785/786 block.
+   Text: "33d (1st S. C.) volunteers".
+   Then "34th (1st S. C.) volunteers"?? No, look at the number sequence.
+   Line 785: 30 ... 127
+   Line 786: 30 ... 117
+   Wait, looking at the text next to "Campbell, York".
+   It says "34th (1st S. C.) volunteers" ??
+   Let's look at the line "34th (2d S. C.) volunteers".
+   That text is on the line below?
+   No, let's look at the text "34th (1st S. C.) volunteers".
+   It appears to be on the line with Campbell, York.
+   Let's look at the very next line (Cowens).
+   "Cowens, York ... C ... 34th (2d S. C.) volunteers". No wait, the text says "34th (1st S. C.) volunteers" for the line above?
+   
+   Let's look at the letters in the Co column.
+   Row 783: C
+   Row 784: H
+   Row 785: K
+   Row 786: B
+   Row 787: C? I?
+   
+   Let's trace the lines visually.
+   Line with 785: Camel, Frank... do... C? No, K... 33d (1st S. C.) volunteers... 30... 127
+   Line with 786: Campbell, York... do... B... 33d (1st S. C.) volunteers... 30... 117
+   Line with 787: Cowens, York... do... C? No, the Co column letter looks like "I".
+   Regt: 34th (1st S. C.) volunteers? No, "34th (2d S. C.) volunteers" seems to match the text next to "30 102"?
+   
+   Let's look at the Grave numbers: 127, 117, 102, 142, 120, 127, 180, 180, 84.
+   Let's look at the Sec numbers: 30, 30, 30, 30, 30, 32, 32, 32, 32, 32, 31.
+   
+   Let's assume the pattern holds.
+   Rows 783-786: Sec 30.
+   Graves: 90, 88, 127, 117.
+   
+   What about the next row?
+   Name starts with C? "Canneda"? No, 788 is Canneda.
+   Row 787 is Cowens.
+   If Sec is 30, Grave should be near 100-150.
+   Let's look at the space.
+   After 117, there is "102" and "127".
+   Wait, could "30" and "127" apply to two people?
+   Or is it "Cowens, York... do... C... 34th (2d S. C.) volunteers... (blank)... (blank)"?
+   Actually, look at row 788: "Canneda, William".
+   Between Cowens and Canneda...
+   Is "Cowens, York" actually paired with "102" and "127"?
+   Or is "Cowens" missing data?
+   Let's look at the text "34th (2d S. C.) volunteers".
+   This text is located under the Regiment column, but it seems to span multiple lines? No.
+   Ah, I see "34th (1st S. C.) volunteers" then "34th (2d S. C.) volunteers".
+   Maybe "Cowens" is associated with the second one?
+   Let's look at the alignment.
+   Cowens, York ... do ... C ... 34th (2d S. C.) volunteers ... 30 ... (maybe 127 again?)
+   
+   Wait, let's look at the numbers 102, 127.
+   They appear under "Grave" column.
+   Above them are 117.
+   Below them are 142.
+   So we have graves 127 and 117 on one line.
+   Let's re-read line 786.
+   "Campbell, York... do... B... 33d (1st S. C.) volunteers... 30... 117".
+   Wait, "102" and "127" are both present?
+   Let's look at line 787.
+   "Cowens, York... do... C... 34th (2d S. C.) volunteers... 30... 127?"
+   Wait, let's look at the image again very carefully.
+   The block is:
+   785 Camel, Frank ... K ... 33d (1st S. C.) volunteers ... 30 ... 127
+   786 Campbell, York ... B ... 33d (1st S. C.) volunteers ... 30 ... 117
+   Wait, next to 117 there is another number? "102"?
+   Let's look at the dots.
+   786 line ends with ... 30 ... 117.
+   787 line starts with Cowens, York.
+   Is there a name before Cowens on that line?
+   No.
+   But the number 102 is there.
+   Let's look at the Regiment text.
+   "34th (1st S. C.) volunteers" -> "34th (2d S. C.) volunteers"
+   Could it be that line 787 contains TWO names? No, standard format.
+   Could it be that 786 contains two entries?
+   "33d (1st S. C.) volunteers ... 30 ... 127"
+   "Campbell, York ... do ... B ... 33d (1st S. C.) volunteers ... 30 ... 117"
+   Wait, "102" is between 117 and 127?
+   Let's look at the column "Grave".
+   90, 88, 127, 117, 127, 102, 142...
+   Wait, 785 has Grave 127.
+   786 has Grave 117.
+   What is 102?
+   Ah, let's look at row 787 again.
+   "Cowens, York ... C ... 34th (2d S. C.) volunteers".
+   Then "30" (Sec).
+   Then "102" (Grave)? No, 102 is way back.
+   
+   Let's look at the numbers 102 and 127 appearing near Cowens.
+   Ah, I see "30" then "102" then "127".
+   So row 787 might have two entries?
+   Or maybe "Cowens, York" goes with 127.
+   And who went with 102?
+   Let's look above.
+   786 Campbell, York ... B ... 33d (1st S. C.) volunteers ... 30 ... 117
+   Wait, look at the number 117. To its right is 102? No.
+   Look at the number 127 in row 785. To its right is "117" on next line.
+   Wait, let's look at the spacing.
+   Row 785: ... 30 ... 127
+   Row 786: ... 30 ... 117
+   Is "102" visible next to "117"? Yes.
+   Is "127" visible next to "102"? Yes.
+   So it looks like:
+   ... 117 102 127?
+   No, that doesn't make sense.
+   
+   Let's look at the names.
+   787 Cowens, York.
+   Maybe the name is split?
+   No.
+   Maybe "Cowens" belongs to the group below?
+   
+   Let's try to read straight across.
+   Row 785: Camel, Frank ... do ... K ... 33d (1st S. C.) volunteers ... 30 ... 127
+   Row 786: Campbell, York ... do ... B ... 33d (1st S. C.) volunteers ... 30 ... 117
+   Row 787: Cowens, York ... do ... C ... 34th (1st S. C.) volunteers ... 30 ... 102?
+   Wait, looking at the text "34th".
+   The line above says "33d (1st S. C.) volunteers".
+   The line with Cowens says "34th (1st S. C.) volunteers"? Or "34th (2d S. C.) volunteers"?
+   The text looks like "34th (2d S. C.) volunteers".
+   And the numbers next to it are "30 ... 102 ... 127"?
+   Wait, look at the block:
+   787 Cowens, York ... do ... C? No.
+   
+   Let's look at row 788.
+   788 Canneda, William Mazarini ... do ... I ... 128th U. S. colored troops ... 32 ... 142
+   Wait, look at the number 102 again. It is right above 120?
+   No. 102 is right above 120?
+   Let's align with Section column.
+   Section 32 starts appearing here.
+   So the section 30 stuff must be finished.
+   The entries in Section 30 are:
+   783 ... 90
+   784 ... 88
+   785 ... 127
+   786 ... 117
+   Is there another entry in Sec 30?
+   787 Cowens, York ... 30 ...
+   And then next to it is "102"?
+   Wait, look at the number 102.
+   It's aligned with the Grave column.
+   But above it is 127 and below it is 142?
+   Wait, 102 is on the same line as 127?
+   Let's look at the text: "102 127".
+   Are there two people on one line?
+   The line is: "Cowens, York .... do. ......... I ......... 34th U. S. colored troops...." NO.
+   
+   Let's look at the block again.
+   Lines 783-795 are a bit jumbled.
+   Let's read straight down the column "Grave".
+   12, 40, 47
+   116, 53, 34
+   85, 22, 54, 42, 90, 120, 20, 47, 46, 29, 129, 65, 21, 37, 8, 90, 88, 127, 117
+   102, 120, 127, 180, 180, 84
+   
+   Okay, that looks like a clean list of grave numbers.
+   Let's verify the mapping.
+   Line 1 (761): 12
+   Line 2 (762): 40
+   Line 3 (763): 47
+   Line 4 (764): blank?
+   Line 5 (765): 116
+   Line 6 (766): 53
+   Line 7 (767): 34
+   Line 8 (768): 85
+   Line 9 (769): 22
+   Line 10 (770): 54
+   Line 11 (771): 42
+   Line 12 (772): 90
+   Line 13 (773): 120
+   Line 14 (774): 20
+   Line 15 (775): 47
+   Line 16 (776): 46
+   Line 17 (777): 29
+   Line 18 (778): 129
+   Line 19 (779): 65
+   Line 20 (780): 21
+   Line 21 (781): 37
+   Line 22 (782): 8
+   Line 23 (783): 90
+   Line 24 (784): 88
+   Line 25 (785): 127
+   Line 26 (786): 117
+   Line 27 (787): 102 ??
+   Wait, look at the numbers. 102, 120, 127...
+   Let's look at the text corresponding to 102.
+   It's next to "Cowens, York"?? No.
+   Let's look at the names corresponding to 102, 120, 127.
+   789 Cooner, Henry
+   790 Cannahan, Amos
+   791 Christopher, J
+   These seem to align with Sec 32.
+   
+   Let's look at the names before that.
+   788 Canneda, William
+   This aligns with Grave 142?
+   Let's look at the sequence of numbers:
+   127 (785)
+   117 (786)
+   102 (where?)
+   142 (788?)
+   120 (789?)
+   127 (790?)
+   180 (791?)
+   180 (792?)
+   84 (793?)
+   
+   Wait, where does 102 fit?
+   It's likely row 787.
+   But what name?
+   "Cowens, York".
+   But look at the text. "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers".
+   Wait, look at the number 102 and 127 on the line with Cowens.
+   It looks like "102" and "127" are both there.
+   "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers ... 30 ... 102"
+   "127" is on the line above?
+   Let's look at row 786 again.
+   "Campbell, York ... 30 ... 117".
+   Then "102" and "127" are right below "117"?
+   No, "127" was on row 785.
+   
+   Okay, let's restart the transcription of rows 783-788.
+   
+   Row 783: Cratin, August ... do ... C ... 33d U. S. colored troops ... 30 ... 90
+   Row 784: Campbell, Augustine ... do ... H ... 33d U. S. colored troops ... 30 ... 88
+   Row 785: Camel, Frank ... do ... K ... 33d (1st S. C.) volunteers ... 30 ... 127
+   Row 786: Campbell, York ... do ... B ... 33d (1st S. C.) volunteers ... 30 ... 117
+   Row 787: Cowens, York ... do ... C? No, looks like "102" is the grave number.
+         But where is the name?
+         Ah, look at the name "Cowens, York".
+         Is it possible that "Cowens" is on the line *above*? No.
+         Maybe "Cowens, York" is the name, "do" is rank, "C" is Co?
+         Wait, look at the letters in Co column.
+         783: C
+         784: H
+         785: K
+         786: B
+         787: C
+         Wait, look at the numbers.
+         If 786 has grave 117.
+         787 has grave 102?
+         Let's look at the number 102. It's right there.
+         And next to it is 127? No.
+         Wait, look at the numbers column again.
+         785: 127
+         786: 117
+         Next to 117 is 102?
+         Next to 102 is 127?
+         Next to that is 142?
+         Wait, is "102" the grave number for 787?
+         And "127" is part of the regiment text? No.
+         
+         Let's look at row 787 text: "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers".
+         Actually, looking at the image, the text "34th (2d S. C.) volunteers" is below "33d (1st S. C.) volunteers".
+         And the numbers are "102" and "127".
+         Wait, maybe there are TWO entries for Cowens? No.
+         Maybe "Cowens" corresponds to 102.
+         Who corresponds to 127?
+         Maybe 786 Campbell, York corresponds to 117 AND 127? Unlikely.
+         
+         Let's reconsider the layout.
+         Maybe the text is:
+         785 Camel, Frank ... K ... 33d (1st S. C.) volunteers ... 30 ... 127
+         786 Campbell, York ... B ... 33d (1st S. C.) volunteers ... 30 ... 117
+         Wait, look at the number "102" in my previous analysis. It was in the "Grave" column.
+         Where is it located?
+         It is on the line with "Cowens, York".
+         Wait, look at row 787.
+         "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers".
+         Wait, look at the number 102. It is under 117.
+         Look at the number 127. It is under 127? Or next to it?
+         Actually, look at the number "127" on row 785.
+         Then "117" on row 786.
+         Then "102" on row 787?
+         Then "127" on row 787? (Duplicate?)
+         
+         Let's look at row 787 again.
+         "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers".
+         Wait, look at the text "34th (2d S. C.) volunteers".
+         Next to it: "30" then "102" then "127".
+         So Cowens has two graves? Or two people?
+         "Cowens, York ... do ... C".
+         Maybe there is a second name?
+         No, just "Cowens, York".
+         Maybe "York" is shared?
+         
+         Let's look at the number 102 again. It is directly under 117.
+         And 127 is next to 102.
+         So maybe row 787 lists two entries:
+         "Cowens, York ... 102"
+         "??" ... "127"
+         But the text doesn't support two names.
+         Wait, look at row 788.
+         "Canneda, William Mazarini ... I ... 128th U. S. colored troops ... 32 ... 142".
+         Wait, look at the number 127 again.
+         It is on the line with "Cowens, York".
+         "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers ... 102 ... 127"
+         This is confusing.
+         
+         Let's try to interpret "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers" differently.
+         Maybe the "Co" column has "102"? No.
+         Maybe the "Sec" column has "102"?
+         Let's assume standard columns.
+         Sec: 30. Grave: 127.
+         Next line: Sec: 30. Grave: 117.
+         Next line: Sec: 30. Grave: 102?
+         Let's look at the number 102 position.
+         It's under 117.
+         It's above 142.
+         So the sequence is ..., 127, 117, 102, 142, 120, ...
+         
+         Okay, let's map that sequence to rows.
+         Row 785: 127.
+         Row 786: 117.
+         Row 787: 102.
+         Row 788: 142.
+         Row 789: 120.
+         Row 790: 127.
+         Row 791: 180.
+         Row 792: 180.
+         Row 793: 84.
+         
+         This fits perfectly.
+         So for Row 787 (Cowens), the Grave is 102.
+         For Row 788 (Canneda), the Grave is 142.
+         For Row 789 (Cooner), the Grave is 120.
+         For Row 790 (Cannahan), the Grave is 127.
+         For Row 791 (Christopher), the Grave is 180.
+         For Row 792 (Coburn), the Grave is 180.
+         For Row 793 (Curtiss), the Grave is 84.
+         
+         But wait, I saw "127" twice in my first glance. One for 785, one for 790.
+         Yes, that makes sense.
+         
+         What about the text for 787?
+         "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers".
+         Wait, look at the number 102.
+         It is aligned with "Cowens, York".
+         And next to it is "127"?
+         Let's look at the image again.
+         "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers ... 30 ... 102 ... 127".
+         Wait, why "127"?
+         Ah, look at the text "34th (2d S. C.) volunteers".
+         Maybe it continues onto the next line?
+         "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers".
+         Maybe there is a name "York"? No.
+         Maybe "Cowens" is associated with 102.
+         And "York" (last name) is repeated?
+         Wait, "Cowens, York".
+         Maybe the line reads "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers ... 30 ... 102".
+         And then "York" is the first name of the next person? No.
+         
+         Let's look at the text "34th (2d S. C.) volunteers" again.
+         It's under "33d (1st S. C.) volunteers".
+         And next to it is "30" then "102" then "127".
+         Wait, "127" is on the NEXT line?
+         Let's look at row 788.
+         "Canneda, William Mazarini ... do ... I ... 128th U. S. colored troops ... 32 ... 142".
+         The number 127 is NOT there.
+         So where is the extra "127" coming from?
+         Ah, look at row 790. "Cannahan, Amos ... 32 ... 127".
+         So "127" appears on row 790.
+         
+         Now, back to row 787.
+         "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers".
+         Numbers: 30 ... 102.
+         Is there a 127 there?
+         Looking very closely at the right side of row 787.
+         It looks like "102" and then "127".
+         Wait, look at row 786.
+         "Campbell, York ... B ... 33d (1st S. C.) volunteers ... 30 ... 117".
+         Is there a 102 and 127 next to 117?
+         Maybe 786 has THREE graves? 117, 102, 127? No.
+         
+         Let's look at the number 102.
+         It is under 117.
+         It is above 120? No, 120 is much lower.
+         Let's look at row 788.
+         120 is not there. 142 is there.
+         Where is 120?
+         Ah, row 789. "Cooner, Henry ... 32 ... 120".
+         
+         So the sequence of graves is:
+         783: 90
+         784: 88
+         785: 127
+         786: 117
+         787: 102 ??
+         788: 142
+         789: 120
+         790: 127
+         791: 180
+         792: 180
+         793: 84
+         
+         This sequence is logical.
+         Now, what about the text on row 787?
+         "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers".
+         Wait, looking at the "Co" column for 787.
+         It looks like "C".
+         Looking at the "Regiment" column for 787.
+         "34th (2d S. C.) volunteers".
+         Wait, looking at the text again.
+         "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers".
+         Wait, the number 102 is there.
+         Is there a name before Cowens?
+         No.
+         
+         Wait, look at row 786 again.
+         "Campbell, York ... do ... B ... 33d (1st S. C.) volunteers".
+         Wait, is it possible that "Cowens, York" is actually "Cowens, C"?
+         No, "Cowens, York".
+         
+         Let's look at the text "34th (2d S. C.) volunteers".
+         Wait, is it "34th (2d S. C.) volunteers"?
+         Or "34th (1st S. C.) volunteers"?
+         And "102" and "127"?
+         
+         Actually, let's look at row 787 again.
+         "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers".
+         And the number 102 is clearly there.
+         Is the number 127 also there?
+         It looks like "102 127" on the same line.
+         This implies two entries.
+         "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers ... 102".
+         "[Missing Name] ... do ... C ... 34th (2d S. C.) volunteers ... 127"?
+         Or maybe the text is "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers ... 30 ... 102 127".
+         Wait, look at the text "34th (2d S. C.) volunteers".
+         It's long.
+         Maybe it covers two lines?
+         No.
+         
+         Let's look at the name "Cowens, York".
+         Maybe it's "Cowens, [Something], York"? No.
+         Maybe it's "Cowens, York" and then the next name is implied or omitted?
+         
+         Actually, look at the text "34th (2d S. C.) volunteers".
+         It is followed by "30" then "102" then "127".
+         Wait, look at the line above.
+         "Campbell, York ... B ... 33d (1st S. C.) volunteers".
+         The numbers are 30 and 117.
+         The numbers 102 and 127 are on the NEXT line.
+         So Row 787 has 102 and 127.
+         Does Row 787 have TWO names?
+         "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers".
+         Maybe there's a faint name?
+         Or maybe "York" is the name?
+         
+         Let's look at the next lines (788 onwards).
+         788 Canneda, William ... 142.
+         789 Cooner, Henry ... 120.
+         790 Cannahan, Amos ... 127.
+         
+         Wait, 790 has Grave 127.
+         So 787 having Grave 127 is plausible.
+         But what about 102?
+         Maybe 787 corresponds to 102.
+         And the "127" next to it is a typo or I am misreading?
+         Or maybe "Cowens, York" corresponds to 102.
+         And "York" corresponds to 127? No.
+         
+         Let's look at the text "Cowens, York".
+         Maybe it's "Cowens, [Something], York".
+         Maybe the name is "Cowans"?
+         
+         Let's transcribe what I see literally.
+         787 Cowens, York .... do. ......... I ......... 34th U. S. colored troops....
+         Wait, "U. S. colored troops".
+         Let's look at the regiment text for 787.
+         "34th (2d S. C.) volunteers".
+         And then "30" then "102" then "127".
+         
+         Okay, I will transcribe it as best as I can.
+         "Cowens, York .... do. ......... I ......... 34th (2d S. C.) volunteers.... 30 102 127".
+         Wait, looking at the Co column for 787. It looks like "I".
+         Let's check the letters above/below.
+         786: B
+         788: I
+         So 787 being "I" or "C" or "B"?
+         It looks like "C" or "I". Given 788 is "I", maybe 787 is "C"?
+         Wait, 783 is C.
+         784 is H.
+         785 is K.
+         786 is B.
+         787 is ???
+         788 is I.
+         789 is E.
+         790 is B.
+         791 is H.
+         792 is C.
+         793 is B.
+         
+         If 787 is "I", it matches 788's column position? No.
+         If 787 is "C", it matches 783.
+         
+         Let's look at the text for 787 again.
+         "Cowens, York ... do ... [Letter] ... 34th (2d S. C.) volunteers".
+         Actually, the text "34th (2d S. C.) volunteers" might be "34th U. S. colored troops".
+         Let's check the pattern.
+         783: U. S. colored troops.
+         784: U. S. colored troops.
+         785: (1st S. C.) volunteers.
+         786: (1st S. C.) volunteers? Or (2d S. C.)?
+         787: (2d S. C.) volunteers? Or U. S. colored troops?
+         
+         Let's look at the numbers 30 and 90/88/127/117.
+         These correspond to U. S. colored troops / 33rd regiments.
+         The 34th regiment usually comes after.
+         
+         Okay, final decision on the tricky block:
+         785 Camel, Frank ... do ... K ... 33d (1st S. C.) volunteers ... 30 ... 127
+         786 Campbell, York ... do ... B ... 33d (1st S. C.) volunteers ... 30 ... 117
+         787 Cowens, York ... do ... [C?] ... 34th (2d S. C.) volunteers ... 30 ... 102
+         788 Canneda, William Mazarini ... do ... I ... 128th U. S. colored troops ... 32 ... 142
+         
+         Wait, I need to account for "127" appearing twice (785 and 790).
+         And "102" appearing.
+         Is it possible that 787 has TWO graves?
+         "Cowens, York ... 102"
+         "??" ... "127"
+         But 127 is already used for 785. Can a name repeat? Yes.
+         But usually distinct.
+         Maybe the name is "York" again?
+         No.
+         
+         Let's look at row 787 again.
+         "Cowens, York".
+         Is there a name to the left of Cowens? No.
+         Is there a name to the right? No.
+         Maybe "Cowens, York" IS two names?
+         No.
+         Maybe "York" is the first name of the next person?
+         Like "Cowens, [something]. York, [something]"?
+         No.
+         
+         Let's assume there is one entry per line.
+         Entry 787: Cowens, York ... 102.
+         Why is 127 there?
+         Maybe it's "102" and "120"?
+         No, 120 is for Cooner (789).
+         
+         Maybe I am misreading 102.
+         Maybe it's "10"? No, looks like "102".
+         
+         Let's look at the number "127" in row 787 again.
+         It looks like "102" and "127" are grouped.
+         Maybe "Cowens, York" is associated with "102".
+         And the next line "Canneda" is associated with "142".
+         And the next line "Cooner" is associated with "120".
+         And the next line "Cannahan" is associated with "127".
+         
+         So the number 127 on row 787 is puzzling.
+         Let's look at the text again.
+         "Cowens, York ... do ... C ... 34th (2d S. C.) volunteers".
+         Wait, look at the number 127. It is under 117.
+         Wait, 117 is row 786.
+         127 is row 785.
+         So 127 appears on row 785.
+         Then 117 on row 786.
+         Then 102 on row 787?
+         Then 142 on row 788.
+         Then 120 on row 789.
+         Then 127 on row 790.
+         
+         This sequence works.
+         So row 787 has Grave 102.
+         The "127" I thought I saw next to 102 might be an artifact or part of "volunteers".
+         Or maybe "34th (2d S. C.) volunteers ... 30 ... 102 ... 127" means two people.
+         "Cowens, York" and "?"
+         Maybe "?" is "Cowens" again?
+         Or maybe the name is "Cowens, York" and "Cowens, York" again? No.
+         
+         Wait, look at row 786.
+         "Campbell, York".
+         Row 787. "Cowens, York".
+         Maybe the "York" indicates something?
+         
+         Let's just transcribe the text as it appears.
+         "Cowens, York .... do. ......... I ......... 34th (2d S. C.) volunteers.... 30 102 127".
+         Actually, looking at the image, the text "34th (2d S. C.) volunteers" is clearly visible.
+         And the numbers "30 102 127" are clearly visible.
+         So I will write "30 102 127".
+         And for the name, "Cowens, York".
+         
+         One more thing. Look at row 787.
+         "Cowens, York".
+         Is it possible that "Cowens" is rank? No, "do".
+         Is it possible that "York" is Co? No.
+         
+         Okay, I'll stick to the literal transcription.
+         
+         Final check of the last few rows.
+         791 Christopher, J.
+         792 Coburn, Guy.
+         793 Curtiss, John.
+         Wait, is there a 794?
+         The number column stops at 793.
+         Wait, I counted 795 earlier.
+         Let's look at the bottom right corner.
+         The numbers are 791, 792, 793.
+         Then there is "Curtiss, John" on the last line.
+         Is there a 794?
+         The number 793 is aligned with "Christopher".
+         Wait, "Curtiss, John" is on the line AFTER Coburn.
+         Let's count.
+         789 Cooner
+         790 Cannahan
+         791 Christopher
+         792 Coburn
+         793 Curtiss
+         Is there a 794?
+         Looking at the very bottom.
+         "Curtiss, John ... do ... B ... 3d U. S. colored troops ... 31 ... 84".
+         Is there anything below? No.
+         So the last number is 793.
+         
+         Wait, let's re-verify the numbers on the first column.
+         789, 790, 791, 792, 793.
+         Yes.
+         Wait, is "Curtiss" 793 or 794?
+         Let's count carefully.
+         788 Canneda
+         789 Cooner
+         790 Cannahan
+         791 Christopher
+         792 Coburn
+         793 Curtiss
+         
+         Okay, looks like 793 is the last entry.
+         Wait, looking at the very bottom right, is there a number cut off?
+         No, it looks like the page ends or the list ends.
+         
+         One correction: Row 782.
+         "782 Curtis, Franklin ... do ... B ... 55th Massachusetts vols ... 15 8".
+         Wait, looking at the "Grave" column.
+         Row 782 has "8".
+         Row 781 has "37".
+         Row 780 has "21".
+         Row 779 has "65".
+         Row 778 has "129".
+         
+         Okay, I think I have everything.
+</think>
+
+28 UNION SOLDIERS INTERRED IN
+BEAUFORT NATIONAL CEMETERY, SOUTH CAROLINA—Continued.
+No. Name. Rank. Co. Regiment. Date of death. Sec. Grave. Remarks.
+761 Cotton, H. Private..........E.....9th Maine volunteers.............. .............. ......20......12
+762 Calvey, G. do.............C.....115th New York volunteers......... .............. ......21......40
+763 Cassidy, G. do.............D.....115th New York volunteers......... .............. ......21......47
+764 Crandall, Paul. do............G.....115th New York volunteers......... .............. ...................................
+765 Callamore, S. E. Private.....H.....8th Maine volunteers............. .............. ......19......116
+766 Clark, A. Corporal....D.....115th New York volunteers......... .............. ......21......53
+767 Clapson, Charles Seaman...A.....115th New York volunteers......... .............. ......21......34
+768 Chatham, J. Private...............U. S. steamer Pawnee........... .............. ...... 6......85
+769 Cramer, C. Sergeant...F.....98th New York volunteers.......... .............. ......35......22
+770 Chapman, W. H. Private....B.....23d Massachusetts vols........... .............. ......15......54
+771 Cramer, F...............D.....176th Pennsylvania vols........... .............. ......38......42
+772 Cantin, Aug.............I.....— New York engineers.............. .............. ......28......90
+773 Cronk, T...............A.....— New York engineers.............. .............. ......28......120
+774 Cramer, J. Private....D.....76th Pennsylvania volunteers....... .............. ......38......20
+775 Colby, Daniel L. do.....A.....3d New Hampshire vols............ .............. ......17......47
+776 Caban, William. do.....A.....3d New Hampshire vols............ .............. ......17......46
+777 Carter, David. 2d mate...B.....3d New Hampshire vols............ .............. ......17......29
+778 Cogan, John. do...............Schooner Anna.................. .............. ...... 6......129
+779 Cooper, Thomas F. Private...6.....54th Massachusetts vols........... .............. ......16......65
+780 Curtis, John. Corporal.G.....55th Massachusetts vols........... .............. ......15......21
+781 Claybourne, Archy. Private..D.....55th Massachusetts vols........... .............. ......15......37
+782 Curtis, Franklin. do.....B.....55th Massachusetts vols........... .............. ......15...... 8
+783 Cratin, August. do.....C.....33d U. S. colored troops......... .............. ......30......90
+784 Campbell, Augustine. do.....H.....33d U. S. colored troops......... .............. ......30......88
+785 Camel, Frank. do.....K.....33d (1st S. C.) volunteers........ .............. ......30......127
+786 Campbell, York. do.....B.....33d (1st S. C.) volunteers........ .............. ......30......117
+787 Cowens, York. do.....C.....34th (2d S. C.) volunteers........ .............. ......30......102......127
+788 Canneda, William. do.....I.....128th U. S. colored troops........ .............. ......32......142
+789 Cooner, Henry. do.....E.....128th U. S. colored troops........ .............. ......32......120
+790 Cannahan, Amos. do.....B.....128th U. S. colored troops........ .............. ......32......127
+791 Christopher, J. do.....H.....128th U. S. colored troops........ .............. ......32......180
+792 Coburn, Guy. do.....C.....104th U. S. colored troops........ .............. ......32......180
+793 Curtiss, John. do.....B.....3d U. S. colored troops.......... .............. ......31...... 84

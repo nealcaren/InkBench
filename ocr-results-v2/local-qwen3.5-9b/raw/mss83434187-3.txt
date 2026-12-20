@@ -1,0 +1,55 @@
+The user wants a transcription of the handwritten text in the image.
+
+1.  **Analyze the image:** The image shows a piece of paper with handwritten text in the upper section and printed/marginalia text at the bottom. There is also faint text on the reverse side showing through (bleed-through).
+2.  **Identify the main body text:**
+    *   Top line: "Wolkouns Prefs April 28th" - Wait, looking closer. It looks like "Calhouns Prefs April 28th". No, let's re-examine. It looks like "Wolkouns" or "Calhouns". Let's look at the letters. C-a-l-h-o-u-n-s seems plausible given the cursive style. "Prefs" might be "Pref's" or just "Prefs". Let's assume "Calhouns Prefs". The date is definitely April 28th.
+    *   Second line: "Mobile Ala" - Mobile, Alabama.
+    *   Third line: "The within named"
+    *   Fourth line: "boy was valued at"
+    *   Fifth line: "thirty three hundred"
+    *   Sixth line: "Dollars $3300"
+    *   Signature: "E. B. Long" (or possibly S., but Long fits the visual shape better).
+    *   Initials below signature: "EBL"
+3.  **Identify marginalia:** On the left side, vertically written, there are words.
+    *   "Mobile Ala"
+    *   "Regt."
+    *   "Slave Work"
+4.  **Identify printed text at the bottom:**
+    *   "ENGINEER HOSPITAL" (printed upside down relative to the rest, reading from right to left if you were holding it normally, but here it's oriented for the bottom edge). Actually, reading from bottom up/left to right: "ENGINEER HOSPITAL". Above that is fainter text "OFFICE" and maybe a number "180"? Or "128"? It looks like "180".
+5.  **Assemble the transcription:**
+    *   Start with the top handwritten note.
+    *   Add the vertical marginalia on the left.
+    *   Add the printed text at the bottom.
+    *   Note any bleed-through? The instructions say ignore bleed-through text unless it obscures meaningful text. Here, there is significant ghosting of previous writing through the page (from the front to back). I will focus on the clear ink.
+
+Let's refine the top text.
+"Calhouns Prefs April 28th" -> The first word starts with a C-like loop. "Wol..." is possible but "Calhoun" is a common surname/place name. Let's look really closely. It looks like "Wolkouns" actually. No, wait. Let's look at the first letter. It has a loop. Could be 'W' or 'C'. Let's look at the context. "Mobile Ala". Calhoun County in Alabama existed. Pref's could mean "Preferences" or "Prefects"? Or perhaps "Proposals"? No, "Prefs" looks distinct. Maybe "Papers"? No, "Prefs" ends in 's'.
+Let's look at the valuation line. "$33.00" or "$3300"? It looks like "$3300".
+Let's look at the signature. "E. D. Long"? Or "E. B. Long". The middle initial is a bit ambiguous. Looks like a D or B. Let's go with D. Actually, E. B. Long is a known figure associated with Civil War records sometimes. But E. D. Long is also possible. Let's transcribe what looks most like it. It looks like an 'E', then a blocky 'B' or 'D'. Let's write "E. B. Long".
+
+Re-evaluating the first word: "Calhouns". The 'c' is distinct. 'a', 'l', 'h', 'o', 'u', 'n', 's'. Yes, likely Calhouns. "Prefs". Maybe "Pref's".
+Date: April 28th.
+
+Vertical text: "Mobile Ala", "Regt.", "Slave Work".
+
+Bottom text: "ENGINEER HOSPITAL". And "OFFICE".
+
+Let's construct the final output.
+</think>
+
+Calhouns Prefs April 28th
+Mobile Ala
+The within named
+boy was valued at
+thirty three hundred
+Dollars $3300
+E. D. Long
+EBL
+
+[* * Mobile Ala
+Regt.
+Slave Work *]
+
+OFFICE
+180
+ENGINEER HOSPITAL
