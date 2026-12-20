@@ -3,12 +3,16 @@
 
 import requests
 import base64
+import time
 from pathlib import Path
 import os 
 import mimetypes
 
+MAX_ATTEMPTS = 5
+REQUEST_TIMEOUT = (30, 600)  # seconds to connect, seconds to read
 
-def transcribe_historical_document(image_path: str, api_key: str = None, samples_folder: str = "samples", model: str = "google/gemma-3-27b-it", return_usage: bool = False, reasoning: dict = None):
+
+def transcribe_historical_document(image_path: str, api_key: str = None, samples_folder: str = "samples", model: str = "google/gemma-3-27b-it", return_usage: bool = False, reasoning: dict = None, system_prompt_override: str = None):
     """
     Transcribe a historical document image using OpenRouter API with few-shot learning examples.
 
@@ -138,9 +142,14 @@ Following these directions when transcribing the text in the image.
     if not api_key:
         raise ValueError("API key must be provided either as parameter or OPENROUTER_API_KEY environment variable")
 
+    if system_prompt_override is not None:
+        system_prompt = system_prompt_override
+
     # Load sample images and transcriptions for few-shot learning
     def load_samples(samples_folder: str):
         """Load sample images and their transcriptions from the samples folder."""
+        if samples_folder is None:  # zero-shot
+            return []
         samples_path = Path(samples_folder)
         if not samples_path.exists():
             print(f"Warning: Samples folder '{samples_folder}' not found. Proceeding without examples.")
@@ -240,30 +249,39 @@ Following these directions when transcribing the text in the image.
     if reasoning is not None:
         payload["reasoning"] = reasoning
 
-    # Make API call
-    try:
-        response = requests.post(url, headers=headers, json=payload)
-        response.raise_for_status()  # Raises an HTTPError for bad responses
-
-        result = response.json()
+    # Make API call. Transient failures (timeouts, dropped connections, 429, 5xx, or an
+    # error object in place of choices) are retried and finally raised, so no output file
+    # is written and the page is rerun later. A completed response with empty content is
+    # the model declining, and is returned as "" (scored as a refusal).
+    last_error = None
+    for attempt in range(MAX_ATTEMPTS):
+        if attempt:
+            time.sleep(min(60, 5 * 2 ** (attempt - 1)))
         try:
-            text = result["choices"][0]["message"]["content"]
-        except KeyError:
-            print(model)
-            print(result)
-            if return_usage:
-                return None, {}
-            return None
-
+            response = requests.post(url, headers=headers, json=payload, timeout=REQUEST_TIMEOUT)
+        except requests.RequestException as e:
+            last_error = e
+            continue
+        if response.status_code == 429 or response.status_code >= 500:
+            last_error = requests.HTTPError(f"{response.status_code}: {response.text[:300]}")
+            continue
+        if response.status_code >= 400:
+            # Not retryable (e.g. image too large for this provider)
+            raise requests.HTTPError(f"API call failed: {response.status_code}: {response.text[:300]}")
+        try:
+            result = response.json()
+        except ValueError as e:
+            last_error = e
+            continue
+        if not result.get("choices"):
+            last_error = RuntimeError(f"No choices in response: {str(result)[:300]}")
+            continue
+        text = result["choices"][0].get("message", {}).get("content") or ""
         if return_usage:
-            usage = result.get("usage", {})
-            return text, usage
+            return text, result.get("usage", {})
         return text
 
-    except requests.RequestException as e:
-        raise requests.RequestException(f"API call failed: {e}")
-    except (KeyError, IndexError) as e:
-        raise ValueError(f"Unexpected API response format: {e}")
+    raise requests.RequestException(f"API call failed after {MAX_ATTEMPTS} attempts: {last_error}")
 
 '''
 transcription = transcribe_historical_document("/Users/nealcaren/Downloads/InkBench/early-copyright_2025-06-02/2019713420-329.jpg",

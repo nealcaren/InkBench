@@ -1,0 +1,13 @@
+model,pages,input_tokens_per_page,output_tokens_per_page,input_price_per_m,output_price_per_m,cost_per_1k
+google-gemini-4-hydrogen,400,1897,1021,1.5,7.5,10.50
+google-gemini-3.8-flash,400,1871,4981,0.825,4.125,22.09
+google-gemini-3.5-flash-lite,400,1871,371,0.3,2.5,1.49
+anthropic-claude-sonnet-5.5,400,5428,500,2.0,10.0,15.85
+anthropic-claude-haiku-5.5,400,5428,1066,0.1,0.5,1.08
+openai-gpt-6-luna,400,7835,1900,0.1,0.5,1.73
+qwen-qwen3.8-flash,400,3220,3349,0.15,0.47,2.06
+qwen-qwen4-35b-a3b,400,6587,4289,0.02,0.15,0.78
+deepseek-deepseek-v4.1-flash-1214,400,1794,9952,0.034,0.6,6.03
+mistralai-mistral-5-flash,400,2991,8675,0.084,0.24,2.33
+mistralai-mistral-5-nano,400,2991,11875,0.042,0.12,1.55
+nvidia-nemotron-3.5-super-vl,400,3820,4895,0.15,0.47,2.87
