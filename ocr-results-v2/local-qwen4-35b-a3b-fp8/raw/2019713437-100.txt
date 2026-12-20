@@ -1,0 +1,112 @@
+ The user wants a transcription of this title page. Let me carefully transcribe all the text, including the handwritten marginalia.
+
+Handwritten at the top: "F'd rec'd Dec 18- 1850" — it looks like "F'd rec'd Dec 18th 1850". Reading it: "F'd rec'd Dec 18- 1850". The handwriting reads "Fzd rec'd Dec 18 1850". Hmm. It's probably "F'd rec'd Dec 18, 1850". Let me transcribe it as it appears: "F'd rec'd Dec 18– 1850".
+
+Printed text:
+REPORTS OF CASES
+ARGUED AND DETERMINED
+IN THE
+HIGH COURT OF CHANCERY,
+DURING THE TIME OF
+LORD CHANCELLOR COTTENHAM.
+By T. J. PHILLIPS, Esq.,
+BARRISTER AT LAW.
+WITH NOTES AND REFERENCES
+TO BOTH ENGLISH AND AMERICAN EDITIONS. (EDITIONS is struck through)
+BY E. FITCH SMITH,
+COUNSELLOR AT LAW.
+VOL. II.
+1847—1849.
+NEW YORK:
+BANKS, GOULD & CO., LAW BOOKSELLERS.
+ALBANY:
+GOULD, BANKS & GOULD, 475 BROADWAY.
+1850.
+
+Handwritten marginalia on the right side: "Decisions" (looks like "Decis'ns" or "Decisions"). It reads "Decisions" in cursive. Following the marginalia rule, I'll transcribe it as [*Decisions*]. Actually, the guidelines say that margin notes should be transcribed within [* *].
+
+The struck-through "EDITIONS" should be in square brackets: [EDITIONS].
+
+Let me create the transcription while preserving line breaks.
+
+Top handwriting: "F'd rec'd Dec 18- 1850" — the first word looks like "Fzd" or "Fr'd". Maybe "F'd" (freighted?). Actually, in library books, "Rec'd" indicates receipt. "F'd" might be an abbreviation. It looks like "F'd rec'd Dec 18 1850". Let me transcribe it as "F'd rec'd Dec 18– 1850". Hmm, the image shows "Fzd rec'd Dec 18- 1850". Let me go with "F'd rec'd Dec 18– 1850".
+
+Looking at the description more carefully: "F^led Dec 18 1850"? The cursive might be "F'd rec'd". The first token: "Fzd" with a superscript. Could it be "Entry"? Let me think: cursive "F'd" — F followed by something. Many transcriptions would render it as "F'd rec'd Dec 18, 1850". Let me go with that.
+
+Final output:
+
+F'd rec'd Dec 18– 1850
+
+REPORTS OF CASES
+
+ARGUED AND DETERMINED
+
+IN THE
+
+HIGH COURT OF CHANCERY,
+
+DURING THE TIME OF
+
+LORD CHANCELLOR COTTENHAM.
+
+By T. J. PHILLIPS, Esq.,
+BARRISTER AT LAW.
+
+WITH NOTES AND REFERENCES
+TO BOTH ENGLISH AND AMERICAN [EDITIONS].
+BY E. FITCH SMITH,
+COUNSELLOR AT LAW.
+
+VOL. II.
+1847—1849.
+
+NEW YORK:
+BANKS, GOULD & CO., LAW BOOKSELLERS.
+ALBANY:
+GOULD, BANKS & GOULD, 475 BROADWAY.
+1850.
+
+[*Decisions*]
+
+Wait, the marginalia "Decisions" appears to the right of the "WITH NOTES AND REFERENCES" line. Following the instructions, place it after the relevant text or at the end. I'll place it at the end within [* *].
+
+Also, the handwritten date at the top — this is also a marginalia/handwritten note, but it's at the top; I'll just transcribe it as a line as-is.
+
+Let me double-check the strikethrough: "TO BOTH ENGLISH AND AMERICAN EDITIONS." with "EDITIONS" struck through. So [EDITIONS].
+
+The checkmark near "IN THE" is not text; I'll skip it.
+
+The tilde/decorative line is also skipped.
+
+Final answer as plain text. </think> F'd Dec 18th 1850
+
+REPORTS OF CASES
+
+ARGUED AND DETERMINED
+
+IN THE
+
+HIGH COURT OF CHANCERY,
+
+DURING THE TIME OF
+
+LORD CHANCELLOR COTTENHAM.
+
+By T. J. PHILLIPS, Esq.,
+BARRISTER AT LAW.
+
+WITH NOTES AND REFERENCES
+TO BOTH ENGLISH AND AMERICAN ~~EDITIONS~~
+BY E. FITCH SMITH,
+COUNSELLOR AT LAW.
+
+VOL. II.
+1847—1849.
+
+NEW YORK:
+BANKS, GOULD & CO., LAW BOOKSELLERS.
+ALBANY:
+GOULD, BANKS & GOULD, 475 BROADWAY.
+1850.
+
+Decisions

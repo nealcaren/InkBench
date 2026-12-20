@@ -15,10 +15,12 @@ All 400 pages. Accuracy is 1 − character error rate, averaged over pages; the 
 | Claude Sonnet 5.5 (low effort) | **0.933** (0.919–0.945) | 0.942 | 0.946 | 0.882 | 0.956 | 0.955 | 0.944 | 0.880 | 0.0% | $15.85 |
 | Mistral 5 Flash | **0.918** (0.903–0.933) | 0.940 | 0.913 | 0.871 | 0.943 | 0.938 | 0.942 | 0.849 | 0.2% | $2.33 |
 | Qwen4-35B-A3B | **0.912** (0.897–0.925) | 0.937 | 0.898 | 0.864 | 0.944 | 0.914 | 0.920 | 0.821 | 0.2% | $0.78 |
+| Qwen4-35B-A3B FP8 (local) | **0.910** (0.895–0.924) | 0.928 | 0.901 | 0.862 | 0.954 | 0.915 | 0.916 | 0.825 | 0.2% | local |
 | Gemini 3.5 Flash-Lite | **0.906** (0.890–0.921) | 0.925 | 0.918 | 0.837 | 0.935 | 0.934 | 0.926 | 0.848 | 0.0% | $1.49 |
 | DeepSeek V4.1 Flash | **0.902** (0.887–0.917) | 0.926 | 0.893 | 0.859 | 0.920 | 0.913 | 0.909 | 0.819 | 0.0% | $6.03 |
 | Claude Haiku 5.5 | **0.902** (0.887–0.916) | 0.920 | 0.910 | 0.838 | 0.934 | 0.930 | 0.926 | 0.847 | 0.2% | $1.08 |
 | Qwen3.8 Flash | **0.902** (0.884–0.918) | 0.932 | 0.880 | 0.866 | 0.921 | 0.907 | 0.920 | 0.813 | 1.8% | $2.06 |
+| Chandra OCR 2 (local) | **0.894** (0.874–0.913) | 0.911 | 0.900 | 0.834 | 0.925 | 0.915 | 0.922 | 0.815 | 1.5% | local |
 | Mistral 5 Nano | **0.880** (0.862–0.899) | 0.914 | 0.847 | 0.847 | 0.916 | 0.887 | 0.912 | 0.803 | 1.0% | $1.55 |
 | GPT-6 Luna | **0.867** (0.848–0.885) | 0.914 | 0.797 | 0.842 | 0.941 | 0.866 | 0.913 | 0.770 | 0.0% | $1.73 |
 | Nemotron 3.5 Super VL | **0.831** (0.807–0.853) | 0.857 | 0.767 | 0.821 | 0.936 | 0.824 | 0.867 | 0.724 | 3.8% | $2.87 |
@@ -29,7 +31,7 @@ The top three models' confidence intervals overlap, so treat their order as unse
 
 ## Printed-only track
 
-The 200 book and other typed/printed pages, for comparing with OCR engines that don't handle handwriting. Every model above is scored on these pages too. Local OCR models (Chandra OCR 2, dots.mocr, OvisOCR3, LightOnOCR-3, olmOCR-2, PaddleOCR-VL) are being added.
+The 200 book and other typed/printed pages, for comparing with OCR engines that don't handle handwriting. Every model above is scored on these pages too, alongside open OCR models run locally. Models marked *local* ran on one GPU of UNC's Longleaf cluster, so they have no API cost.
 
 | Model | Accuracy (95% CI) | Book | Other | Word recall | Word precision | Names & numbers | Failures | Cost per 1K |
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -38,18 +40,26 @@ The 200 book and other typed/printed pages, for comparing with OCR engines that 
 | Gemini 3.8 Flash | **0.941** (0.922–0.958) | 0.941 | 0.939 | 0.979 | 0.967 | 0.921 | 0.0% | $22.09 |
 | Mistral 5 Flash | **0.940** (0.921–0.958) | 0.940 | 0.943 | 0.968 | 0.964 | 0.904 | 0.0% | $2.33 |
 | Qwen4-35B-A3B | **0.939** (0.921–0.955) | 0.937 | 0.944 | 0.960 | 0.956 | 0.895 | 0.0% | $0.78 |
+| Qwen4-35B-A3B FP8 (local) | **0.933** (0.914–0.953) | 0.928 | 0.954 | 0.958 | 0.951 | 0.896 | 0.5% | local |
 | Qwen3.8 Flash | **0.929** (0.907–0.949) | 0.932 | 0.921 | 0.950 | 0.950 | 0.891 | 1.0% | $2.06 |
 | Gemini 3.5 Flash-Lite | **0.927** (0.906–0.946) | 0.925 | 0.935 | 0.962 | 0.946 | 0.901 | 0.0% | $1.49 |
 | DeepSeek V4.1 Flash | **0.925** (0.903–0.944) | 0.926 | 0.920 | 0.950 | 0.941 | 0.885 | 0.0% | $6.03 |
 | Claude Haiku 5.5 | **0.923** (0.901–0.942) | 0.920 | 0.934 | 0.966 | 0.952 | 0.907 | 0.0% | $1.08 |
 | GPT-6 Luna | **0.919** (0.897–0.940) | 0.914 | 0.941 | 0.937 | 0.954 | 0.873 | 0.0% | $1.73 |
+| Chandra OCR 2 (local) | **0.914** (0.885–0.940) | 0.911 | 0.925 | 0.947 | 0.952 | 0.883 | 1.5% | local |
 | Mistral 5 Nano | **0.914** (0.891–0.936) | 0.914 | 0.916 | 0.939 | 0.952 | 0.875 | 1.0% | $1.55 |
+| LightOnOCR-3-4B (local) | **0.907** (0.883–0.928) | 0.901 | 0.930 | 0.928 | 0.969 | 0.843 | 0.5% | local |
+| dots.mocr (local) | **0.897** (0.865–0.925) | 0.897 | 0.900 | 0.916 | 0.946 | 0.842 | 2.0% | local |
+| OvisOCR3 (local) | **0.874** (0.837–0.908) | 0.874 | 0.876 | 0.889 | 0.927 | 0.821 | 1.5% | local |
 | Nemotron 3.5 Super VL | **0.873** (0.836–0.905) | 0.857 | 0.936 | 0.892 | 0.941 | 0.833 | 5.0% | $2.87 |
-| Tesseract 5.5.5 | **0.753** (0.709–0.794) | 0.740 | 0.805 | 0.756 | 0.784 | 0.680 | 1.5% | free (local) |
+| olmOCR-2 (local) | **0.870** (0.840–0.898) | 0.876 | 0.844 | 0.894 | 0.940 | 0.803 | 2.5% | local |
+| Tesseract 5.5.5 (local) | **0.753** (0.709–0.794) | 0.740 | 0.805 | 0.756 | 0.784 | 0.680 | 1.5% | local |
+
+None of the open OCR-specialized models beats the general vision models on these pages, although several lead benchmarks of modern documents. Their weak spots here are long historical tables and runaway repetition. Chandra OCR 2 is the strongest of them and is the only one run on all 400 pages, since it also handles handwriting. Qwen4-35B-A3B run locally matches the API version.
 
 ## Columns
 
-- **Accuracy:** 1 − CER per page, capped at 0, then averaged with every page weighted equally. Before comparing, text is Unicode-normalized, accents and ligatures are folded (ü → u, æ → ae), markdown and editorial markup are removed, case and punctuation are dropped, and word spaces are kept.
+- **Accuracy:** 1 − CER per page, capped at 0, then averaged with every page weighted equally. Before comparing, text is Unicode-normalized, accents and ligatures are folded (ü → u, æ → ae), markdown, HTML and editorial markup are removed, case and punctuation are dropped, and word spaces are kept.
 - **Book / Handwritten / Mixed / Other:** accuracy by document type.
 - **Word recall:** share of the reference's words that appear in the output, ignoring order. A rough measure of whether a page could be found by searching for its words.
 - **Word precision:** share of the output's words that appear in the reference, ignoring order. Low precision means added or invented text.
@@ -65,6 +75,7 @@ A refusal counts as a failed page and scores 0. A page whose request never compl
 - **Scoring:** [evaluate_v2.py](evaluate_v2.py). Per-page CER is capped, refusals count as failures, accents are folded instead of deleted, word spaces count, and scores are always recomputed. It adds word recall, word precision, names & numbers, failure rates, bootstrap confidence intervals and the printed-only track.
 - **Corpus:** one page was removed because it duplicated a prompt example, and a randomly drawn replacement keeps the total at 400. Three incomplete or incorrect references were fixed and double-encoded characters were repaired in 21 files. Details in [CORRECTIONS.md](CORRECTIONS.md).
 - **Models:** only current, inexpensive models were rerun, plus Gemini 4 Hydrogen and Claude Sonnet 5.5 at low reasoning effort as top-end references. Every other model uses its default settings.
+- **Local models:** open OCR models chosen from current OCR leaderboards (olmOCR-Bench, OmniDocBench, the FineBooks historical-books leaderboard), run with vLLM. Each OCR-specialized model gets the prompt and settings from its model card or official package rather than the InkBench prompt; general vision models (Qwen) get the InkBench prompt. Picture descriptions that Chandra adds are dropped, as its own text export does.
 
 ## Run your own model
 

@@ -1,0 +1,23 @@
+ The image shows a page with a small printed notice in the center. There's also a handwritten number "65" at the top. There's bleed-through text (reversed text) which should be ignored. The legible text is:
+
+"Entered according to Act of Congress, in the year 1841,
+By CHRISTOPHER C. DEAN,
+In the Clerk's Office of the District Court of Massachusetts."
+
+The handwritten "65" at the top — should I transcribe it? It's a handwritten annotation. The guidelines say to transcribe all legible text including catalog numbers. I'll include it. Actually it looks like "65" written in ink. Also, there's a red "IC" or something near the bottom — hard to read, might be a stamp. It looks like a faint red mark, probably "IC". It's marginal and unclear. I might omit it or use [?]. I'll just transcribe the main text and the handwritten number.
+
+The reversed text is bleed-through so I'll ignore it.
+
+I'll transcribe the handwritten "65" as a line. Actually, that's a manuscript annotation. I'll include it. The faint red letters might be a collector's mark — I'll omit them since they're unclear.
+
+Output:
+
+65
+
+Entered according to Act of Congress, in the year 1841,
+By CHRISTOPHER C. DEAN,
+In the Clerk's Office of the District Court of Massachusetts. </think> 65
+
+Entered according to Act of Congress, in the year 1841,
+By CHRISTOPHER C. DEAN,
+In the Clerk's Office of the District Court of Massachusetts.

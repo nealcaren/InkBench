@@ -1,0 +1,98 @@
+ The task is to transcribe the text within the image. There are two pages—the left side appears to be the back of a page (bleed-through, mirror-image text—should be ignored), and the right side is a typed page numbered -28-.
+
+The left side shows bleed-through text (mirror-image text), and per the guidelines this should be ignored. However, the left side does have a caption "River Scene, Ceylon." on a photograph. That's legible text on the image (a postcard caption). Should I transcribe it? It says "River Scene, Ceylon." Let's include it.
+
+Transcribing the right page:
+
+-28-
+
+in their yellow robes were keeping the sacred spots. In the
+walled up and overgrown dagoba on top is the hair from the eye-
+brow of Buddhist. One would suppose these priests would like to
+excavate these old dagobas, but they not only do not do anything
+of that kind themselves, but some 5000 petitioned the British
+government to stop their work, as their shrines were being unhal-
+lowed! One boy priest said he had a fever and he looked it.
+He showed us where he slept - a cave with a chill in it like a
+cellar. We went to see the snake pool with the carved cobra,
+and here these priests get their drinking water. We might as well
+have written his epitaph before we left! Poor fools!
+
+A small black bird with bright yellow beak and legs, slender
+and graceful, about the size of our doves walked up to us and came
+as near as an affectionate kitten. Directly we heard, "Mother,
+Mother" quite clearly, and looked about for a child. Only the
+pretty bird was there, and the guide explained that it was a Myna
+bird and could talk. Later it talked a good deal, but it spoke
+Synhalese and we could not understood the conversation. From
+the height we could see the apex of three dagobas and compre-
+hend the great ruin. The whole plain was a jungle of big trees,
+overspread with luxuriant trailing vines, and choked with under-
+brush. The old city itself was truly great. There were beautiful
+palaces, many great temples or dagobas, and it is believed that
+the whole of that part of the island was in a state of high culti-
+vation, as there are remains of reservoirs, canals, and everywhere
+indication of extensive irrigation. There was a Brazen Palace
+wherein a thousand priests resided - a royal palace of 4000 rooms,
+etc. Here the first sacred "bo" tree was planted. Mahindas
+sister brought a branch of the original one under which Buddha
+
+Note: "priests" looks like "pries ts"?—it says "these priests"—typed with an "s"? Actually it looks like "priests" with the s looking like an "f"? "these pries ts"—the word appears as "priests"—let me check "these priests would like to"—in the image is it "pries ts"? Given as "these priests"—transcribe as "priests". Also "Synhalese" is an archaic spelling—preserve it. "could not understood"—as written.
+
+Also, on the second paragraph line, "legs,slender" with no space? It says "legs,slender"—probably transcribe as "legs,slender". Preserve it as seen.
+
+Left page: the caption "River Scene, Ceylon." The other text is bleed-through mirror-image text—ignore.
+
+Formatting: preserve line breaks. Include "-28-" at the top.
+
+Let me carefully verify each line:
+
+"in their yellow robes were keeping the sacred spots. In the"
+"walled up and overgrown dagoba on top is the hair from the eye-"
+"brow of Buddhist. One would suppose these priests would like to"
+"excavate these old dagobas, but they not only do not do anything"
+"of that kind themselves, but some 5000 petitioned the British"
+"government to stop their work, as their shrines were being unhal-"
+"lowed! One boy priest said he had a fever and he looked it."
+"He showed us where he slept - a cave with a chill in it like a"
+"cellar. We went to see the snake pool with the carved cobra,"
+"and here these priests get their drinking water. We might as well"
+"have written his epitaph before we left! Poor fools!"
+"A small black bird with bright yellow beak and legs,slender"
+"and graceful, about the size of our doves walked up to us and came"
+"as near as an affectionate kitten. Directly we heard, "Mother,"
+"Mother" quite clearly, and looked about for a child. Only the"
+"pretty bird was there, and the guide explained that it was a Myna"
+"bird and could talk. Later it talked a good deal, but it spoke"
+"Synhalese and we could not understood the conversation. From"
+"the height we could see the apex of three dagobas and compre-"
+"hend the great ruin. The whole plain was a jungle of big trees,"
+"overspread with luxuriant trailing vines, and choked with under-"
+"brush. The old city itself was truly great. There were beautiful"
+"palaces, many great temples or dagobas, and it is believed that"
+"the whole of that part of the island was in a state of high culti-"
+"vation, as there are remains of reservoirs, canals, and everywhere"
+"indication of extensive irrigation. There was a Brazen Palace"
+"wherein a thousand priests resided - a royal palace of 4000 rooms,"
+"etc. Here the first sacred "bo" tree was planted. Mahindas"
+"sister brought a branch of the original one under which Buddha"
+
+Also, the caption "River Scene, Ceylon." on the left side. Include it? The instructions say to transcribe all legible text. The caption is printed on the postcard. Let me include it at the beginning.
+
+Order: the left image comes first, then the right page. Output the caption first, then a blank line, then the page content? The guidelines say for multiple pages within one image, transcribe all pages in order, separated by blank lines.
+
+Let me output the following:
+
+River Scene, Ceylon.
+
+-28-
+
+in their yellow robes...
+
+This should be fine. </think> River Scene, Ceylon.
+
+-28-
+
+in their yellow robes were keeping the sacred spots. In the walled up and overgrown dagoba on top is the hair from the eyebrow of Buddhist. One would suppose these priests would like to excavate these old dagobas, but they not only do not do anything of that kind themselves, but some 5000 petitioned the British government to stop their work, as their shrines were being unhallowed! One boy priest said he had a fever and he looked it. He showed us where he slept - a cave with a chill in it like a cellar. We went to see the snake pool with the carved cobra, and here these priests get their drinking water. We might as well have written his epitaph before we left! Poor fools!
+
+A small black bird with bright yellow beak and legs, slender and graceful, about the size of our doves walked up to us and came as near as an affectionate kitten. Directly we heard, "Mother, Mother" quite clearly, and looked about for a child. Only the pretty bird was there, and the guide explained that it was a Myna bird and could talk. Later it talked a good deal, but it spoke Synhalese and we could not understand the conversation. From the height we could see the apex of three dagobas and comprehend the great ruin. The whole plain was a jungle of big trees, overspread with luxuriant trailing vines, and choked with underbrush. The old city itself was truly great. There were beautiful palaces, many great temples or dagobas, and it is believed that the whole of that part of the island was in a state of high cultivation, as there are remains of reservoirs, canals, and everywhere indication of extensive irrigation. There was a Brazen Palace wherein a thousand priests resided - a royal palace of 4000 rooms, etc. Here the first sacred "bo" tree was planted. Mahindas sister brought a branch of the original one under which Buddha

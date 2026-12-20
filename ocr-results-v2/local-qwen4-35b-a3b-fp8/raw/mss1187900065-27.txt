@@ -1,0 +1,97 @@
+ The user wants a transcription of this historical letter. Let me carefully read the text.
+
+Letterhead: circular seal reading "THE AMERICAN SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS" (text on the seal). Then "THE AMERICAN SOCIETY FOR THE Prevention of Cruelty to Animals. Headquarters, Fourth Avenue cor. 22nd Street."
+
+Then "New York January 26/1885"
+
+"To - The Probate Judge of Hudson County N.J.
+Sir I enclose herewith the Last Will and Testament of Miss Ottilia Assing, who died, as I am informed in the City of Paris, France, August 21st 1884. I have decided not to offer the same for probate, because I do not propose to qualify as Executor; but, in view of the fact of other persons having interests in the estate under the Will in question, I deem it my duty to file the latter, in order that there may be no obstacle to your entertaining an application for administration on the estate, with the Will annexed.
+
+I beg to state, however, that it is the intention of The American Society for the Prevention of Cruelty to Animals, on the Order of the trusty mentioned in the Will, to claim the property to which it is entitled.
+
+I have the honor to remain,
+with great respect
+Henry Bergh
+President."
+
+Page number "144".
+
+Let me double-check some details. "trustee" or "trusty"? It looks like "trusty" — "the trusty mentioned in the Will". Hmm, could be "trustee". The handwriting shows "trusty" — let me transcribe as it appears. Looking at the image description: "on the Order of the trusty mentioned in the Will". It's probably "trustee", but it appears to be written as "trusty". I'll transcribe what I see: "trusty".
+
+Date: "January 26 1885" — the number looks like "26". It could also be read as "2b" — probably 26.
+
+The seal text: "THE AMERICAN SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS" arranged in a circle. Should this be included? Since it's part of the letterhead image, it may be included. The guidelines say to transcribe all legible text including letterheads. The text of the seal is the same as the society's name. I could include it, but it's redundant. Let me transcribe the main letterhead.
+
+Line breaks: preserve line breaks as they appear.
+
+Let me format:
+
+THE AMERICAN SOCIETY
+FOR THE
+Prevention of Cruelty to Animals.
+Headquarters, Fourth Avenue cor. 22nd Street.
+
+New York January 26/1885
+
+To - The Probate Judge of Hudson County N.J.
+Sir I enclose herewith the Last Will
+and Testament of Miss Ottilia Assing, who died,
+as I am informed in the City of Paris, France, August
+21st 1884. I have decided not to offer the same for
+probate, because I do not propose to qualify as Executor;
+but, in view of the fact of other persons having interests
+in the estate under the Will in question, I deem it my
+duty to file the latter, in order that there may be no
+obstacle to your entertaining an application for ad-
+ministration on the estate, with the Will annexed.
+I beg to state, however, that it is the intention of
+The American Society for the Prevention of Cruelty to Animals,
+on the Order of the trusty mentioned in the Will,
+to claim the property to which it is entitled.
+I have the honor to remain,
+with great respect
+Henry Bergh
+President.
+
+144
+
+Note the line break in "ad-ministration" — the guidelines say that when a word is broken across lines on the same page, write the complete word on the first line. So "administration" should be written in full. Hmm, "when a word is broken across lines on the same page, write the complete word on the first line." So join them: "obstacle to your entertaining an application for administration on the estate, with the Will annexed."
+
+Also, should I include the seal text? It's part of the illustration/letterhead. The circular seal reads "THE AMERICAN SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS". It duplicates the letterhead. I'll omit it to avoid redundancy, or I could include it. The guidelines say to transcribe all legible text including letterheads. The seal text is legible. But it's the same text. I think it's fine to omit since it's a logo. But to be safe, I could include it. Hmm. Many transcriptions omit seal text. I'll omit it since it duplicates the letterhead.
+
+Date: "January 26 1885" — the handwriting shows "26" with a slash? It looks like "26/1885" or "26 1885". I'll write "January 26 1885".
+
+"I have decided not to offer the same for probate" — yes.
+
+"I deem it my duty to file the latter" — yes.
+
+Final signature: "Henry Bergh" then "President."
+
+Page number 144 at the bottom right.
+
+Let me double-check "Ottilia Assing" — yes, Miss Ottilia Assing died in Paris in August 1884, and her estate was the subject of a dispute. Correct.
+
+Output as plain text preserving line breaks. </think> THE AMERICAN SOCIETY
+FOR THE
+Prevention of Cruelty to Animals
+Headquarters, Fourth Avenue cor. 22nd Street.
+New York January 26/1885
+To - The Probate Judge of Hudson County N. J.
+Sir I enclose herewith the Last Will
+and Testament of Miss Ottilia Assing, who died,
+as I am informed in the City of Paris, France, August
+21st 1884. I have decided not to offer the same for
+probate, because I do not propose to qualify as Executor;
+but, in view of the fact of other persons having interests
+in the estate under the Will in question, I deem it my
+duty to file the latter, in order that there may be no
+obstacle to your entertaining an application for administration on the estate, with the Will annexed.
+I beg to state, however, that it is the intention of
+The American Society for the Prevention of Cruelty to Animals,
+on the Order of the trustee mentioned in the Will,
+to claim the property to which it is entitled.
+I have the honor to remain,
+with great respect
+Henry Bergh
+President.
+144

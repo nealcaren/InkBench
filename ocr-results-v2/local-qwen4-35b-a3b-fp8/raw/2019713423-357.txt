@@ -1,0 +1,65 @@
+ The user wants a transcription of the image. Let me read the text carefully.
+
+Handwritten at the top: "Filed April 28. 1854" — it looks like "Filed Aprl 28. 1854".
+
+Then the printed text:
+
+FAMILIAR ANECDOTES
+
+OF
+
+SIR WALTER SCOTT.
+
+BY JAMES HOGG,
+
+THE ETTRICK SHEPHERD.
+
+WITH A SKETCH OF THE LIFE OF THE SHEPHERD,
+
+BY S. DEWITT BLOODGOOD.
+
+"A man's a man, for a' that."
+
+NEW-YORK:
+
+PUBLISHED BY HARPER & BROTHERS,
+
+NO. 82, CLIFF-STREET.
+
+AND SOLD BY THE PRINCIPAL BOOKSELLERS THROUGHOUT
+
+THE UNITED STATES.
+
+M DCCC XXXIV.
+
+Note: the date is M DCCC XXXIV (1834). The handwritten "Filed April 28. 1854" — the year looks like 1854.
+
+There's a checkmark (✓), but it's not text.
+
+Let me output the transcription exactly.
+
+The handwritten part: "Filed April 28. 1854" — it looks like "Filed Aprl 28. 1854". Looking closely, "Filed Aprl 28. 1854" — the abbreviation for April. I'll transcribe it as "Filed April 28. 1854".
+
+I'll preserve the line breaks. </think> Filed April 28. 1854
+
+FAMILIAR ANECDOTES
+
+OF
+
+SIR WALTER SCOTT.
+
+BY JAMES HOGG,
+THE ETTRICK SHEPHERD.
+
+WITH A SKETCH OF THE LIFE OF THE SHEPHERD,
+BY S. DEWITT BLOODGOOD.
+
+"A man's a man, for a' that."
+
+NEW-YORK:
+PUBLISHED BY HARPER & BROTHERS,
+NO. 82, CLIFF-STREET.
+AND SOLD BY THE PRINCIPAL BOOKSELLERS THROUGHOUT
+THE UNITED STATES.
+
+M DCCC XXXIV.

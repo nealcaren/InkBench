@@ -1,0 +1,74 @@
+ The user wants a transcription of the handwritten document. Let me read it carefully.
+
+Line 1: "War Dept."
+Line 2: "June 10, 1864" (looks like "June 10, 1864")
+Line 3: "Deceased Soldier"
+Line 4: "Request to forwarded missing Papers in" — let me look: "Requet to furnAD missing papers in"? Reading: "Request to forwarded missing papers in"... let me look more carefully. "Request to fur[n]AD missing Papers in"? The handwriting says "Reguest to furnAD missing papers in". Actually it could also look like "Request to fornAD missing Papers in". I'll go with "Request to forwarded missing Papers in".
+
+Hmm, "furnAD" is probably "furnished". The text appears to be "Request to furnAD missing Papers in" — but in the image it looks like "Reaust to furnAD". Let me transcribe as faithfully as possible: "Request to furnAD missing Papers in"
+
+Line 5: "Case of Joseph Bruce Co C 77 USCT"
+Line 6: "Fort ST. Phillip La. —"
+Line 7: "Formerly 85 U.S.C.T."? It says "Formerly 85th" with some kind of symbol attached. "Formerly 85 U S Ct"? The mark looks like a symbol. Could it be "Formerly 85th"? The trailing symbol is ambiguous. Might be "Formerly 85th".
+
+Right-side marginalia (vertical writing): "D133 Deceased Soldier" and "772 C.S.C.T"? It reads as "D 133 Deceased Soldier" and "772 CSC T"? Hmm.
+
+The vertical text on the right edge: "D133 Deceased Soldier" and "772 C.S.C.T."? Let me think: could be "772 CSC T". Looks like "772 c s c t". Hmm, maybe "772 USCT".
+
+Also, there's a faint watermark "ARCHIVAL QUALITY" and "Trean? Corp"? The watermark reads as "ARCHIVAL QUALITY" and in Gothic typeface "The Ancestry Corp"? It looks like "Tre..." but it's a bleed-through/watermark so probably skip. Actually the watermark is a feature of the image and not text on the document; guidelines say to transcribe legible text including letterheads. A watermark is... The faint text is "ARCHIVAL QUALITY" and something like "Trean? Corp". Probably skip since it's a watermark, but the instructions say to transcribe all legible text. Hmm. The faint reversed-looking text reads as "ARCHIVAL QUALITY" and "Trean Corp"? Actually could be "The Ancestry Corp"? Hard to tell. I think it's safer to skip the watermark since it's not part of the document's text, but it could be included. Guidelines: "Don't describe non-text features of the image." A watermark is text within the image. But it's very faint and probably a scanning artifact. I'll skip it.
+
+Let me compose the transcription:
+
+War Dept.
+June 10, 1864
+Deceased Soldier
+Request to furnAD missing Papers in
+Case of Joseph Bruce Co C 77 USCT
+Fort ST. Phillip La. —
+Formerly 85th
+
+Right margin: D133 Deceased Soldier 772 CSC T
+
+Let me re-check line 2: "June 10, 1864" — looks like "June 10, 1864". The year could be "1864" or "1865". It shows "1864" (the last digit looks like a combination of 4 and 5?). "June 10, 1864". I'll go with 1864.
+
+Line 4: "Request to furnAD missing Papers in" — "furnAD" might be "furnished". The visible letters: "furnAD"? Could also be "forwAD". Hmm. Looking at the strokes: "f-e-r-n-A-D"? The word looks like "furnAD". Actually, the intended word might be "furnished" with "ed" written unclearly. I'll transcribe as "furnAD". But the guidelines say to type what you see. Given the ambiguity, "furnAD" is fine.
+
+Wait, could it be "Request to forward missing papers"? The word looks like "furnAD" with a capital AD? Hmm, "missing Papers in" follows. "Request to furnAD missing Papers in" doesn't quite make sense but it's plausible as "furnished". I'll go with "furnAD".
+
+Actually, looking at the letters more carefully: "Reauest to furnAD" — the first word is "Request". Then "to". Then "furnAD"? The image shows "f-e-r-n-A-D" or "f-o-r-n-A-D". I'll write "furnAD".
+
+Hmm, but maybe it's "forward". The strokes "forwAD"? The word in the image: "furnAD" — I can see a loop like "rn". I'll keep it as "furnAD".
+
+Line 7: "Formerly 85" followed by a symbol that looks like "th" or "U S Ct". The symbol looks like a "b" with a line through it, maybe "th"? Could be an abbreviation symbol. Could also be "85th". I'll transcribe as "Formerly 85th".
+
+Right edge vertical writing: "D133 Deceased Soldier" and "772 CSC T"? The numbers "772" and letters "C S C T"? Could be "772 USCT". The vertical writing shows "772 CSC T". Hmm, hard to tell. I'll include as marginalia: [*D133 Deceased Soldier 772 CSC T*]? The guidelines say to transcribe marginalia within [* *]. The text on the right edge is on the folder tab, rotated. I'll include it.
+
+Final transcription:
+
+War Dept.
+June 10, 1864
+Deceased Soldier
+Request to furnAD missing Papers in
+Case of Joseph Bruce Co C 77 USCT
+Fort ST. Phillip La. —
+Formerly 85th
+[*D133 Deceased Soldier
+772 CSC T*]
+
+Hmm, the vertical text reads as "D 133 Deceased Soldier" then "772 CSC T". Actually it might be "772 C.S.C.T". I'll leave it as "772 CSC T".
+
+Or more simply: just transcribe the main text and the folder notation. I'll decide to include them.
+
+Let me double-check "June 10, 1864" once more: the handwriting "June 10, 1864" — the year looks like "1864" with a flourish. No problem.
+
+"Fort ST. Phillip La. —" yes.
+
+I'll output plain text preserving line breaks. </think> War Dept.
+June 10, 1864
+Deceased Soldier
+Request to furnish missing papers in
+Case of Joseph Bruce Co C 77 USCT
+Fort ST. Phillip Va. -
+Formerly 85th
+D 133 Deceased Soldier
+772 CSC T

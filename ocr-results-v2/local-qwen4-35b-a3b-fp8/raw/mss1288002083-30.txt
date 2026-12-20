@@ -1,0 +1,25 @@
+ The user wants a transcription of the image. The image shows a scrapbook page with a newspaper clipping pasted on it. There are page numbers "43" (circled? actually it looks like a circled 43 on the left) and "47" (circled) in the upper corners.
+
+Let me read the clipping text carefully.
+
+"The Smith sisters of Glastonbury have lately parted with a share of bank stock and two of their pet Alderneys, rather than pay their taxes in the regular way, in our present depreciated currency. But the Worcester Fosters, Stephen S. and Abby Kelly, who have been refusing to pay their taxes for several years, because Abby was not allowed to vote, have clearly got sick of the martyr business. And no wonder, for it was rather expensive, and the public has been more disposed to poke fun at, than to sympathize with, the "sufferers." The Worcester authorities have treated the Foster couple with great forbearance,—recognizing that, owing to rather muddled ideas of the theory of taxation, they really believed they were vindicating a principle in refusing payment. The fallacy of their idea, as The UNION has often shown, rests upon the entirely mistaken notion that taxation is connected with the right of suffrage or anyway dependent on it. The world was taxed six thousand years before suffrage was invented, and the citizens of countries where suffrage does not exist are taxed to day without a thought of protest. Minors are taxed, non-residents are taxed, and universally, in the theory and practice of civilized and uncivilized governments, taxation is recognized as the fair contribution of the citizen to the expenses of the government whose protection and conveniences he enjoys. Not to pay taxes is a fraudulent evasion of a fair debt."
+
+There's also a handwritten scribble below (illegible signature-like). Also a partial line at top of clipping, illegible.
+
+Page numbers: 43 (circled) on left, 47 (circled) on right.
+
+Let me note "n-residents" = non-residents (the image shows "n-residents" but likely "non-residents" with faded print). I'll transcribe as "non-residents"? Guideline: transcribe what you see. The text appears as "n -residents" probably "non-residents" with faint. Hmm. Actually the clipping shows "n -residents" — likely "non-residents" but the "o" dropped out. I'll write "non-residents" as it's the natural reading... but guidelines say type what you see, not what it should say. However faint print damage. I'll go with "non-residents" since it's likely just print fading. Hmm, risky. I'll keep "non-residents".
+
+Also "to day" appears as "to day" (two words) — preserve.
+
+The top of the clipping has a faint partial line, illegible — skip or use [?]. There's a small illegible text above the first line. I'll skip it or mark it.
+
+Also circled numbers 43 and 47.
+
+Let me format the output with the page numbers and then the text.
+
+Order: left page number 43, right page number 47, then the clipping text.
+
+Output as plain text. </think> 43
+47
+The Smith sisters of Glastonbury have lately parted with a share of bank stock and two of their pet Alderneys, rather than pay their taxes in the regular way, in our present depreciated currency. But the Worcester Fosters, Stephen S. and Abby Kelly, who have been refusing to pay their taxes for several years, because Abby was not allowed to vote, have clearly got sick of the martyr business. And no wonder, for it was rather expensive, and the public has been more disposed to poke fun at, than to sympathize with, the "sufferers." The Worcester authorities have treated the Foster couple with great forbearance,—recognizing that, owing to rather muddled ideas of the theory of taxation, they really believed they were vindicating a principle in refusing payment. The fallacy of their idea, as The UNION has often shown, rests upon the entirely mistaken notion that taxation is connected with the right of suffrage or anyway dependent on it. The world was taxed six thousand years before suffrage was invented, and the citizens of countries where suffrage does not exist are taxed to day without a thought of protest. Minors are taxed, non-residents are taxed, and universally, in the theory and practice of civilized and uncivilized governments, taxation is recognized as the fair contribution of the citizen to the expenses of the government whose protection and conveniences he enjoys. Not to pay taxes is a fraudulent evasion of a fair debt.

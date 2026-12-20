@@ -84,6 +84,10 @@ MODELS = {
         hf="Qwen/Qwen4-35B-A3B-FP8", slug="local-qwen4-35b-a3b-fp8", prompt=lambda: USER_TEXT,
         system=inkbench_prompt, temperature=1.0, top_p=0.95, top_k=20, max_tokens=32768,
         trust_remote_code=True, think_tags=True),
+    "qwen3.5-9b": dict(  # InkBench 2.0 prompt; thinking on (default); card's thinking-mode general settings
+        hf="Qwen/Qwen3.5-9B", slug="local-qwen3.5-9b", prompt=lambda: USER_TEXT,
+        system=inkbench_prompt, temperature=1.0, top_p=0.95, top_k=20, presence_penalty=1.5,
+        max_tokens=32768, think_tags=True),
 }
 
 
@@ -125,7 +129,9 @@ def html_to_text(s):
 def clean(raw, cfg):
     text = raw
     if cfg.get("think_tags"):
-        text = re.sub(r"(?s)^.*?</think>\s*", "", text) if "</think>" in text else text
+        # generated with special tokens kept, so the reasoning ends at the last </think>
+        text = text.rsplit("</think>", 1)[-1]
+        text = re.sub(r"<\|[^|>]*\|>|</?think>", "", text)
     if cfg.get("front_matter"):
         text = re.sub(r"(?s)\A---\n.*?\n---\n?", "", text)
     if cfg.get("html"):
@@ -184,8 +190,11 @@ def main():
     llm_kwargs = dict(model=cfg["hf"], gpu_memory_utilization=args.gpu_mem, max_model_len=32768 + 8192,
                       limit_mm_per_prompt={"image": 1}, trust_remote_code=cfg.get("trust_remote_code", False))
     llm = LLM(**llm_kwargs)
+    # Keep special tokens for reasoning models so </think> survives and the answer can be split off
     params = SamplingParams(temperature=cfg["temperature"], top_p=cfg.get("top_p", 1.0),
-                            top_k=cfg.get("top_k", -1), max_tokens=cfg["max_tokens"])
+                            top_k=cfg.get("top_k", -1), presence_penalty=cfg.get("presence_penalty", 0.0),
+                            max_tokens=cfg["max_tokens"],
+                            skip_special_tokens=not cfg.get("think_tags", False))
     chat_kwargs = {}
     if cfg.get("content_format"):
         chat_kwargs["chat_template_content_format"] = cfg["content_format"]

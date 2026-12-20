@@ -1,0 +1,49 @@
+<div data-bbox="107 152 904 455" data-label="Table">
+<table border="1">
+<thead>
+<tr>
+<th rowspan="3">NAME.</th>
+<th colspan="3">ENLISTED.</th>
+<th colspan="8">WHERE BORN AND PERSONAL DESCRIPTION.</th>
+</tr>
+<tr>
+<th rowspan="2">WHEN.</th>
+<th rowspan="2">TERM.</th>
+<th rowspan="2">RATING.</th>
+<th rowspan="2">CITY, TOWN, OR COUNTY.</th>
+<th rowspan="2">DATE.</th>
+<th rowspan="2">AGE.</th>
+<th rowspan="2">OCCUPATION.</th>
+<th rowspan="2">EYES.</th>
+<th rowspan="2">HAIR.</th>
+<th>COMPLEXION.</th>
+<th colspan="2">HEIGHT.</th>
+</tr>
+<tr>
+<th></th>
+<th>Feet.</th>
+<th>Inches.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>John Frank</td>
+<td>1863<br/>7 Oct.</td>
+<td>One<br/>year</td>
+<td>Ord<br/>Sea</td>
+<td>N. York</td>
+<td></td>
+<td>22</td>
+<td>Brush<br/>maker</td>
+<td>Negro.</td>
+<td></td>
+<td></td>
+<td>5</td>
+<td>4 1/2</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div data-bbox="945 495 985 885" data-label="Text">
+<p>John Frank</p>
+</div>

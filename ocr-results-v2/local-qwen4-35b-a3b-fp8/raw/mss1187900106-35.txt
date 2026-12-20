@@ -1,0 +1,162 @@
+ The user wants a transcription of this image. It's a postcard with printed text and handwritten cursive text. Let me look at the printed portion:
+
+"Everett House. Union Square. N.Y."
+"Ocean House. Newport. R.I."
+"J.G.WEAVER JR. & CO. PROPRS."
+"JOHN G.WEAVER JR. MANGR."
+"OCEAN HOUSE, BELLEVUE AV."
+
+The handwritten text is very difficult cursive, much of it written over/around the printed image (bleed-through from the other side? Actually, the handwritten text appears both on the reverse showing through and written on top). There's a handwritten date: "Newport, R.I. Monday Aug 89" with a crossed-out word before it. There's "The 21 to ...". Number "1223" at the bottom.
+
+The handwriting is extremely difficult. Let me attempt:
+
+Left margin vertical: "Blac... feel called to ans—"
+
+Main body: "MY Dear Mr Douglass" perhaps? "My dear Mr ... " Hmm.
+
+Let me think about the content: It's addressed... "Chancery first found in the Academy talk to the Librarian of last years Hampton Inst. Placing upon it an improper (?) ... larger the instead of the impressions ... I could not ice them to this day ... bank from a draft"
+
+This is very hard. Given guidelines, I should transcribe what I can and use [?] where illegible. Also much of the handwriting appears to be bleed-through from the reverse (mirror image text at top). Actually the top portion has mirror-ish writing "commission on ... " reversed? The top shows text that appears reversed/upside down — that's bleed-through. Guidelines say ignore bleed-through.
+
+Let me consider what's actually written on this side vs bleed-through. The letter body seems written on this side in pencil, heavily. Hmm, but there's also bleed-through of an "Everett House" letter.
+
+Given the difficulty, I'll transcribe printed text and the legible handwritten elements, using [?] liberally.
+
+Let me attempt:
+
+[*Everett House. Union Square. N.Y. Ocean House. Newport. R.I.*] — these are printed within the image.
+
+Printed:
+J.G.WEAVER JR. & CO.
+PROPRS.
+JOHN G.WEAVER JR.
+MANGR.
+OCEAN HOUSE, BELLEVUE AV.
+
+Handwritten:
+"Black[?] ... feel called to ans—" (left margin, vertical)
+
+Date line: "[~~The~~] Newport, R.I. Monday Aug 89" — with a crossed-out word. Actually it reads "Newport, R. I. [crossed out] Monday Aug 89". Above/right: "The 21 to [?]".
+
+Body attempt:
+"My Dear Sir [?]
+I have just found
+in the Academy talk to the Librarian
+of last years Hampton Inst.
+Placing upon it an improper
+enjoy me instead of the
+impressions [?]
+I could not ice them to this day
+bank from a draft [?]
+
+1223
+
+This is guesswork. Perhaps better to be conservative: transcribe the printed text exactly, and for the handwritten, provide best effort with [?].
+
+Hmm. Let me try reading the handwriting more carefully.
+
+Line 1 (after date): "MY Dear Mr Douglass" — could be "My dear Mr Douw"? Hmm "My dear Mr ... " Let me see: "My" then "dear" then "Mr" then something like "Douglass"? The letters look like "D-o-u-g..." Actually looks like "My dear Mr Douwlass"? Hard.
+
+Hmm, "Hampton" appears — "of last years Hampton Inst." Possibly referencing Hampton Institute. "Chancery first found in the Academy talk to the Librarian of last years Hampton Inst."
+
+Maybe: "I have just found in the Academy talk to the Librarian of last years Hampton Inst."
+
+Hmm, second line begins "Chancery" or "Chancer"? Could be "I have just found".
+
+Actually the line: "Chanc[e]rsat found" hmm.
+
+Line 3: "in the Academy talk to the Librarian"
+Line 4: "of last years Hampton Inst."
+Line 5: "Placing upon it an improper" — maybe "Placing upon it an improper"
+Line 6: "enjoy me instead of the" — maybe "enjoys me instead of the"
+Line 7: "impressions [?] ..."
+Line 8: "I could not ice them to this day" — maybe "I could not [?] them to this day"
+Line 9: "bank from a draft"
+
+Right margin: "to [?] to keep" and other.
+
+Honestly, given the extreme difficulty, I'll produce a transcription with the printed text plus best-effort handwriting with [?] markers.
+
+Let me structure output as plain text preserving line breaks.
+
+I'll include the vertical left margin note first or at end? Reading order: I'd put the printed header, then the handwritten letter, then margin notes in [* *].
+
+Let me write:
+
+Everett House. Union Square.
+N.Y.
+Ocean House.
+Newport. R.I.
+J.G.WEAVER JR. & CO.
+PROPRS.
+JOHN G.WEAVER JR.
+MANGR.
+OCEAN HOUSE, BELLEVUE AV.
+
+The 21
+Newport, R.I. [?] Monday Aug 89
+My dear Mr [?]
+...
+
+Hmm, the "The 21 to ..." is at right.
+
+I think I'll produce a reasonable attempt. Let me finalize.
+
+Given the guidelines allow [?] for illegible, and much is illegible, I'll do that.
+
+Final output:
+
+Everett House. Union Square.
+N.Y.
+Ocean House.
+Newport. R.I.
+J.G.WEAVER JR. & CO.
+PROPRS.
+JOHN G.WEAVER JR.
+MANGR.
+OCEAN HOUSE, BELLEVUE AV.
+
+The 21
+Newport, R.I. [?] Monday Aug 89
+My dear Mr [?]
+[?] found
+in the Academy talk to the Librarian
+of last years Hampton Inst.
+Placing upon it an improper
+[?] me instead of the
+impressions [?] —
+[?] them to this day
+[?] from a draft
+1223
+[*Black[?] feel called to ans—*]
+[*to [?] to keep*]
+
+Hmm the right margin: "to capt[?] to ..."
+
+I'll include left margin note.
+
+I think that's acceptable. </think> Everett House. Union Square.
+N.Y.
+Ocean House.
+Newport. R.I.
+J.G.WEAVER JR. & CO.
+PROPRS.
+JOHN G.WEAVER JR.
+MANGR.
+OCEAN HOUSE, BELLEVUE AV.
+
+The 21
+Newport, R.I. [?] Monday Aug 89
+My dear Mr [?]
+[?] found
+in the Academy talk to the Librarian
+of last years Hampton Inst.
+Placing upon it an improper
+[?] me instead of the
+impressions [?] —
+[?] them to this day
+bank from a draft
+1223
+
+[*Black[?] feel called to ans—*]
+[*to [?] to keep*]

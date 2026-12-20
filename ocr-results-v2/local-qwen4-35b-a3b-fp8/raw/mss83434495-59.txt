@@ -1,0 +1,287 @@
+ The user wants a transcription of the text in the image. Let's carefully transcribe it while preserving line breaks.
+
+Let's read the text:
+
+going back until I was left with a very thin line. I had been directed
+to remain until an officer came to me with orders to retire. That the
+enemy might not suspect our movement, I was told to have my men
+keep up a fire along the picket line, discharging their guns at intervals.
+I remained for two hours, going back and forth along my line, seeing
+that my men kept up the shooting. As no officer arrived to tell me to
+come in, I got uneasy, and finally concluded our force had retired and
+we were forgotten. Acting on this belief, I collected my men, fired
+one last shot, and prepared to return to camp. The night was very
+dark, and we could only guess at the course we ought to go. Fortu-
+nately we guessed correctly, and in a little while emerged from the
+wood into the open field in sight of our camp, where we could see a
+light or two burning. We were soon safe in camp, to learn that the
+boys had returned, and were asleep. We were glad to be back safe
+and sound, but mad that we had been left as we were. Whose fault it
+was that we were thus left we never learned. As we were marching
+toward camp we could hear the Johnnies shoot occasionally, showing
+they believed we were still in the wood. The next day their picket
+line was reestablished at the old place in the open field, where it
+remained until we left Dutch Gap on September 25th.
+
+CHAPTER XX.
+
+ON TO NEW MARKET HEIGHTS.
+
+On page 944 of Volume V. of Bates' History of the Pennsylvania
+Volunteers, it is stated that "until near the close of August the Sixth
+was kept almost constantly on duty in the trenches in front of Peters-
+burg." This is clearly a mistake, as we went to Dutch Gap during the
+first week in August, immediately after the battle of the Crater in front
+of Petersburg, and remained there until September 28th. On the latter
+date we were ordered to prepare ourselves with rations for three days,
+and to leave behind all men who were unfit for a heavy march. The
+order was received during the day, and before dark our regiment was on
+a steamer, ready to proceed down the James. We started about dark,
+and before midnight were put on shore at Deep Bottom, where we
+rested without shelter of any kind until morning.
+
+Those who are familiar with the movements of our troops under
+Grant during the siege of Petersburg, will remember that on Septem-
+ber 29th, 1864, General Warren was pushed out on the extreme left of
+our line, in an effort to capture the Weldon railroad, while at the same
+time the 10th corps, commanded by Birney, and the 18th corps, under
+Ord, were thrown against Richmond, on our extreme right.
+
+50
+
+Note: Following the guideline "when a word is split across lines on the same page, write the complete word on the first line," I need to handle words that are split across lines. That is, "Fortu-nately" should be written as "Fortunately" at the position of the first line? Wait, the guideline says "when a word is split across lines on the same page, write the complete word on the first line." So "Fortu-" on one line and "nately" on the next line should be combined: "Fortunately we guessed correctly..." Hmm, but that means removing the hyphen and joining. Let me re-read: "when a word is split across lines on the same page, write the complete word on the first line." So on the line ending with "Fortu-", the word becomes "Fortunately" and the next line starts with "guess ed"? Wait, let me look at the text: "Fortu- / nately we guessed correctly". So combining, the line ends with "Fortunately"? That doesn't quite seem right either. Actually, the instruction means writing the complete word on the first line, i.e., at the end of the first line you write "Fortunately" and the next line begins with "we guessed correctly". Hmm, but then the line contents change. Actually, the typical By the People guideline is: "when a word is split across lines on the same page, write the complete word on the first line" — meaning reconstruct the word and place it on the first line. But in practice, transcriptions usually preserve line breaks as they appear, but with completed words. Let me think about how these transcriptions usually look. The guideline says "preserve line breaks as they appear. When a word is split across lines on the same page, write the complete word on the first line."
+
+So the output would be like:
+
+... The night was very
+dark, and we could only guess at the course we ought to go. Fortunately
+we guessed correctly, and in a little while emerged from the
+
+Hmm, but then the next line loses the remainder "nately". That's the point: the complete word goes on the first line, and the continuation on the next line is removed. So the line "nately we guessed correctly..." becomes "we guessed correctly...". Wait, but then the word order: "go. Fortu-" + "nately" = "Fortunately". So first line ends with "Fortunately", second line begins with "we guessed correctly".
+
+Similarly "Peters- / burg." becomes "Petersburg." on the first line, and the next line starts with "." This is clearly a mistake, as..." Hmm, "burg."". Let me check: line 3 of the second paragraph ends with "Peters-", next line is "burg." " This is clearly a mistake...". So combined: first line ends with "Petersburg.", second line begins with "" This is clearly a mistake...".
+
+And "Septem- / ber 29th" becomes "September 29th".
+
+Hmm, but is that really the desired output? The guideline is explicit, so let's follow it.
+
+But wait, there's a nuance: "write the complete word on the first line" — yes.
+
+Let me carefully transcribe each line with this rule applied.
+
+First paragraph lines:
+
+1. going back until I was left with a very thin line. I had been directed
+2. to remain until an officer came to me with orders to retire. That the
+3. enemy might not suspect our movement, I was told to have my men
+4. keep up a fire along the picket line, discharging their guns at intervals.
+5. I remained for two hours, going back and forth along my line, seeing
+6. that my men kept up the shooting. As no officer arrived to tell me to
+7. come in, I got uneasy, and finally concluded our force had retired and
+8. we were forgotten. Acting on this belief, I collected my men, fired
+9. one last shot, and prepared to return to camp. The night was very
+10. dark, and we could only guess at the course we ought to go. Fortu-
+11. nately we guessed correctly, and in a little while emerged from the
+12. wood into the open field in sight of our camp, where we could see a
+13. light or two burning. We were soon safe in camp, to learn that the
+14. boys had returned, and were asleep. We were glad to be back safe
+15. and sound, but mad that we had been left as we were. Whose fault it
+16. was that we were thus left we never learned. As we were marching
+17. toward camp we could hear the Johnnies shoot occasionally, showing
+18. they believed we were still in the wood. The next day their picket
+19. line was reestablished at the old place in the open field, where it
+20. remained until we left Dutch Gap on September 25th.
+
+Applying the rule: line 10 ends with "Fortu-", line 11 begins with "nately". Combined: line 10 ends with "Fortunately", line 11 becomes "we guessed correctly, and in a little while emerged from the".
+
+Next, the chapter heading:
+
+CHAPTER XX.
+
+ON TO NEW MARKET HEIGHTS.
+
+Second paragraph:
+
+On page 944 of Volume V. of Bates' History of the Pennsylvania
+Volunteers, it is stated that "until near the close of August the Sixth
+was kept almost constantly on duty in the trenches in front of Peters-
+burg." This is clearly a mistake, as we went to Dutch Gap during the
+first week in August, immediately after the battle of the Crater in front
+of Petersburg, and remained there until September 28th. On the latter
+date we were ordered to prepare ourselves with rations for three days,
+and to leave behind all men who were unfit for a heavy march. The
+order was received during the day, and before dark our regiment was on
+a steamer, ready to proceed down the James. We started about dark,
+and before midnight were put on shore at Deep Bottom, where we
+rested without shelter of any kind until morning.
+
+Applying the split rule: "Peters-" + "burg." → first line ends with "Petersburg.", next line begins with "" This is clearly a mistake, as we went to Dutch Gap during the".
+
+Third paragraph:
+
+Those who are familiar with the movements of our troops under
+Grant during the siege of Petersburg, will remember that on Septem-
+ber 29th, 1864, General Warren was pushed out on the extreme left of
+our line, in an effort to capture the Weldon railroad, while at the same
+time the 10th corps, commanded by Birney, and the 18th corps, under
+Ord, were thrown against Richmond, on our extreme right.
+
+Split: "Septem-" + "ber 29th" → first line ends with "September", next line begins with "29th, 1864,...".
+
+Page number: 50.
+
+Let me double-check the details: "Bates' History of the Pennsylvania" — the image shows "Bates' History of the Pennsylvania". Yes.
+
+Check punctuation: "Volunteers, it is stated that "until near the close of August the Sixth" — the opening quotation mark is a double quote ". In the image it's "until — I'll use ".
+
+Check "September 25th." Yes.
+
+Check line 12: "wood into the open field in sight of our camp, where we could see a" — the image shows "see a" (possibly "see a" with a smudge). It reads as "where we could see a". Good.
+
+Line 13: "light or two burning. We were soon safe in camp, to learn that the" — the image shows "that the" with a smudge at the end ("the" appears as "the"). Good.
+
+Line 14: "boys had returned, and were asleep. We were glad to be back safe" — good.
+
+Line 4: "keep up a fire along the picket line, discharging their guns at intervals." Good.
+
+Line 19: "line was reestablished at the old place in the open field, where it" — good.
+
+Heading: "CHAPTER XX." then "ON TO NEW MARKET HEIGHTS."
+
+Page number 50 at the bottom.
+
+Now, should I include the horizontal divider line? No, only text.
+
+Let me double-check the third paragraph lines too: "Those who are familiar with the movements of our troops under" / "Grant during the siege of Petersburg, will remember that on Septem-" / "ber 29th, 1864, General Warren was pushed out on the extreme left of" / "our line, in an effort to capture the Weldon railroad, while at the same" / "time the 10th corps, commanded by Birney, and the 18th corps, under" / "Ord, were thrown against Richmond, on our extreme right."
+
+Applying the split rule: "September" moves to the first line, second line becomes "29th, 1864, General Warren was pushed out on the extreme left of".
+
+Now the output format: plain text, preserve line breaks. Let me construct the final transcription.
+
+going back until I was left with a very thin line. I had been directed
+to remain until an officer came to me with orders to retire. That the
+enemy might not suspect our movement, I was told to have my men
+keep up a fire along the picket line, discharging their guns at intervals.
+I remained for two hours, going back and forth along my line, seeing
+that my men kept up the shooting. As no officer arrived to tell me to
+come in, I got uneasy, and finally concluded our force had retired and
+we were forgotten. Acting on this belief, I collected my men, fired
+one last shot, and prepared to return to camp. The night was very
+dark, and we could only guess at the course we ought to go. Fortunately
+we guessed correctly, and in a little while emerged from the
+wood into the open field in sight of our camp, where we could see a
+light or two burning. We were soon safe in camp, to learn that the
+boys had returned, and were asleep. We were glad to be back safe
+and sound, but mad that we had been left as we were. Whose fault it
+was that we were thus left we never learned. As we were marching
+toward camp we could hear the Johnnies shoot occasionally, showing
+they believed we were still in the wood. The next day their picket
+line was reestablished at the old place in the open field, where it
+remained until we left Dutch Gap on September 25th.
+
+CHAPTER XX.
+
+ON TO NEW MARKET HEIGHTS.
+
+On page 944 of Volume V. of Bates' History of the Pennsylvania
+Volunteers, it is stated that "until near the close of August the Sixth
+was kept almost constantly on duty in the trenches in front of Petersburg.
+" This is clearly a mistake, as we went to Dutch Gap during the
+first week in August, immediately after the battle of the Crater in front
+of Petersburg, and remained there until September 28th. On the latter
+date we were ordered to prepare ourselves with rations for three days,
+and to leave behind all men who were unfit for a heavy march. The
+order was received during the day, and before dark our regiment was on
+a steamer, ready to proceed down the James. We started about dark,
+and before midnight were put on shore at Deep Bottom, where we
+rested without shelter of any kind until morning.
+Those who are familiar with the movements of our troops under
+Grant during the siege of Petersburg, will remember that on September
+29th, 1864, General Warren was pushed out on the extreme left of
+our line, in an effort to capture the Weldon railroad, while at the same
+time the 10th corps, commanded by Birney, and the 18th corps, under
+Ord, were thrown against Richmond, on our extreme right.
+
+50
+
+Hmm, regarding "Petersburg." " — the original is:
+
+was kept almost constantly on duty in the trenches in front of Peters-
+burg." This is clearly a mistake, as we went to Dutch Gap during the
+
+Applying the rule: first line ends with "Petersburg.", next line begins with "" This is clearly a mistake, as we went to Dutch Gap during the". But wait, the quotation mark and period: the original line 2 begins with `burg." This is clearly...`. So the split word is "Petersburg." (with the period inside the quote). Actually the word is "burg." with the closing quotation mark after the period. The split word is "Peters-burg" and the following punctuation is `."`. So the combined first line: "...in front of Petersburg." and the next line: " This is clearly a mistake, as we went to Dutch Gap during the". Hmm, the closing quotation mark comes right after the period on the original second line: `burg." This`. So the complete word with punctuation is "Petersburg." plus the quote mark. To preserve the punctuation exactly: first line ends with `Petersburg."` and next line begins with ` This is clearly a mistake, ...`? But that leaves a leading space. More simply: first line ends with `Petersburg."` and next line begins with `This is clearly a mistake, as we went to Dutch Gap during the`.
+
+That seems reasonable.
+
+Similarly "Fortu-nately": first line ends with "Fortunately", next line begins with "we guessed correctly, ...". Good.
+
+"Septem-ber": first line ends with "September", next line begins with "29th, 1864,...". Good.
+
+One more check: line 3 "enemy might not suspect our movement, I was told to have my men" — the image shows "I was told to have my men". Yes.
+
+Line 8: "we were forgotten. Acting on this belief, I collected my men, fired" — yes.
+
+Line 10: "dark, and we could only guess at the course we ought to go. Fortu-" — combined as "Fortunately".
+
+Line 15: "and sound, but mad that we had been left as we were. Whose fault it" — the image shows "but mad that we had been left as we were." Yes.
+
+Line 16: "was that we were thus left we never learned. As we were marching" — yes.
+
+Line 17: "toward camp we could hear the Johnnies shoot occasionally, showing" — yes.
+
+Chapter heading lines: "CHAPTER XX." and "ON TO NEW MARKET HEIGHTS."
+
+Page number "50".
+
+I think that's it. Let me double-check "Bates'" too — the image shows "Bates' History". Yes.
+
+Also "Volume V." yes.
+
+Check the quotation mark before "until": in the image it's a straight double quote ". I'll use ".
+
+Final output is plain text with line breaks. No markdown. Let me provide it. </think> going back until I was left with a very thin line. I had been directed
+to remain until an officer came to me with orders to retire. That the
+enemy might not suspect our movement, I was told to have my men
+keep up a fire along the picket line, discharging their guns at intervals.
+I remained for two hours, going back and forth along my line, seeing
+that my men kept up the shooting. As no officer arrived to tell me to
+come in, I got uneasy, and finally concluded our force had retired and
+we were forgotten. Acting on this belief, I collected my men, fired
+one last shot, and prepared to return to camp. The night was very
+dark, and we could only guess at the course we ought to go. Fortunately
+we guessed correctly, and in a little while emerged from the
+wood into the open field in sight of our camp, where we could see a
+light or two burning. We were soon safe in camp, to learn that the
+boys had returned, and were asleep. We were glad to be back safe
+and sound, but mad that we had been left as we were. Whose fault it
+was that we were thus left we never learned. As we were marching
+toward camp we could hear the Johnnies shoot occasionally, showing
+they believed we were still in the wood. The next day their picket
+line was reestablished at the old place in the open field, where it
+remained until we left Dutch Gap on September 25th.
+
+CHAPTER XX.
+
+ON TO NEW MARKET HEIGHTS.
+
+On page 944 of Volume V. of Bates' History of the Pennsylvania
+Volunteers, it is stated that "until near the close of August the Sixth
+was kept almost constantly on duty in the trenches in front of Petersburg.
+" This is clearly a mistake, as we went to Dutch Gap during the
+first week in August, immediately after the battle of the Crater in front
+of Petersburg, and remained there until September 28th. On the latter
+date we were ordered to prepare ourselves with rations for three days,
+and to leave behind all men who were unfit for a heavy march. The
+order was received during the day, and before dark our regiment was on
+a steamer, ready to proceed down the James. We started about dark,
+and before midnight were put on shore at Deep Bottom, where we
+rested without shelter of any kind until morning.
+
+Those who are familiar with the movements of our troops under
+Grant during the siege of Petersburg, will remember that on September
+29th, 1864, General Warren was pushed out on the extreme left of
+our line, in an effort to capture the Weldon railroad, while at the same
+time the 10th corps, commanded by Birney, and the 18th corps, under
+Ord, were thrown against Richmond, on our extreme right.
+
+50

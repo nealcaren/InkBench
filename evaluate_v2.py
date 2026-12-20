@@ -30,6 +30,7 @@ printed pages, such as a traditional OCR engine, is ranked on the printed board 
 within document type, with the same draws for every model.
 """
 import csv
+import html
 import os
 import re
 import sys
@@ -68,6 +69,7 @@ SKIP_DIRS = {"__pycache__"}
 # ---------- normalization ----------
 LIGATURES = {"æ": "ae", "Æ": "AE", "œ": "oe", "Œ": "OE", "ß": "ss", "ſ": "s", "ﬁ": "fi", "ﬂ": "fl"}
 
+_HTML_TAG = re.compile(r"</?[A-Za-z][A-Za-z0-9]*(?:\s[^<>]*)?/?>")
 _CODE_FENCE = re.compile(r"^[ \t]*```[\w-]*[ \t]*$", re.M)
 _TABLE_RULE_CHARS = set(" \t|:-")
 _META = re.compile(r"\[\[[^\]]*\]\]|\[\?+\]")  # [[shorthand]], [?], [???]
@@ -85,7 +87,9 @@ def fold(text: str) -> str:
 
 
 def strip_markup(text: str) -> str:
-    """Remove markdown and editorial markup, keeping the transcribed words."""
+    """Remove markdown, HTML and editorial markup, keeping the transcribed words."""
+    if _HTML_TAG.search(text):  # some OCR models return tables and paragraphs as HTML
+        text = html.unescape(_HTML_TAG.sub(" ", text))
     text = _CODE_FENCE.sub(" ", text)
     # Markdown table rules such as |:---|---|; a per-line check avoids regex backtracking
     text = "\n".join(

@@ -1,0 +1,71 @@
+ The user wants a transcription of the handwritten note. Let me read carefully.
+
+Top right (rotated text on the folder tab): "Duty UTR - Lady of cake / 500 for cake" — hmm, let me look. The right side text is rotated 90 degrees. It reads something like:
+
+"Duty UTR - Lady of cake"
+"500
+for making our cake"
+
+Hmm, hard to tell. Let's consider: "Duty UTR" maybe "Dutch UTR"? Actually likely "Duty UTR – Lady of cake" ... Let me think about context: "Huntsville Alm. Co K 73rd Indiana Vol — A delicious dinner spread Part of it being provided by a lady of-color"
+
+The right side note might be "Duty UTR - Lady of color / 500 for cake / for making our cake"? Hmm.
+
+Let me re-read: the rotated text appears as two lines: 
+Line 1: "Duty UTR - Lady of color" — with "Duty" struck? Actually "Dutch"?
+Line 2: "500"
+Line 3: "for making our cake"
+
+Hmm. The transcription of the marginalia.
+
+Also top: "D 444" struck through, and "502".
+
+Let me transcribe:
+
+Jan 1865
+Huntsville Alm.
+Co K 73rd Indiana Vol —
+A delicious dinner spread
+Part of it being provided by a
+lady of color —
+
+Marginalia: [*D 444 502*]
+
+And the tab text: [*Duty UTR - Lady of color / 500 for making our cake*]
+
+Hmm, "Duty UTR" — maybe it's "Dutch UTR"? Let me think about what makes sense. Could be "Duty, U.T.R." Hmm.
+
+Actually the rotated text might read: "Duty UTR – Lady of color" where UTR = "United States ..."? Hmm.
+
+Alternatively it could be "Duty & UTR". Let's just transcribe as best readable with [?] where unclear.
+
+Given the guidance, I'll transcribe:
+
+Jan 1865
+Huntsville Alm.
+Co K 73rd Indiana Vol —
+A delicious dinner spread
+Part of it being provided by a
+lady of color —
+[*D 444
+502*]
+[*Duty UTR - Lady of color
+500
+for making
+our cake*]
+
+Hmm, the "for making our cake" — maybe "for making our cake"? The second rotated line reads "for making" then "our cake"? Looking at image text: "for making" at left column and "our cake" ... Actually description shows "for making" then "our cake" below "500". Hmm.
+
+I think reasonable. Let me place marginalia appropriately. The instruction: marginalia within [* *], placed after relevant text or at end.
+
+I'll output. </think> Jan 1865
+Huntsville Alm.
+Co K 73rd Indiana Vol —
+A delicious dinner spread
+Part of it being provided by a
+lady of color —
+[*D 444
+502*]
+[*Duty UTR - Lady of color
+500
+for making
+our cake*]
